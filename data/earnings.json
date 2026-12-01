@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:18:16+09:00",
+  "updated_at": "2026-12-02T07:20:39+09:00",
   "tickers": {
     "AAOI": {
       "next_earnings": "2027-02-25",
@@ -1315,8 +1315,8 @@
       "avg_surprise_pct": 77.97
     },
     "CRDO": {
-      "next_earnings": "2026-11-30",
-      "eps_estimate": 1.28206,
+      "next_earnings": "2026-12-01",
+      "eps_estimate": 1.2835,
       "eps_low": 1.22,
       "eps_high": 1.32,
       "history": [
@@ -1337,17 +1337,11 @@
           "estimate": 0.94,
           "reported": 1.07,
           "surprise": 13.74
-        },
-        {
-          "date": "2025-12-01",
-          "estimate": 0.5,
-          "reported": 0.67,
-          "surprise": 35.26
         }
       ],
-      "beat_streak": 4,
+      "beat_streak": 3,
       "miss_streak": 0,
-      "avg_surprise_pct": 15.96
+      "avg_surprise_pct": 9.53
     },
     "CRML": null,
     "CRWD": {
@@ -6698,6 +6692,41 @@
       "miss_streak": 0,
       "avg_surprise_pct": 21.7
     },
-    "ANT": null
+    "ANT": null,
+    "FCEL": {
+      "next_earnings": "2026-12-17",
+      "eps_estimate": -0.36561,
+      "eps_low": -0.47,
+      "eps_high": -0.274,
+      "history": [
+        {
+          "date": "2026-09-02",
+          "estimate": -0.39,
+          "reported": -0.64,
+          "surprise": -62.22
+        },
+        {
+          "date": "2026-06-08",
+          "estimate": -0.43,
+          "reported": -0.53,
+          "surprise": -21.84
+        },
+        {
+          "date": "2026-03-09",
+          "estimate": -0.68,
+          "reported": -0.52,
+          "surprise": 23.1
+        },
+        {
+          "date": "2025-12-18",
+          "estimate": -1.03,
+          "reported": -0.93,
+          "surprise": 9.69
+        }
+      ],
+      "beat_streak": 0,
+      "miss_streak": 2,
+      "avg_surprise_pct": -12.82
+    }
   }
 }

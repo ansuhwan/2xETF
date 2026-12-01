@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-01T07:13:33+09:00",
+  "updated_at": "2026-12-02T07:16:29+09:00",
   "total": 217,
   "stale_issuers": [],
   "per_issuer": {
     "Direxion": {
       "count": 25,
-      "ms": 236,
+      "ms": 233,
       "ok": true
     },
     "GraniteShares": {
       "count": 38,
-      "ms": 529,
+      "ms": 512,
       "ok": true
     },
     "Defiance": {
       "count": 36,
-      "ms": 7472,
+      "ms": 41406,
       "ok": true
     },
     "REX": {
       "count": 28,
-      "ms": 214,
+      "ms": 211,
       "ok": true
     },
     "Tradr": {
       "count": 74,
-      "ms": 267,
+      "ms": 470,
       "ok": true
     },
     "LeverageShares": {
       "count": 11,
-      "ms": 560,
+      "ms": 676,
       "ok": true
     },
     "3X": {
@@ -1184,11 +1184,56 @@
       "leverage": 2
     },
     {
+      "ticker_2x": "FCEX",
+      "name": "FCEX Tradr 2X Long FCEL Daily ETF",
+      "underlying": "FCEL",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/fcex?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "VLOX",
+      "name": "VLOX Tradr 2X Long VLO Daily ETF",
+      "underlying": "VLO",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/vlox?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
       "ticker_2x": "ANTT",
       "name": "ANTT Tradr 2X Long Anthropic Daily ETF",
       "underlying": "ANTHROPIC",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/antt?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "CBRX",
+      "name": "CBRX Tradr 2X Long CBRS Daily ETF",
+      "underlying": "CBRS",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/cbrx?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "XNDX",
+      "name": "XNDX Tradr 2X Long XNDU Daily ETF",
+      "underlying": "XNDU",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/xndx?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "COHX",
+      "name": "COHX Tradr 2X Long COHR Daily ETF",
+      "underlying": "COHR",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/cohx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1211,11 +1256,11 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "IREX",
-      "name": "IREX Tradr 2X Long IREN Daily ETF",
-      "underlying": "IREN",
+      "ticker_2x": "NEBX",
+      "name": "NEBX Tradr 2X Long NBIS Daily ETF",
+      "underlying": "NBIS",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/irex?hsLang=en",
+      "url": "https://www.tradretfs.com/nebx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1229,20 +1274,11 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "NEBX",
-      "name": "NEBX Tradr 2X Long NBIS Daily ETF",
-      "underlying": "NBIS",
+      "ticker_2x": "LITX",
+      "name": "LITX Tradr 2X Long LITE Daily ETF",
+      "underlying": "LITE",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/nebx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "FLYT",
-      "name": "FLYT Tradr 2X Long FLY Daily ETF",
-      "underlying": "FLY",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/flyt?hsLang=en",
+      "url": "https://www.tradretfs.com/litx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1301,15 +1337,6 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "COHX",
-      "name": "COHX Tradr 2X Long COHR Daily ETF",
-      "underlying": "COHR",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/cohx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
       "ticker_2x": "CRDU",
       "name": "CRDU Tradr 2X Long CRDO Daily ETF",
       "underlying": "CRDO",
@@ -1324,15 +1351,6 @@
       "underlying": "CLS",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/csex?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "LITX",
-      "name": "LITX Tradr 2X Long LITE Daily ETF",
-      "underlying": "LITE",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/litx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1427,6 +1445,15 @@
       "leverage": 2
     },
     {
+      "ticker_2x": "IREX",
+      "name": "IREX Tradr 2X Long IREN Daily ETF",
+      "underlying": "IREN",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/irex?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
       "ticker_2x": "WULX",
       "name": "WULX Tradr 2X Long WULF Daily ETF",
       "underlying": "WULF",
@@ -1490,29 +1517,11 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "XNDX",
-      "name": "XNDX Tradr 2X Long XNDU Daily ETF",
-      "underlying": "XNDU",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/xndx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
       "ticker_2x": "AXTX",
       "name": "AXTX Tradr 2X Long AXTI Daily ETF",
       "underlying": "AXTI",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/axtx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "CBRX",
-      "name": "CBRX Tradr 2X Long CBRS Daily ETF",
-      "underlying": "CBRS",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/cbrx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1652,6 +1661,15 @@
       "leverage": 2
     },
     {
+      "ticker_2x": "FLYT",
+      "name": "FLYT Tradr 2X Long FLY Daily ETF",
+      "underlying": "FLY",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/flyt?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
       "ticker_2x": "ONDU",
       "name": "ONDU Tradr 2X Long ONDS Daily ETF",
       "underlying": "ONDS",
@@ -1670,15 +1688,6 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "FCEX",
-      "name": "Tradr 2X Long FCEX Daily ETF",
-      "underlying": "FCEX",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/fcex?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
       "ticker_2x": "OPEX",
       "name": "Tradr 2X Long OPEN Daily ETF",
       "underlying": "OPEN",
@@ -1693,15 +1702,6 @@
       "underlying": "UPST",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/upsx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "VLOX",
-      "name": "Tradr 2X Long VLO Daily ETF",
-      "underlying": "VLO",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/vlox?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
