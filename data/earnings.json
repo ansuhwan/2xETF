@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:19:58+09:00",
+  "updated_at": "2026-12-04T07:19:06+09:00",
   "tickers": {
     "AAOI": {
       "next_earnings": "2027-02-25",
@@ -3701,10 +3701,10 @@
       "avg_surprise_pct": 8.09
     },
     "PATH": {
-      "next_earnings": "2026-12-02",
-      "eps_estimate": 0.14766,
-      "eps_low": 0.11,
-      "eps_high": 0.17,
+      "next_earnings": "2026-12-03",
+      "eps_estimate": 0.19161,
+      "eps_low": 0.16,
+      "eps_high": 0.22,
       "history": [
         {
           "date": "2026-09-03",
@@ -3723,17 +3723,11 @@
           "estimate": 0.25,
           "reported": 0.3,
           "surprise": 17.76
-        },
-        {
-          "date": "2025-12-03",
-          "estimate": 0.15,
-          "reported": 0.16,
-          "surprise": 9.63
         }
       ],
       "beat_streak": 1,
       "miss_streak": 0,
-      "avg_surprise_pct": 5.87
+      "avg_surprise_pct": 4.61
     },
     "PDD": {
       "next_earnings": "2027-03-25",
@@ -4506,16 +4500,16 @@
       "avg_surprise_pct": 38.77
     },
     "SNOW": {
-      "next_earnings": "2026-12-02",
-      "eps_estimate": 0.51592,
-      "eps_low": 0.45,
-      "eps_high": 0.65,
+      "next_earnings": "2027-02-24",
+      "eps_estimate": 0.63111,
+      "eps_low": 0.54,
+      "eps_high": 0.81,
       "history": [
         {
-          "date": "2026-09-02",
-          "estimate": 0.45,
-          "reported": 0.62,
-          "surprise": 38.71
+          "date": "2026-12-02",
+          "estimate": 0.6,
+          "reported": 0.57,
+          "surprise": -4.7
         },
         {
           "date": "2026-05-27",
@@ -4528,17 +4522,11 @@
           "estimate": 0.27,
           "reported": 0.32,
           "surprise": 17.78
-        },
-        {
-          "date": "2025-12-03",
-          "estimate": 0.31,
-          "reported": 0.35,
-          "surprise": 12.49
         }
       ],
-      "beat_streak": 4,
-      "miss_streak": 0,
-      "avg_surprise_pct": 22.73
+      "beat_streak": 0,
+      "miss_streak": 1,
+      "avg_surprise_pct": 11.68
     },
     "SOFI": {
       "next_earnings": "2027-01-29",
