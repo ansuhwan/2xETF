@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-05T07:10:32+09:00",
+  "updated_at": "2026-12-06T07:10:39+09:00",
   "total": 217,
   "stale_issuers": [],
   "per_issuer": {
     "Direxion": {
       "count": 25,
-      "ms": 280,
+      "ms": 251,
       "ok": true
     },
     "GraniteShares": {
       "count": 38,
-      "ms": 564,
+      "ms": 938,
       "ok": true
     },
     "Defiance": {
       "count": 36,
-      "ms": 6926,
+      "ms": 24629,
       "ok": true
     },
     "REX": {
       "count": 28,
-      "ms": 162,
+      "ms": 145,
       "ok": true
     },
     "Tradr": {
       "count": 74,
-      "ms": 275,
+      "ms": 309,
       "ok": true
     },
     "LeverageShares": {
       "count": 11,
-      "ms": 574,
+      "ms": 637,
       "ok": true
     },
     "3X": {
