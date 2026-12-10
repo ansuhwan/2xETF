@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:16:50+09:00",
+  "updated_at": "2026-12-11T07:16:49+09:00",
   "tickers": {
     "AAOI": {
       "next_earnings": "2027-02-25",
@@ -597,11 +597,17 @@
       "avg_surprise_pct": -10.65
     },
     "AVGO": {
-      "next_earnings": "2026-12-09",
-      "eps_estimate": 3.82593,
-      "eps_low": 3.08,
-      "eps_high": 3.91,
+      "next_earnings": "2027-03-03",
+      "eps_estimate": 4.25419,
+      "eps_low": 4.21,
+      "eps_high": 4.38,
       "history": [
+        {
+          "date": "2026-12-09",
+          "estimate": 3.83,
+          "reported": 3.91,
+          "surprise": 2.14
+        },
         {
           "date": "2026-06-03",
           "estimate": 2.4,
@@ -613,17 +619,11 @@
           "estimate": 2.02,
           "reported": 2.05,
           "surprise": 1.32
-        },
-        {
-          "date": "2025-12-11",
-          "estimate": 1.87,
-          "reported": 1.95,
-          "surprise": 4.38
         }
       ],
       "beat_streak": 3,
       "miss_streak": 0,
-      "avg_surprise_pct": 2.48
+      "avg_surprise_pct": 1.73
     },
     "AXTI": {
       "next_earnings": "2027-02-18",
@@ -3771,7 +3771,7 @@
       "avg_surprise_pct": -10.18
     },
     "PL": {
-      "next_earnings": "2026-12-09",
+      "next_earnings": "2026-12-10",
       "eps_estimate": -0.025,
       "eps_low": -0.03,
       "eps_high": -0.02,
@@ -3793,17 +3793,11 @@
           "estimate": -0.05,
           "reported": null,
           "surprise": 100.0
-        },
-        {
-          "date": "2025-12-10",
-          "estimate": -0.04,
-          "reported": null,
-          "surprise": 100.0
         }
       ],
-      "beat_streak": 4,
+      "beat_streak": 3,
       "miss_streak": 0,
-      "avg_surprise_pct": 105.58
+      "avg_surprise_pct": 107.44
     },
     "PLTR": {
       "next_earnings": "2027-02-01",
