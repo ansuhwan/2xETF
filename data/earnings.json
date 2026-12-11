@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:16:49+09:00",
+  "updated_at": "2026-12-12T07:17:24+09:00",
   "tickers": {
     "AAOI": {
       "next_earnings": "2027-02-25",
@@ -1000,11 +1000,17 @@
       "avg_surprise_pct": 21.14
     },
     "CIEN": {
-      "next_earnings": "2026-12-10",
-      "eps_estimate": 2.07665,
-      "eps_low": 1.89,
-      "eps_high": 2.2237,
+      "next_earnings": "2027-03-11",
+      "eps_estimate": 2.36343,
+      "eps_low": 2.22,
+      "eps_high": 2.54,
       "history": [
+        {
+          "date": "2026-12-10",
+          "estimate": 2.08,
+          "reported": 1.89,
+          "surprise": -8.99
+        },
         {
           "date": "2026-09-03",
           "estimate": 1.73,
@@ -1022,17 +1028,11 @@
           "estimate": 1.17,
           "reported": 1.35,
           "surprise": 15.55
-        },
-        {
-          "date": "2025-12-11",
-          "estimate": 0.77,
-          "reported": 0.91,
-          "surprise": 18.24
         }
       ],
-      "beat_streak": 4,
-      "miss_streak": 0,
-      "avg_surprise_pct": 17.07
+      "beat_streak": 0,
+      "miss_streak": 1,
+      "avg_surprise_pct": 10.26
     },
     "CIFR": {
       "next_earnings": "2027-02-23",
@@ -3596,10 +3596,10 @@
       "avg_surprise_pct": -1.24
     },
     "ORCL": {
-      "next_earnings": "2026-12-10",
-      "eps_estimate": 1.87407,
-      "eps_low": 1.77,
-      "eps_high": 1.99,
+      "next_earnings": "2026-12-14",
+      "eps_estimate": 1.88956,
+      "eps_low": 1.81,
+      "eps_high": 2.04,
       "history": [
         {
           "date": "2026-09-10",
@@ -3771,11 +3771,17 @@
       "avg_surprise_pct": -10.18
     },
     "PL": {
-      "next_earnings": "2026-12-10",
-      "eps_estimate": -0.025,
-      "eps_low": -0.03,
+      "next_earnings": "2027-03-18",
+      "eps_estimate": -0.02667,
+      "eps_low": -0.04,
       "eps_high": -0.02,
       "history": [
+        {
+          "date": "2026-12-10",
+          "estimate": -0.02,
+          "reported": 0.01,
+          "surprise": 140.0
+        },
         {
           "date": "2026-09-03",
           "estimate": -0.02,
@@ -3795,9 +3801,9 @@
           "surprise": 100.0
         }
       ],
-      "beat_streak": 3,
+      "beat_streak": 4,
       "miss_streak": 0,
-      "avg_surprise_pct": 107.44
+      "avg_surprise_pct": 115.58
     },
     "PLTR": {
       "next_earnings": "2027-02-01",
