@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:16:54+09:00",
+  "updated_at": "2026-12-16T07:17:35+09:00",
   "tickers": {
     "AAOI": {
       "next_earnings": "2027-02-25",
@@ -3596,11 +3596,17 @@
       "avg_surprise_pct": -1.24
     },
     "ORCL": {
-      "next_earnings": "2026-12-14",
-      "eps_estimate": 1.88956,
-      "eps_low": 1.81,
-      "eps_high": 2.04,
+      "next_earnings": "2027-03-11",
+      "eps_estimate": 2.06462,
+      "eps_low": 2.03,
+      "eps_high": 2.15,
       "history": [
+        {
+          "date": "2026-12-14",
+          "estimate": 1.89,
+          "reported": 2.04,
+          "surprise": 7.96
+        },
         {
           "date": "2026-09-10",
           "estimate": 1.74,
@@ -3618,17 +3624,11 @@
           "estimate": 1.69,
           "reported": 1.79,
           "surprise": 5.69
-        },
-        {
-          "date": "2025-12-10",
-          "estimate": 1.64,
-          "reported": 2.26,
-          "surprise": 38.04
         }
       ],
       "beat_streak": 4,
       "miss_streak": 0,
-      "avg_surprise_pct": 15.43
+      "avg_surprise_pct": 7.91
     },
     "OSCR": {
       "next_earnings": "2027-02-10",
