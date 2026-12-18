@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:15:57+09:00",
+  "updated_at": "2026-12-19T07:16:51+09:00",
   "tickers": {
     "AAOI": {
       "short_pct_of_float": 23.0,
@@ -20,17 +20,17 @@
       "profit_margins": -4.4,
       "roe": -2.3,
       "trailing_pe": null,
-      "forward_pe": 10.65,
+      "forward_pe": 10.12,
       "peg_ratio": null,
-      "ps_ratio": 4.52
+      "ps_ratio": 4.3
     },
     "AAPL": {
       "short_pct_of_float": 1.14,
       "short_ratio_days": 3.23,
       "shares_short": 164838306,
-      "insider_net_value_90d": -167490815.0,
+      "insider_net_value_90d": -168325195.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 17,
+      "insider_sell_count_90d": 19,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -42,10 +42,10 @@
       "operating_margins": 33.0,
       "profit_margins": 27.6,
       "roe": 142.3,
-      "trailing_pe": 36.61,
-      "forward_pe": 31.09,
-      "peg_ratio": 3.69,
-      "ps_ratio": 9.98
+      "trailing_pe": 37.61,
+      "forward_pe": 31.95,
+      "peg_ratio": 3.71,
+      "ps_ratio": 10.25
     },
     "ACHR": {
       "short_pct_of_float": 17.3,
@@ -66,9 +66,9 @@
       "profit_margins": 0.0,
       "roe": -55.6,
       "trailing_pe": null,
-      "forward_pe": -3.32,
+      "forward_pe": -3.62,
       "peg_ratio": null,
-      "ps_ratio": 217.18
+      "ps_ratio": 237.14
     },
     "ALAB": {
       "short_pct_of_float": 6.98,
@@ -88,10 +88,10 @@
       "operating_margins": 25.5,
       "profit_margins": 29.6,
       "roe": 28.2,
-      "trailing_pe": 94.0,
-      "forward_pe": 32.87,
-      "peg_ratio": 0.76,
-      "ps_ratio": 26.71
+      "trailing_pe": 95.11,
+      "forward_pe": 33.18,
+      "peg_ratio": 0.88,
+      "ps_ratio": 27.02
     },
     "AMAT": {
       "short_pct_of_float": 2.78,
@@ -111,18 +111,18 @@
       "operating_margins": 32.9,
       "profit_margins": 29.3,
       "roe": 43.4,
-      "trailing_pe": 25.88,
-      "forward_pe": 13.17,
-      "peg_ratio": 1.66,
-      "ps_ratio": 7.46
+      "trailing_pe": 26.01,
+      "forward_pe": 13.24,
+      "peg_ratio": 1.78,
+      "ps_ratio": 7.5
     },
     "AMD": {
       "short_pct_of_float": 2.73,
       "short_ratio_days": 0.97,
       "shares_short": 45076565,
-      "insider_net_value_90d": -53072441.0,
+      "insider_net_value_90d": -73672787.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 5,
+      "insider_sell_count_90d": 7,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -134,10 +134,10 @@
       "operating_margins": 17.8,
       "profit_margins": 16.8,
       "roe": 12.0,
-      "trailing_pe": 108.37,
-      "forward_pe": 28.75,
-      "peg_ratio": 12.84,
-      "ps_ratio": 18.47
+      "trailing_pe": 109.58,
+      "forward_pe": 29.13,
+      "peg_ratio": 14.32,
+      "ps_ratio": 18.68
     },
     "AMKR": {
       "short_pct_of_float": 20.85,
@@ -157,10 +157,10 @@
       "operating_margins": 9.5,
       "profit_margins": 8.3,
       "roe": 13.6,
-      "trailing_pe": 13.53,
-      "forward_pe": 12.14,
-      "peg_ratio": 7.0,
-      "ps_ratio": 1.11
+      "trailing_pe": 13.37,
+      "forward_pe": 11.99,
+      "peg_ratio": 7.58,
+      "ps_ratio": 1.1
     },
     "AMPX": {
       "short_pct_of_float": 16.18,
@@ -181,9 +181,9 @@
       "profit_margins": -28.4,
       "roe": -31.7,
       "trailing_pe": null,
-      "forward_pe": -244.8,
+      "forward_pe": -278.72,
       "peg_ratio": null,
-      "ps_ratio": 8.84
+      "ps_ratio": 10.06
     },
     "AMZN": {
       "short_pct_of_float": 1.03,
@@ -203,10 +203,10 @@
       "operating_margins": 13.1,
       "profit_margins": 16.9,
       "roe": 27.4,
-      "trailing_pe": 20.97,
-      "forward_pe": 23.73,
-      "peg_ratio": 0.55,
-      "ps_ratio": 3.52
+      "trailing_pe": 21.03,
+      "forward_pe": 24.19,
+      "peg_ratio": 0.57,
+      "ps_ratio": 3.58
     },
     "ANET": {
       "short_pct_of_float": 1.34,
@@ -226,10 +226,10 @@
       "operating_margins": 43.8,
       "profit_margins": 40.0,
       "roe": 33.5,
-      "trailing_pe": 58.89,
-      "forward_pe": 36.21,
-      "peg_ratio": 1.26,
-      "ps_ratio": 23.34
+      "trailing_pe": 60.64,
+      "forward_pe": 37.29,
+      "peg_ratio": 1.36,
+      "ps_ratio": 24.04
     },
     "ANTHROPIC": {
       "short_pct_of_float": null,
@@ -272,10 +272,10 @@
       "operating_margins": 28.7,
       "profit_margins": 18.0,
       "roe": 40.1,
-      "trailing_pe": 33.51,
-      "forward_pe": 21.08,
-      "peg_ratio": 1.02,
-      "ps_ratio": 5.78
+      "trailing_pe": 34.18,
+      "forward_pe": 21.42,
+      "peg_ratio": 1.07,
+      "ps_ratio": 5.87
     },
     "APLD": {
       "short_pct_of_float": 26.27,
@@ -296,9 +296,9 @@
       "profit_margins": -53.0,
       "roe": -13.6,
       "trailing_pe": null,
-      "forward_pe": -16.21,
+      "forward_pe": -17.17,
       "peg_ratio": null,
-      "ps_ratio": 4.01
+      "ps_ratio": 4.25
     },
     "APP": {
       "short_pct_of_float": 4.27,
@@ -318,10 +318,10 @@
       "operating_margins": 77.8,
       "profit_margins": 65.9,
       "roe": 210.1,
-      "trailing_pe": 30.31,
-      "forward_pe": 21.45,
+      "trailing_pe": 33.11,
+      "forward_pe": 23.43,
       "peg_ratio": 0.11,
-      "ps_ratio": 19.6
+      "ps_ratio": 21.41
     },
     "ASTS": {
       "short_pct_of_float": 25.32,
@@ -342,9 +342,9 @@
       "profit_margins": 0.0,
       "roe": -43.2,
       "trailing_pe": null,
-      "forward_pe": -17.11,
+      "forward_pe": -18.53,
       "peg_ratio": null,
-      "ps_ratio": 72.81
+      "ps_ratio": 78.87
     },
     "AUR": {
       "short_pct_of_float": 21.97,
@@ -365,32 +365,32 @@
       "profit_margins": 0.0,
       "roe": -45.7,
       "trailing_pe": null,
-      "forward_pe": -7.17,
+      "forward_pe": -7.49,
       "peg_ratio": null,
-      "ps_ratio": 972.7
+      "ps_ratio": 1016.0
     },
     "AVGO": {
       "short_pct_of_float": 1.29,
       "short_ratio_days": 1.86,
       "shares_short": 60409816,
-      "insider_net_value_90d": 0.0,
+      "insider_net_value_90d": -250006223.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 0,
+      "insider_sell_count_90d": 2,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
       "pt_lowers_30d": 0,
       "revenue_growth_yoy": 96.7,
-      "earnings_growth_yoy": 84.6,
+      "earnings_growth_yoy": 84.5,
       "earnings_growth_q": 84.5,
       "gross_margins": 74.1,
       "operating_margins": 51.7,
       "profit_margins": 42.7,
       "roe": 46.9,
-      "trailing_pe": 41.57,
-      "forward_pe": 12.68,
-      "peg_ratio": 0.88,
-      "ps_ratio": 17.43
+      "trailing_pe": 41.78,
+      "forward_pe": 12.74,
+      "peg_ratio": 0.95,
+      "ps_ratio": 17.56
     },
     "AXTI": {
       "short_pct_of_float": 28.47,
@@ -410,10 +410,10 @@
       "operating_margins": 19.6,
       "profit_margins": 18.5,
       "roe": 6.1,
-      "trailing_pe": 78.69,
-      "forward_pe": 15.13,
-      "peg_ratio": 7.5,
-      "ps_ratio": 14.82
+      "trailing_pe": 84.12,
+      "forward_pe": 16.18,
+      "peg_ratio": 8.21,
+      "ps_ratio": 15.85
     },
     "BABA": {
       "short_pct_of_float": 1.67,
@@ -433,9 +433,9 @@
       "operating_margins": 6.7,
       "profit_margins": 11.0,
       "roe": 9.7,
-      "trailing_pe": 12.42,
-      "forward_pe": 9.21,
-      "peg_ratio": 25.14,
+      "trailing_pe": 12.43,
+      "forward_pe": 9.22,
+      "peg_ratio": 25.34,
       "ps_ratio": 0.19
     },
     "BB": {
@@ -449,25 +449,25 @@
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
       "pt_lowers_30d": 0,
-      "revenue_growth_yoy": 26.0,
-      "earnings_growth_yoy": 150.0,
-      "earnings_growth_q": 154.9,
-      "gross_margins": 77.9,
-      "operating_margins": 16.0,
-      "profit_margins": 13.1,
-      "roe": 10.6,
-      "trailing_pe": 90.08,
-      "forward_pe": 49.68,
-      "peg_ratio": 0.39,
-      "ps_ratio": 11.2
+      "revenue_growth_yoy": 15.4,
+      "earnings_growth_yoy": 50.0,
+      "earnings_growth_q": 38.7,
+      "gross_margins": 78.7,
+      "operating_margins": 20.2,
+      "profit_margins": 13.5,
+      "roe": 11.3,
+      "trailing_pe": 97.85,
+      "forward_pe": 53.96,
+      "peg_ratio": 0.4,
+      "ps_ratio": 11.74
     },
     "BE": {
       "short_pct_of_float": 9.54,
       "short_ratio_days": 1.34,
       "shares_short": 24776484,
-      "insider_net_value_90d": -4169423.0,
+      "insider_net_value_90d": -7413202.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 5,
+      "insider_sell_count_90d": 9,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -479,10 +479,10 @@
       "operating_margins": 14.3,
       "profit_margins": 13.5,
       "roe": 39.6,
-      "trailing_pe": 128.61,
-      "forward_pe": 39.41,
-      "peg_ratio": 0.06,
-      "ps_ratio": 16.38
+      "trailing_pe": 129.01,
+      "forward_pe": 39.76,
+      "peg_ratio": 0.07,
+      "ps_ratio": 16.43
     },
     "BLSH": {
       "short_pct_of_float": 11.17,
@@ -503,9 +503,9 @@
       "profit_margins": -273.8,
       "roe": -24.6,
       "trailing_pe": null,
-      "forward_pe": 35.76,
+      "forward_pe": 31.79,
       "peg_ratio": null,
-      "ps_ratio": 11.84
+      "ps_ratio": 11.93
     },
     "BMNR": {
       "short_pct_of_float": 6.11,
@@ -526,9 +526,9 @@
       "profit_margins": 0.0,
       "roe": -52.4,
       "trailing_pe": null,
-      "forward_pe": 13.31,
+      "forward_pe": 13.48,
       "peg_ratio": null,
-      "ps_ratio": 62.79
+      "ps_ratio": 63.59
     },
     "BTC-USD": {
       "short_pct_of_float": null,
@@ -572,17 +572,17 @@
       "profit_margins": -33.6,
       "roe": -40.1,
       "trailing_pe": null,
-      "forward_pe": -6.09,
+      "forward_pe": -6.83,
       "peg_ratio": null,
-      "ps_ratio": 0.88
+      "ps_ratio": 0.98
     },
     "CBRS": {
       "short_pct_of_float": 16.11,
       "short_ratio_days": 1.98,
       "shares_short": 25795163,
-      "insider_net_value_90d": -147258335.0,
+      "insider_net_value_90d": -160452932.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 11,
+      "insider_sell_count_90d": 12,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -595,9 +595,9 @@
       "profit_margins": -86.2,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": 75.73,
+      "forward_pe": 76.27,
       "peg_ratio": null,
-      "ps_ratio": 45.5
+      "ps_ratio": 45.82
     },
     "CEG": {
       "short_pct_of_float": 3.66,
@@ -617,10 +617,10 @@
       "operating_margins": 17.9,
       "profit_margins": 12.8,
       "roe": 18.3,
-      "trailing_pe": 21.55,
-      "forward_pe": 20.0,
-      "peg_ratio": 0.62,
-      "ps_ratio": 2.75
+      "trailing_pe": 22.0,
+      "forward_pe": 20.45,
+      "peg_ratio": 0.66,
+      "ps_ratio": 2.81
     },
     "CELH": {
       "short_pct_of_float": 11.61,
@@ -640,18 +640,18 @@
       "operating_margins": 20.6,
       "profit_margins": 10.0,
       "roe": 10.6,
-      "trailing_pe": 38.85,
-      "forward_pe": 20.71,
-      "peg_ratio": 0.81,
-      "ps_ratio": 2.73
+      "trailing_pe": 40.22,
+      "forward_pe": 21.44,
+      "peg_ratio": 0.82,
+      "ps_ratio": 2.83
     },
     "CIEN": {
       "short_pct_of_float": 5.11,
       "short_ratio_days": 1.43,
       "shares_short": 4605056,
-      "insider_net_value_90d": -11244573.0,
+      "insider_net_value_90d": -11878523.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 16,
+      "insider_sell_count_90d": 17,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -663,10 +663,10 @@
       "operating_margins": 15.2,
       "profit_margins": 13.1,
       "roe": 28.9,
-      "trailing_pe": 51.28,
-      "forward_pe": 16.21,
-      "peg_ratio": 3.78,
-      "ps_ratio": 6.53
+      "trailing_pe": 50.48,
+      "forward_pe": 15.96,
+      "peg_ratio": 4.03,
+      "ps_ratio": 6.43
     },
     "CIFR": {
       "short_pct_of_float": 24.69,
@@ -687,9 +687,9 @@
       "profit_margins": 0.0,
       "roe": -153.9,
       "trailing_pe": null,
-      "forward_pe": 318.9,
+      "forward_pe": 336.05,
       "peg_ratio": null,
-      "ps_ratio": 23.24
+      "ps_ratio": 24.49
     },
     "CLS": {
       "short_pct_of_float": 4.06,
@@ -709,10 +709,10 @@
       "operating_margins": 8.3,
       "profit_margins": 6.8,
       "roe": 30.2,
-      "trailing_pe": 19.96,
-      "forward_pe": 10.73,
-      "peg_ratio": 0.31,
-      "ps_ratio": 1.66
+      "trailing_pe": 23.0,
+      "forward_pe": 10.93,
+      "peg_ratio": 0.32,
+      "ps_ratio": 1.69
     },
     "CLSK": {
       "short_pct_of_float": 46.12,
@@ -733,17 +733,17 @@
       "profit_margins": -171.2,
       "roe": -66.7,
       "trailing_pe": null,
-      "forward_pe": -2.34,
+      "forward_pe": -2.53,
       "peg_ratio": null,
-      "ps_ratio": 2.29
+      "ps_ratio": 2.49
     },
     "COHR": {
       "short_pct_of_float": 5.97,
       "short_ratio_days": 1.08,
       "shares_short": 11727807,
-      "insider_net_value_90d": 52655413.0,
+      "insider_net_value_90d": 51718092.0,
       "insider_buy_count_90d": 5,
-      "insider_sell_count_90d": 2,
+      "insider_sell_count_90d": 4,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -755,10 +755,10 @@
       "operating_margins": 14.1,
       "profit_margins": 12.2,
       "roe": 9.3,
-      "trailing_pe": 59.5,
-      "forward_pe": 18.2,
-      "peg_ratio": 3.76,
-      "ps_ratio": 7.16
+      "trailing_pe": 60.73,
+      "forward_pe": 18.58,
+      "peg_ratio": 4.17,
+      "ps_ratio": 7.31
     },
     "COIN": {
       "short_pct_of_float": 12.67,
@@ -779,9 +779,9 @@
       "profit_margins": -12.9,
       "roe": -4.7,
       "trailing_pe": null,
-      "forward_pe": 37.29,
+      "forward_pe": 37.61,
       "peg_ratio": null,
-      "ps_ratio": 4.52
+      "ps_ratio": 4.56
     },
     "CORZ": {
       "short_pct_of_float": 26.22,
@@ -802,9 +802,9 @@
       "profit_margins": -18.3,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": 61.21,
+      "forward_pe": 61.75,
       "peg_ratio": null,
-      "ps_ratio": 6.01
+      "ps_ratio": 6.51
     },
     "CRCL": {
       "short_pct_of_float": 11.86,
@@ -824,10 +824,10 @@
       "operating_margins": 11.3,
       "profit_margins": 15.3,
       "roe": 13.4,
-      "trailing_pe": 27.02,
-      "forward_pe": 31.65,
+      "trailing_pe": 27.46,
+      "forward_pe": 36.95,
       "peg_ratio": null,
-      "ps_ratio": 3.8
+      "ps_ratio": 3.86
     },
     "CRDO": {
       "short_pct_of_float": 5.87,
@@ -847,10 +847,10 @@
       "operating_margins": 30.6,
       "profit_margins": 32.9,
       "roe": 28.7,
-      "trailing_pe": 33.69,
-      "forward_pe": 10.85,
-      "peg_ratio": 0.17,
-      "ps_ratio": 10.87
+      "trailing_pe": 32.2,
+      "forward_pe": 10.37,
+      "peg_ratio": 0.19,
+      "ps_ratio": 10.39
     },
     "CRML": {
       "short_pct_of_float": 16.7,
@@ -871,17 +871,17 @@
       "profit_margins": 0.0,
       "roe": -99.2,
       "trailing_pe": null,
-      "forward_pe": -16.64,
+      "forward_pe": -17.86,
       "peg_ratio": null,
-      "ps_ratio": 239.67
+      "ps_ratio": 257.16
     },
     "CRWD": {
       "short_pct_of_float": 2.93,
       "short_ratio_days": 2.47,
       "shares_short": 29702089,
-      "insider_net_value_90d": -192084320.0,
+      "insider_net_value_90d": -196746190.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 37,
+      "insider_sell_count_90d": 38,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -893,10 +893,10 @@
       "operating_margins": -1.3,
       "profit_margins": 1.7,
       "roe": 2.3,
-      "trailing_pe": 2009.17,
-      "forward_pe": 145.3,
+      "trailing_pe": 2126.17,
+      "forward_pe": 153.73,
       "peg_ratio": null,
-      "ps_ratio": 43.25
+      "ps_ratio": 45.77
     },
     "CRWV": {
       "short_pct_of_float": 30.63,
@@ -917,9 +917,9 @@
       "profit_margins": -25.6,
       "roe": -63.9,
       "trailing_pe": null,
-      "forward_pe": -32.15,
+      "forward_pe": -34.58,
       "peg_ratio": null,
-      "ps_ratio": 2.94
+      "ps_ratio": 3.16
     },
     "DASH": {
       "short_pct_of_float": 3.64,
@@ -939,10 +939,10 @@
       "operating_margins": 6.2,
       "profit_margins": 6.2,
       "roe": 10.5,
-      "trailing_pe": 70.51,
-      "forward_pe": 22.28,
-      "peg_ratio": 3.17,
-      "ps_ratio": 4.34
+      "trailing_pe": 71.23,
+      "forward_pe": 22.51,
+      "peg_ratio": 3.25,
+      "ps_ratio": 4.39
     },
     "DDOG": {
       "short_pct_of_float": 3.99,
@@ -962,10 +962,10 @@
       "operating_margins": 2.4,
       "profit_margins": 6.1,
       "roe": 6.4,
-      "trailing_pe": 279.49,
-      "forward_pe": 62.99,
-      "peg_ratio": 5.88,
-      "ps_ratio": 16.98
+      "trailing_pe": 282.11,
+      "forward_pe": 63.82,
+      "peg_ratio": 6.35,
+      "ps_ratio": 17.14
     },
     "DELL": {
       "short_pct_of_float": 4.22,
@@ -985,10 +985,10 @@
       "operating_margins": 11.3,
       "profit_margins": 8.7,
       "roe": null,
-      "trailing_pe": 14.41,
-      "forward_pe": 10.0,
-      "peg_ratio": 0.51,
-      "ps_ratio": 1.22
+      "trailing_pe": 14.93,
+      "forward_pe": 10.19,
+      "peg_ratio": 0.55,
+      "ps_ratio": 1.23
     },
     "DIA": {
       "short_pct_of_float": null,
@@ -1008,7 +1008,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 19.0,
+      "trailing_pe": 19.2,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1034,7 +1034,7 @@
       "trailing_pe": null,
       "forward_pe": null,
       "peg_ratio": null,
-      "ps_ratio": 122.69
+      "ps_ratio": 240.73
     },
     "DRAM": {
       "short_pct_of_float": null,
@@ -1054,7 +1054,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 7.03,
+      "trailing_pe": 6.64,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1077,10 +1077,10 @@
       "operating_margins": 0.6,
       "profit_margins": 7.5,
       "roe": 8.1,
-      "trailing_pe": 32.16,
-      "forward_pe": 17.04,
-      "peg_ratio": 3.17,
-      "ps_ratio": 2.35
+      "trailing_pe": 32.76,
+      "forward_pe": 17.35,
+      "peg_ratio": 3.32,
+      "ps_ratio": 2.4
     },
     "EOSE": {
       "short_pct_of_float": 38.53,
@@ -1101,9 +1101,9 @@
       "profit_margins": 89.2,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": -5.65,
+      "forward_pe": -6.48,
       "peg_ratio": null,
-      "ps_ratio": 1.77
+      "ps_ratio": 2.03
     },
     "ETH-USD": {
       "short_pct_of_float": null,
@@ -1139,17 +1139,17 @@
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
       "pt_lowers_30d": 0,
-      "revenue_growth_yoy": -29.4,
+      "revenue_growth_yoy": -4.2,
       "earnings_growth_yoy": null,
       "earnings_growth_q": null,
-      "gross_margins": -32.4,
-      "operating_margins": -87.9,
-      "profit_margins": -113.6,
-      "roe": -21.4,
+      "gross_margins": -45.9,
+      "operating_margins": -105.0,
+      "profit_margins": -127.6,
+      "roe": -22.8,
       "trailing_pe": null,
-      "forward_pe": -6.72,
+      "forward_pe": -11.56,
       "peg_ratio": null,
-      "ps_ratio": 3.89
+      "ps_ratio": 3.69
     },
     "FIGR": {
       "short_pct_of_float": 10.77,
@@ -1169,10 +1169,10 @@
       "operating_margins": 30.8,
       "profit_margins": 32.1,
       "roe": 17.6,
-      "trailing_pe": 27.92,
-      "forward_pe": 14.89,
-      "peg_ratio": 0.24,
-      "ps_ratio": 8.2
+      "trailing_pe": 27.09,
+      "forward_pe": 14.61,
+      "peg_ratio": 0.26,
+      "ps_ratio": 8.13
     },
     "FIX": {
       "short_pct_of_float": 4.51,
@@ -1192,13 +1192,13 @@
       "operating_margins": 16.8,
       "profit_margins": 13.0,
       "roe": 58.6,
-      "trailing_pe": 26.15,
-      "forward_pe": 18.01,
-      "peg_ratio": 0.4,
-      "ps_ratio": 3.37
+      "trailing_pe": 26.29,
+      "forward_pe": 18.09,
+      "peg_ratio": 0.42,
+      "ps_ratio": 3.4
     },
     "FLEX": {
-      "short_pct_of_float": 3.13,
+      "short_pct_of_float": 3.59,
       "short_ratio_days": 1.96,
       "shares_short": 11481968,
       "insider_net_value_90d": 0.0,
@@ -1215,10 +1215,10 @@
       "operating_margins": 5.3,
       "profit_margins": 3.4,
       "roe": 19.1,
-      "trailing_pe": 31.37,
-      "forward_pe": 10.92,
-      "peg_ratio": 4.18,
-      "ps_ratio": 1.04
+      "trailing_pe": 31.95,
+      "forward_pe": 11.12,
+      "peg_ratio": 4.47,
+      "ps_ratio": 1.06
     },
     "FLY": {
       "short_pct_of_float": 12.72,
@@ -1238,10 +1238,10 @@
       "operating_margins": -94.7,
       "profit_margins": -88.4,
       "roe": -31.0,
-      "trailing_pe": 27.46,
-      "forward_pe": -13.9,
+      "trailing_pe": 30.83,
+      "forward_pe": -15.6,
       "peg_ratio": null,
-      "ps_ratio": 8.87
+      "ps_ratio": 9.96
     },
     "FNGS": {
       "short_pct_of_float": null,
@@ -1261,7 +1261,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 22.46,
+      "trailing_pe": 25.87,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1284,7 +1284,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 12.0,
+      "trailing_pe": 11.97,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1307,7 +1307,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 11.31,
+      "trailing_pe": 11.24,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1330,10 +1330,10 @@
       "operating_margins": 8.2,
       "profit_margins": 23.5,
       "roe": 93.0,
-      "trailing_pe": 21.14,
-      "forward_pe": 30.47,
+      "trailing_pe": 21.47,
+      "forward_pe": 30.94,
       "peg_ratio": 0.04,
-      "ps_ratio": 4.84
+      "ps_ratio": 4.91
     },
     "GLXY": {
       "short_pct_of_float": 23.61,
@@ -1354,7 +1354,7 @@
       "profit_margins": -1.2,
       "roe": -14.9,
       "trailing_pe": null,
-      "forward_pe": 253.75,
+      "forward_pe": 263.44,
       "peg_ratio": null,
       "ps_ratio": 0.11
     },
@@ -1376,10 +1376,10 @@
       "operating_margins": 17.4,
       "profit_margins": 24.4,
       "roe": 13.1,
-      "trailing_pe": 14.64,
-      "forward_pe": 14.54,
-      "peg_ratio": 0.22,
-      "ps_ratio": 3.08
+      "trailing_pe": 14.78,
+      "forward_pe": 14.68,
+      "peg_ratio": 0.23,
+      "ps_ratio": 3.11
     },
     "GOOG": {
       "short_pct_of_float": null,
@@ -1399,10 +1399,10 @@
       "operating_margins": 33.3,
       "profit_margins": 50.0,
       "roe": 44.3,
-      "trailing_pe": 14.38,
-      "forward_pe": 17.87,
-      "peg_ratio": 0.46,
-      "ps_ratio": 7.18
+      "trailing_pe": 14.55,
+      "forward_pe": 18.08,
+      "peg_ratio": 0.48,
+      "ps_ratio": 7.27
     },
     "GOOGL": {
       "short_pct_of_float": 1.49,
@@ -1422,10 +1422,10 @@
       "operating_margins": 33.3,
       "profit_margins": 50.0,
       "roe": 44.3,
-      "trailing_pe": 14.62,
-      "forward_pe": 18.17,
-      "peg_ratio": 0.47,
-      "ps_ratio": 7.3
+      "trailing_pe": 14.75,
+      "forward_pe": 18.33,
+      "peg_ratio": 0.49,
+      "ps_ratio": 7.37
     },
     "GS": {
       "short_pct_of_float": 1.99,
@@ -1445,10 +1445,10 @@
       "operating_margins": 39.5,
       "profit_margins": 31.2,
       "roe": 17.7,
-      "trailing_pe": 11.71,
-      "forward_pe": 10.95,
-      "peg_ratio": 4.12,
-      "ps_ratio": 3.31
+      "trailing_pe": 11.83,
+      "forward_pe": 11.07,
+      "peg_ratio": 4.23,
+      "ps_ratio": 3.34
     },
     "HIMS": {
       "short_pct_of_float": 27.94,
@@ -1469,9 +1469,9 @@
       "profit_margins": -6.7,
       "roe": -40.8,
       "trailing_pe": null,
-      "forward_pe": 43.3,
+      "forward_pe": 44.37,
       "peg_ratio": null,
-      "ps_ratio": 1.06
+      "ps_ratio": 1.09
     },
     "HOOD": {
       "short_pct_of_float": 5.2,
@@ -1491,10 +1491,10 @@
       "operating_margins": 45.7,
       "profit_margins": 39.0,
       "roe": 21.5,
-      "trailing_pe": 33.38,
-      "forward_pe": 22.24,
-      "peg_ratio": 0.34,
-      "ps_ratio": 12.83
+      "trailing_pe": 33.71,
+      "forward_pe": 22.39,
+      "peg_ratio": 0.39,
+      "ps_ratio": 12.96
     },
     "IBM": {
       "short_pct_of_float": 2.07,
@@ -1514,10 +1514,10 @@
       "operating_margins": 18.4,
       "profit_margins": 16.0,
       "roe": 34.8,
-      "trailing_pe": 23.37,
-      "forward_pe": 20.43,
-      "peg_ratio": 0.91,
-      "ps_ratio": 3.66
+      "trailing_pe": 23.6,
+      "forward_pe": 20.86,
+      "peg_ratio": 0.92,
+      "ps_ratio": 3.74
     },
     "IEF": {
       "short_pct_of_float": null,
@@ -1561,9 +1561,9 @@
       "profit_margins": -191.3,
       "roe": -25.6,
       "trailing_pe": null,
-      "forward_pe": -31.68,
+      "forward_pe": -33.24,
       "peg_ratio": null,
-      "ps_ratio": 50.84
+      "ps_ratio": 53.35
     },
     "INTC": {
       "short_pct_of_float": 3.37,
@@ -1584,9 +1584,9 @@
       "profit_margins": -20.1,
       "roe": -9.6,
       "trailing_pe": null,
-      "forward_pe": 32.71,
+      "forward_pe": 32.82,
       "peg_ratio": null,
-      "ps_ratio": 5.2
+      "ps_ratio": 5.22
     },
     "IONQ": {
       "short_pct_of_float": 12.85,
@@ -1606,10 +1606,10 @@
       "operating_margins": -306.3,
       "profit_margins": 67.1,
       "roe": 6.9,
-      "trailing_pe": 19.1,
-      "forward_pe": -22.94,
+      "trailing_pe": 21.23,
+      "forward_pe": -25.49,
       "peg_ratio": null,
-      "ps_ratio": 40.21
+      "ps_ratio": 44.68
     },
     "IREN": {
       "short_pct_of_float": 31.68,
@@ -1630,9 +1630,9 @@
       "profit_margins": -194.3,
       "roe": -33.8,
       "trailing_pe": null,
-      "forward_pe": 48.85,
+      "forward_pe": 52.52,
       "peg_ratio": null,
-      "ps_ratio": 8.05
+      "ps_ratio": 8.66
     },
     "ISRG": {
       "short_pct_of_float": 2.13,
@@ -1652,10 +1652,10 @@
       "operating_margins": 31.7,
       "profit_margins": 25.5,
       "roe": 17.9,
-      "trailing_pe": 49.6,
-      "forward_pe": 32.9,
-      "peg_ratio": 4.02,
-      "ps_ratio": 12.28
+      "trailing_pe": 51.54,
+      "forward_pe": 33.48,
+      "peg_ratio": 4.05,
+      "ps_ratio": 12.5
     },
     "ITB": {
       "short_pct_of_float": null,
@@ -1675,7 +1675,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 14.38,
+      "trailing_pe": 14.27,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1698,7 +1698,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 13.88,
+      "trailing_pe": 13.98,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1722,9 +1722,9 @@
       "profit_margins": 0.0,
       "roe": -52.1,
       "trailing_pe": null,
-      "forward_pe": -5.17,
+      "forward_pe": -5.82,
       "peg_ratio": null,
-      "ps_ratio": 22.95
+      "ps_ratio": 25.82
     },
     "JPM": {
       "short_pct_of_float": 0.98,
@@ -1744,10 +1744,10 @@
       "operating_margins": 44.8,
       "profit_margins": 34.6,
       "roe": 18.0,
-      "trailing_pe": 12.62,
-      "forward_pe": 11.73,
-      "peg_ratio": 1.43,
-      "ps_ratio": 4.19
+      "trailing_pe": 12.76,
+      "forward_pe": 11.87,
+      "peg_ratio": 1.47,
+      "ps_ratio": 4.24
     },
     "KRE": {
       "short_pct_of_float": null,
@@ -1767,7 +1767,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 10.38,
+      "trailing_pe": 10.36,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1776,9 +1776,9 @@
       "short_pct_of_float": 6.13,
       "short_ratio_days": 1.99,
       "shares_short": 10054785,
-      "insider_net_value_90d": -629509.0,
+      "insider_net_value_90d": -844862.0,
       "insider_buy_count_90d": 1,
-      "insider_sell_count_90d": 3,
+      "insider_sell_count_90d": 4,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -1790,10 +1790,10 @@
       "operating_margins": 0.8,
       "profit_margins": 1.3,
       "roe": 0.8,
-      "trailing_pe": 271.58,
-      "forward_pe": 29.27,
-      "peg_ratio": 12.48,
-      "ps_ratio": 3.73
+      "trailing_pe": 279.08,
+      "forward_pe": 30.07,
+      "peg_ratio": 12.9,
+      "ps_ratio": 3.83
     },
     "LEU": {
       "short_pct_of_float": 30.56,
@@ -1813,10 +1813,10 @@
       "operating_margins": -2.8,
       "profit_margins": 16.8,
       "roe": 10.4,
-      "trailing_pe": 21.3,
-      "forward_pe": 16.75,
-      "peg_ratio": 0.83,
-      "ps_ratio": 3.36
+      "trailing_pe": 22.9,
+      "forward_pe": 18.02,
+      "peg_ratio": 0.88,
+      "ps_ratio": 3.62
     },
     "LITE": {
       "short_pct_of_float": 7.49,
@@ -1837,9 +1837,9 @@
       "profit_margins": -175.8,
       "roe": -245.8,
       "trailing_pe": null,
-      "forward_pe": 17.44,
+      "forward_pe": 17.24,
       "peg_ratio": null,
-      "ps_ratio": 16.95
+      "ps_ratio": 16.75
     },
     "LLY": {
       "short_pct_of_float": 0.89,
@@ -1859,10 +1859,10 @@
       "operating_margins": 51.3,
       "profit_margins": 31.9,
       "roe": 86.0,
-      "trailing_pe": 43.01,
-      "forward_pe": 25.93,
-      "peg_ratio": 1.19,
-      "ps_ratio": 13.65
+      "trailing_pe": 42.68,
+      "forward_pe": 25.73,
+      "peg_ratio": 1.18,
+      "ps_ratio": 13.55
     },
     "LRCX": {
       "short_pct_of_float": 2.58,
@@ -1882,10 +1882,10 @@
       "operating_margins": 37.0,
       "profit_margins": 32.3,
       "roe": 70.1,
-      "trailing_pe": 29.75,
-      "forward_pe": 16.27,
-      "peg_ratio": 1.55,
-      "ps_ratio": 9.55
+      "trailing_pe": 29.39,
+      "forward_pe": 16.09,
+      "peg_ratio": 1.67,
+      "ps_ratio": 9.43
     },
     "LUNR": {
       "short_pct_of_float": 24.4,
@@ -1906,9 +1906,9 @@
       "profit_margins": -18.1,
       "roe": -28.1,
       "trailing_pe": null,
-      "forward_pe": -53.04,
+      "forward_pe": -61.24,
       "peg_ratio": null,
-      "ps_ratio": 2.35
+      "ps_ratio": 2.71
     },
     "LWLG": {
       "short_pct_of_float": 19.47,
@@ -1929,9 +1929,9 @@
       "profit_margins": 0.0,
       "roe": -37.2,
       "trailing_pe": null,
-      "forward_pe": -15.75,
+      "forward_pe": -16.35,
       "peg_ratio": null,
-      "ps_ratio": 1882.59
+      "ps_ratio": 1954.31
     },
     "LYFT": {
       "short_pct_of_float": 20.66,
@@ -1951,13 +1951,13 @@
       "operating_margins": -2.1,
       "profit_margins": 40.7,
       "roe": 158.1,
-      "trailing_pe": 2.32,
-      "forward_pe": 7.09,
+      "trailing_pe": 2.16,
+      "forward_pe": 7.63,
       "peg_ratio": 0.0,
-      "ps_ratio": 0.8
+      "ps_ratio": 0.82
     },
     "MARA": {
-      "short_pct_of_float": 34.35,
+      "short_pct_of_float": 39.72,
       "short_ratio_days": 2.89,
       "shares_short": 116388761,
       "insider_net_value_90d": -312839.0,
@@ -1975,35 +1975,12 @@
       "profit_margins": 0.0,
       "roe": -77.4,
       "trailing_pe": null,
-      "forward_pe": -5.82,
+      "forward_pe": -6.24,
       "peg_ratio": null,
-      "ps_ratio": 2.54
-    },
-    "MCHP": {
-      "short_pct_of_float": 9.49,
-      "short_ratio_days": 2.03,
-      "shares_short": 38633298,
-      "insider_net_value_90d": -187829.0,
-      "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 1,
-      "upgrades_30d": 0,
-      "downgrades_30d": 0,
-      "pt_raises_30d": 0,
-      "pt_lowers_30d": 0,
-      "revenue_growth_yoy": 42.2,
-      "earnings_growth_yoy": 2541.8,
-      "earnings_growth_q": 862.6,
-      "gross_margins": 62.7,
-      "operating_margins": 21.6,
-      "profit_margins": 15.0,
-      "roe": 12.6,
-      "trailing_pe": 47.82,
-      "forward_pe": 14.27,
-      "peg_ratio": 15.11,
-      "ps_ratio": 6.18
+      "ps_ratio": 2.73
     },
     "MDB": {
-      "short_pct_of_float": 3.58,
+      "short_pct_of_float": 4.02,
       "short_ratio_days": 2.28,
       "shares_short": 2801646,
       "insider_net_value_90d": -14627338.0,
@@ -2020,10 +1997,10 @@
       "operating_margins": 1.3,
       "profit_margins": 4.2,
       "roe": 4.2,
-      "trailing_pe": 181.05,
-      "forward_pe": 33.01,
+      "trailing_pe": 181.46,
+      "forward_pe": 33.08,
       "peg_ratio": null,
-      "ps_ratio": 7.4
+      "ps_ratio": 7.41
     },
     "MDY": {
       "short_pct_of_float": null,
@@ -2043,7 +2020,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 18.3,
+      "trailing_pe": 18.39,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -2089,10 +2066,10 @@
       "operating_margins": 37.8,
       "profit_margins": 31.1,
       "roe": 32.3,
-      "trailing_pe": 24.01,
-      "forward_pe": 19.79,
-      "peg_ratio": 1.45,
-      "ps_ratio": 7.45
+      "trailing_pe": 24.31,
+      "forward_pe": 20.04,
+      "peg_ratio": 1.5,
+      "ps_ratio": 7.54
     },
     "MPWR": {
       "short_pct_of_float": 4.21,
@@ -2112,33 +2089,10 @@
       "operating_margins": 29.5,
       "profit_margins": 23.9,
       "roe": 24.5,
-      "trailing_pe": 84.94,
-      "forward_pe": 33.01,
-      "peg_ratio": 2.33,
-      "ps_ratio": 20.09
-    },
-    "MRAM": {
-      "short_pct_of_float": 13.58,
-      "short_ratio_days": 4.63,
-      "shares_short": 3167847,
-      "insider_net_value_90d": -579612.0,
-      "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 3,
-      "upgrades_30d": 0,
-      "downgrades_30d": 0,
-      "pt_raises_30d": 0,
-      "pt_lowers_30d": 0,
-      "revenue_growth_yoy": 46.9,
-      "earnings_growth_yoy": null,
-      "earnings_growth_q": null,
-      "gross_margins": 52.2,
-      "operating_margins": -4.9,
-      "profit_margins": -14.3,
-      "roe": -14.8,
-      "trailing_pe": null,
-      "forward_pe": 22.0,
-      "peg_ratio": null,
-      "ps_ratio": 4.49
+      "trailing_pe": 84.81,
+      "forward_pe": 32.96,
+      "peg_ratio": 2.59,
+      "ps_ratio": 20.06
     },
     "MRNA": {
       "short_pct_of_float": 9.01,
@@ -2159,17 +2113,17 @@
       "profit_margins": -110.5,
       "roe": -34.5,
       "trailing_pe": null,
-      "forward_pe": -59.74,
+      "forward_pe": -57.48,
       "peg_ratio": null,
-      "ps_ratio": 38.79
+      "ps_ratio": 38.58
     },
     "MRVL": {
       "short_pct_of_float": 4.79,
       "short_ratio_days": 1.06,
       "shares_short": 35980548,
-      "insider_net_value_90d": -4473150.0,
+      "insider_net_value_90d": -5613900.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 3,
+      "insider_sell_count_90d": 4,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2181,10 +2135,10 @@
       "operating_margins": 18.0,
       "profit_margins": 13.6,
       "roe": 8.6,
-      "trailing_pe": 54.87,
-      "forward_pe": 20.19,
-      "peg_ratio": 18.31,
-      "ps_ratio": 15.1
+      "trailing_pe": 109.5,
+      "forward_pe": 20.25,
+      "peg_ratio": 20.33,
+      "ps_ratio": 14.97
     },
     "MSFT": {
       "short_pct_of_float": 1.08,
@@ -2204,18 +2158,18 @@
       "operating_margins": 47.1,
       "profit_margins": 41.2,
       "roe": 34.2,
-      "trailing_pe": 22.92,
-      "forward_pe": 18.15,
-      "peg_ratio": 1.34,
-      "ps_ratio": 9.41
+      "trailing_pe": 23.6,
+      "forward_pe": 18.66,
+      "peg_ratio": 1.39,
+      "ps_ratio": 9.69
     },
     "MSTR": {
       "short_pct_of_float": 7.5,
       "short_ratio_days": 1.33,
       "shares_short": 30383777,
-      "insider_net_value_90d": -987134.0,
+      "insider_net_value_90d": -1141609.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 6,
+      "insider_sell_count_90d": 7,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2228,9 +2182,9 @@
       "profit_margins": 0.0,
       "roe": -21.6,
       "trailing_pe": null,
-      "forward_pe": 3.41,
+      "forward_pe": 3.43,
       "peg_ratio": null,
-      "ps_ratio": 51.74
+      "ps_ratio": 52.05
     },
     "MU": {
       "short_pct_of_float": 2.16,
@@ -2250,10 +2204,10 @@
       "operating_margins": 74.6,
       "profit_margins": 63.8,
       "roe": 88.3,
-      "trailing_pe": 11.57,
-      "forward_pe": 4.22,
-      "peg_ratio": 0.15,
-      "ps_ratio": 7.33
+      "trailing_pe": 7.27,
+      "forward_pe": 3.91,
+      "peg_ratio": 0.1,
+      "ps_ratio": 6.87
     },
     "MXL": {
       "short_pct_of_float": 8.14,
@@ -2274,9 +2228,9 @@
       "profit_margins": -4.4,
       "roe": -5.9,
       "trailing_pe": null,
-      "forward_pe": 12.75,
+      "forward_pe": 12.41,
       "peg_ratio": null,
-      "ps_ratio": 7.55
+      "ps_ratio": 7.35
     },
     "NBIS": {
       "short_pct_of_float": 21.62,
@@ -2297,9 +2251,9 @@
       "profit_margins": 5.7,
       "roe": 1.5,
       "trailing_pe": null,
-      "forward_pe": -35.21,
+      "forward_pe": -36.53,
       "peg_ratio": null,
-      "ps_ratio": 13.69
+      "ps_ratio": 14.2
     },
     "NEM": {
       "short_pct_of_float": 2.21,
@@ -2319,18 +2273,18 @@
       "operating_margins": 55.6,
       "profit_margins": 34.7,
       "roe": 27.3,
-      "trailing_pe": 12.15,
-      "forward_pe": 10.53,
-      "peg_ratio": 0.42,
-      "ps_ratio": 4.09
+      "trailing_pe": 12.31,
+      "forward_pe": 10.68,
+      "peg_ratio": 0.43,
+      "ps_ratio": 4.14
     },
     "NET": {
-      "short_pct_of_float": 3.09,
+      "short_pct_of_float": 3.49,
       "short_ratio_days": 2.0,
       "shares_short": 8876281,
-      "insider_net_value_90d": -80726576.0,
+      "insider_net_value_90d": -85260750.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 13,
+      "insider_sell_count_90d": 14,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2343,9 +2297,9 @@
       "profit_margins": -8.7,
       "roe": -17.0,
       "trailing_pe": null,
-      "forward_pe": 188.99,
+      "forward_pe": 200.54,
       "peg_ratio": null,
-      "ps_ratio": 48.0
+      "ps_ratio": 49.16
     },
     "NFLX": {
       "short_pct_of_float": 2.26,
@@ -2365,10 +2319,10 @@
       "operating_margins": 31.3,
       "profit_margins": 29.7,
       "roe": 53.5,
-      "trailing_pe": 17.48,
-      "forward_pe": 16.1,
-      "peg_ratio": 0.67,
-      "ps_ratio": 4.99
+      "trailing_pe": 17.78,
+      "forward_pe": 16.38,
+      "peg_ratio": 0.68,
+      "ps_ratio": 5.08
     },
     "NOK": {
       "short_pct_of_float": 1.83,
@@ -2388,10 +2342,10 @@
       "operating_margins": 9.9,
       "profit_margins": 3.8,
       "roe": 3.9,
-      "trailing_pe": 50.94,
-      "forward_pe": 16.91,
-      "peg_ratio": 11.15,
-      "ps_ratio": 2.21
+      "trailing_pe": 52.19,
+      "forward_pe": 17.37,
+      "peg_ratio": 11.82,
+      "ps_ratio": 2.27
     },
     "NOW": {
       "short_pct_of_float": 2.5,
@@ -2411,18 +2365,18 @@
       "operating_margins": 12.8,
       "profit_margins": 9.4,
       "roe": 11.8,
-      "trailing_pe": 56.94,
-      "forward_pe": 16.47,
-      "peg_ratio": 1.21,
-      "ps_ratio": 5.32
+      "trailing_pe": 57.19,
+      "forward_pe": 16.61,
+      "peg_ratio": 1.26,
+      "ps_ratio": 5.35
     },
     "NTAP": {
-      "short_pct_of_float": 4.46,
+      "short_pct_of_float": 5.18,
       "short_ratio_days": 4.39,
       "shares_short": 8686244,
-      "insider_net_value_90d": -27553078.0,
+      "insider_net_value_90d": -27884098.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 13,
+      "insider_sell_count_90d": 14,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2434,10 +2388,10 @@
       "operating_margins": 26.1,
       "profit_margins": 19.6,
       "roe": 118.6,
-      "trailing_pe": 24.33,
-      "forward_pe": 15.11,
-      "peg_ratio": 1.66,
-      "ps_ratio": 4.67
+      "trailing_pe": 25.26,
+      "forward_pe": 15.69,
+      "peg_ratio": 1.78,
+      "ps_ratio": 4.85
     },
     "NVDA": {
       "short_pct_of_float": 1.44,
@@ -2457,10 +2411,10 @@
       "operating_margins": 66.1,
       "profit_margins": 62.5,
       "roe": 117.4,
-      "trailing_pe": 14.8,
-      "forward_pe": 8.29,
-      "peg_ratio": 0.14,
-      "ps_ratio": 9.14
+      "trailing_pe": 15.17,
+      "forward_pe": 8.5,
+      "peg_ratio": 0.15,
+      "ps_ratio": 9.37
     },
     "NVO": {
       "short_pct_of_float": 1.18,
@@ -2480,10 +2434,10 @@
       "operating_margins": 50.8,
       "profit_margins": 33.9,
       "roe": 58.4,
-      "trailing_pe": 10.18,
-      "forward_pe": 11.45,
+      "trailing_pe": 9.74,
+      "forward_pe": 10.96,
       "peg_ratio": 0.49,
-      "ps_ratio": 0.53
+      "ps_ratio": 0.51
     },
     "NVTS": {
       "short_pct_of_float": 20.39,
@@ -2504,9 +2458,9 @@
       "profit_margins": 0.0,
       "roe": -57.9,
       "trailing_pe": null,
-      "forward_pe": -33.3,
+      "forward_pe": -35.17,
       "peg_ratio": null,
-      "ps_ratio": 51.08
+      "ps_ratio": 53.95
     },
     "OKLO": {
       "short_pct_of_float": 20.79,
@@ -2527,9 +2481,9 @@
       "profit_margins": 0.0,
       "roe": -6.8,
       "trailing_pe": null,
-      "forward_pe": -17.79,
+      "forward_pe": -18.82,
       "peg_ratio": null,
-      "ps_ratio": 1285.82
+      "ps_ratio": 1392.02
     },
     "OKTA": {
       "short_pct_of_float": 4.86,
@@ -2549,10 +2503,10 @@
       "operating_margins": 10.0,
       "profit_margins": 11.8,
       "roe": 5.4,
-      "trailing_pe": 94.99,
-      "forward_pe": 48.56,
-      "peg_ratio": 1.11,
-      "ps_ratio": 11.76
+      "trailing_pe": 121.67,
+      "forward_pe": 50.26,
+      "peg_ratio": 1.13,
+      "ps_ratio": 12.38
     },
     "ON": {
       "short_pct_of_float": 10.29,
@@ -2572,10 +2526,10 @@
       "operating_margins": 20.4,
       "profit_margins": 10.8,
       "roe": 8.9,
-      "trailing_pe": 42.65,
-      "forward_pe": 14.97,
-      "peg_ratio": 16.81,
-      "ps_ratio": 4.33
+      "trailing_pe": 42.49,
+      "forward_pe": 15.16,
+      "peg_ratio": 18.41,
+      "ps_ratio": 4.39
     },
     "ONDS": {
       "short_pct_of_float": 39.59,
@@ -2596,9 +2550,9 @@
       "profit_margins": 33.9,
       "roe": 7.3,
       "trailing_pe": null,
-      "forward_pe": -27.23,
+      "forward_pe": -30.19,
       "peg_ratio": null,
-      "ps_ratio": 7.62
+      "ps_ratio": 8.45
     },
     "OPEN": {
       "short_pct_of_float": 27.65,
@@ -2619,9 +2573,9 @@
       "profit_margins": -49.1,
       "roe": -235.1,
       "trailing_pe": null,
-      "forward_pe": -5.09,
+      "forward_pe": -5.9,
       "peg_ratio": null,
-      "ps_ratio": 0.28
+      "ps_ratio": 0.32
     },
     "ORCL": {
       "short_pct_of_float": 2.6,
@@ -2641,10 +2595,10 @@
       "operating_margins": 35.3,
       "profit_margins": 22.8,
       "roe": 31.6,
-      "trailing_pe": 20.48,
-      "forward_pe": 11.06,
-      "peg_ratio": 1.74,
-      "ps_ratio": 4.84
+      "trailing_pe": 20.56,
+      "forward_pe": 11.1,
+      "peg_ratio": 1.85,
+      "ps_ratio": 4.86
     },
     "OSCR": {
       "short_pct_of_float": 7.38,
@@ -2664,8 +2618,8 @@
       "operating_margins": 5.4,
       "profit_margins": 4.9,
       "roe": 52.6,
-      "trailing_pe": 11.36,
-      "forward_pe": 9.88,
+      "trailing_pe": 11.15,
+      "forward_pe": 9.7,
       "peg_ratio": null,
       "ps_ratio": 0.45
     },
@@ -2688,17 +2642,17 @@
       "profit_margins": 1.0,
       "roe": -19.3,
       "trailing_pe": null,
-      "forward_pe": 45.19,
+      "forward_pe": 46.15,
       "peg_ratio": null,
-      "ps_ratio": 3.64
+      "ps_ratio": 3.72
     },
     "OUST": {
       "short_pct_of_float": 10.04,
       "short_ratio_days": 2.39,
       "shares_short": 7105625,
-      "insider_net_value_90d": -2314183.0,
+      "insider_net_value_90d": -3076879.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 6,
+      "insider_sell_count_90d": 8,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2711,9 +2665,9 @@
       "profit_margins": -20.4,
       "roe": -11.3,
       "trailing_pe": null,
-      "forward_pe": 305.26,
+      "forward_pe": 317.37,
       "peg_ratio": null,
-      "ps_ratio": 9.42
+      "ps_ratio": 9.79
     },
     "P": {
       "short_pct_of_float": 3.73,
@@ -2733,10 +2687,10 @@
       "operating_margins": 6.7,
       "profit_margins": 6.3,
       "roe": 19.3,
-      "trailing_pe": 130.95,
-      "forward_pe": 29.61,
-      "peg_ratio": 2.5,
-      "ps_ratio": 8.93
+      "trailing_pe": 155.42,
+      "forward_pe": 31.15,
+      "peg_ratio": 2.62,
+      "ps_ratio": 9.4
     },
     "PATH": {
       "short_pct_of_float": 22.98,
@@ -2756,10 +2710,10 @@
       "operating_margins": 12.5,
       "profit_margins": 14.7,
       "roe": 13.1,
-      "trailing_pe": 18.35,
-      "forward_pe": 9.94,
+      "trailing_pe": 18.61,
+      "forward_pe": 10.08,
       "peg_ratio": 1.1,
-      "ps_ratio": 2.66
+      "ps_ratio": 2.7
     },
     "PDD": {
       "short_pct_of_float": 3.27,
@@ -2779,10 +2733,10 @@
       "operating_margins": 23.2,
       "profit_margins": 20.5,
       "roe": 21.3,
-      "trailing_pe": 9.51,
-      "forward_pe": 6.84,
+      "trailing_pe": 9.65,
+      "forward_pe": 6.94,
       "peg_ratio": 0.37,
-      "ps_ratio": 0.27
+      "ps_ratio": 0.28
     },
     "PL": {
       "short_pct_of_float": 12.2,
@@ -2803,17 +2757,17 @@
       "profit_margins": -78.6,
       "roe": -69.7,
       "trailing_pe": null,
-      "forward_pe": 517.47,
+      "forward_pe": 557.05,
       "peg_ratio": null,
-      "ps_ratio": 11.16
+      "ps_ratio": 12.02
     },
     "PLTR": {
       "short_pct_of_float": 2.45,
       "short_ratio_days": 2.04,
       "shares_short": 52661487,
-      "insider_net_value_90d": -121006524.0,
+      "insider_net_value_90d": -123873002.0,
       "insider_buy_count_90d": 1,
-      "insider_sell_count_90d": 17,
+      "insider_sell_count_90d": 18,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2825,10 +2779,10 @@
       "operating_margins": 45.6,
       "profit_margins": 50.3,
       "roe": 40.9,
-      "trailing_pe": 128.16,
-      "forward_pe": 75.91,
-      "peg_ratio": 1.24,
-      "ps_ratio": 64.4
+      "trailing_pe": 137.09,
+      "forward_pe": 80.26,
+      "peg_ratio": 1.32,
+      "ps_ratio": 67.53
     },
     "POET": {
       "short_pct_of_float": 12.07,
@@ -2849,9 +2803,9 @@
       "profit_margins": 0.0,
       "roe": -16.2,
       "trailing_pe": null,
-      "forward_pe": -14.07,
+      "forward_pe": -14.3,
       "peg_ratio": null,
-      "ps_ratio": 301.23
+      "ps_ratio": 306.23
     },
     "PONY": {
       "short_pct_of_float": 9.59,
@@ -2872,9 +2826,9 @@
       "profit_margins": -133.4,
       "roe": -13.7,
       "trailing_pe": null,
-      "forward_pe": -4.37,
+      "forward_pe": -4.42,
       "peg_ratio": null,
-      "ps_ratio": 8.57
+      "ps_ratio": 8.66
     },
     "PURR": {
       "short_pct_of_float": 8.36,
@@ -2894,10 +2848,10 @@
       "operating_margins": 6252.0,
       "profit_margins": 4327.7,
       "roe": null,
-      "trailing_pe": 3.4,
-      "forward_pe": 39.12,
+      "trailing_pe": 3.46,
+      "forward_pe": 39.8,
       "peg_ratio": null,
-      "ps_ratio": 102.33
+      "ps_ratio": 104.12
     },
     "QBTS": {
       "short_pct_of_float": 27.96,
@@ -2918,17 +2872,17 @@
       "profit_margins": 0.0,
       "roe": -18.4,
       "trailing_pe": null,
-      "forward_pe": -23.76,
+      "forward_pe": -26.57,
       "peg_ratio": null,
-      "ps_ratio": 268.37
+      "ps_ratio": 300.04
     },
     "QCOM": {
       "short_pct_of_float": 3.65,
       "short_ratio_days": 2.18,
       "shares_short": 34946254,
-      "insider_net_value_90d": -3459974.0,
+      "insider_net_value_90d": -7273890.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 6,
+      "insider_sell_count_90d": 8,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -2940,10 +2894,10 @@
       "operating_margins": 20.8,
       "profit_margins": 31.6,
       "roe": 52.8,
-      "trailing_pe": 13.23,
-      "forward_pe": 13.84,
-      "peg_ratio": 1.23,
-      "ps_ratio": 4.17
+      "trailing_pe": 13.3,
+      "forward_pe": 13.91,
+      "peg_ratio": 1.32,
+      "ps_ratio": 4.19
     },
     "QNT": {
       "short_pct_of_float": null,
@@ -2964,9 +2918,9 @@
       "profit_margins": 0.0,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": -33.63,
+      "forward_pe": -39.09,
       "peg_ratio": null,
-      "ps_ratio": 532.35
+      "ps_ratio": 618.82
     },
     "QQQ": {
       "short_pct_of_float": null,
@@ -2986,7 +2940,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 25.07,
+      "trailing_pe": 25.46,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -3010,7 +2964,7 @@
       "profit_margins": 0.0,
       "roe": -34.7,
       "trailing_pe": null,
-      "forward_pe": -4.17,
+      "forward_pe": -4.43,
       "peg_ratio": null,
       "ps_ratio": null
     },
@@ -3033,9 +2987,9 @@
       "profit_margins": -171.6,
       "roe": -2.6,
       "trailing_pe": null,
-      "forward_pe": -18.36,
+      "forward_pe": -20.15,
       "peg_ratio": null,
-      "ps_ratio": 67.46
+      "ps_ratio": 74.05
     },
     "RBLX": {
       "short_pct_of_float": 2.62,
@@ -3056,9 +3010,9 @@
       "profit_margins": -16.5,
       "roe": -539.9,
       "trailing_pe": null,
-      "forward_pe": -56.89,
+      "forward_pe": -57.18,
       "peg_ratio": null,
-      "ps_ratio": 8.67
+      "ps_ratio": 8.72
     },
     "RDDT": {
       "short_pct_of_float": 15.47,
@@ -3078,10 +3032,10 @@
       "operating_margins": 29.4,
       "profit_margins": 32.1,
       "roe": 32.0,
-      "trailing_pe": 20.52,
-      "forward_pe": 11.05,
+      "trailing_pe": 22.01,
+      "forward_pe": 11.85,
       "peg_ratio": 0.16,
-      "ps_ratio": 6.28
+      "ps_ratio": 6.74
     },
     "RDW": {
       "short_pct_of_float": 21.1,
@@ -3102,9 +3056,9 @@
       "profit_margins": -52.4,
       "roe": -17.1,
       "trailing_pe": null,
-      "forward_pe": -22.14,
+      "forward_pe": -24.13,
       "peg_ratio": null,
-      "ps_ratio": 3.54
+      "ps_ratio": 3.86
     },
     "RGTI": {
       "short_pct_of_float": 20.71,
@@ -3125,9 +3079,9 @@
       "profit_margins": 0.0,
       "roe": -8.9,
       "trailing_pe": null,
-      "forward_pe": -51.37,
+      "forward_pe": -60.32,
       "peg_ratio": null,
-      "ps_ratio": 300.87
+      "ps_ratio": 353.29
     },
     "RIOT": {
       "short_pct_of_float": 15.08,
@@ -3148,9 +3102,9 @@
       "profit_margins": -210.8,
       "roe": -50.5,
       "trailing_pe": null,
-      "forward_pe": -19.4,
+      "forward_pe": -20.36,
       "peg_ratio": null,
-      "ps_ratio": 9.73
+      "ps_ratio": 10.21
     },
     "RIVN": {
       "short_pct_of_float": 15.03,
@@ -3171,9 +3125,9 @@
       "profit_margins": -45.9,
       "roe": -54.9,
       "trailing_pe": null,
-      "forward_pe": -6.77,
+      "forward_pe": -7.2,
       "peg_ratio": null,
-      "ps_ratio": 2.7
+      "ps_ratio": 2.87
     },
     "RKLB": {
       "short_pct_of_float": 7.76,
@@ -3194,9 +3148,9 @@
       "profit_margins": -25.7,
       "roe": -6.4,
       "trailing_pe": null,
-      "forward_pe": 792.82,
+      "forward_pe": 837.25,
       "peg_ratio": null,
-      "ps_ratio": 43.31
+      "ps_ratio": 45.73
     },
     "RMBS": {
       "short_pct_of_float": 5.44,
@@ -3216,10 +3170,10 @@
       "operating_margins": 36.7,
       "profit_margins": 33.4,
       "roe": 19.6,
-      "trailing_pe": 39.48,
-      "forward_pe": 24.52,
-      "peg_ratio": 4.2,
-      "ps_ratio": 12.85
+      "trailing_pe": 40.28,
+      "forward_pe": 25.01,
+      "peg_ratio": 4.57,
+      "ps_ratio": 13.11
     },
     "SITM": {
       "short_pct_of_float": 8.93,
@@ -3239,10 +3193,10 @@
       "operating_margins": 7.0,
       "profit_margins": 3.9,
       "roe": 1.2,
-      "trailing_pe": 535.76,
-      "forward_pe": 29.23,
-      "peg_ratio": 75.03,
-      "ps_ratio": 23.46
+      "trailing_pe": 530.73,
+      "forward_pe": 28.95,
+      "peg_ratio": 85.45,
+      "ps_ratio": 23.24
     },
     "SKHYNIX": {
       "short_pct_of_float": null,
@@ -3268,7 +3222,7 @@
       "ps_ratio": null
     },
     "SMCI": {
-      "short_pct_of_float": 14.17,
+      "short_pct_of_float": 16.09,
       "short_ratio_days": 1.72,
       "shares_short": 83844549,
       "insider_net_value_90d": 49941.0,
@@ -3285,10 +3239,10 @@
       "operating_margins": 8.3,
       "profit_margins": 6.8,
       "roe": 32.4,
-      "trailing_pe": 5.54,
-      "forward_pe": 3.66,
+      "trailing_pe": 5.5,
+      "forward_pe": 3.75,
       "peg_ratio": 0.06,
-      "ps_ratio": 0.31
+      "ps_ratio": 0.32
     },
     "SMR": {
       "short_pct_of_float": 26.62,
@@ -3309,9 +3263,9 @@
       "profit_margins": 0.0,
       "roe": -17.1,
       "trailing_pe": null,
-      "forward_pe": -3.63,
+      "forward_pe": -4.2,
       "peg_ratio": null,
-      "ps_ratio": 403.2
+      "ps_ratio": 466.38
     },
     "SNDK": {
       "short_pct_of_float": 5.12,
@@ -3331,18 +3285,18 @@
       "operating_margins": 72.7,
       "profit_margins": 67.0,
       "roe": 141.2,
-      "trailing_pe": 6.17,
-      "forward_pe": 2.72,
+      "trailing_pe": 5.9,
+      "forward_pe": 2.6,
       "peg_ratio": null,
-      "ps_ratio": 3.79
+      "ps_ratio": 3.63
     },
     "SNOW": {
       "short_pct_of_float": 4.73,
       "short_ratio_days": 3.41,
       "shares_short": 16448732,
-      "insider_net_value_90d": -423721093.0,
+      "insider_net_value_90d": -426909952.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 21,
+      "insider_sell_count_90d": 23,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -3355,12 +3309,12 @@
       "profit_margins": -17.2,
       "roe": -58.2,
       "trailing_pe": null,
-      "forward_pe": 90.42,
+      "forward_pe": 93.54,
       "peg_ratio": null,
-      "ps_ratio": 17.04
+      "ps_ratio": 17.63
     },
     "SOFI": {
-      "short_pct_of_float": 15.8,
+      "short_pct_of_float": 17.89,
       "short_ratio_days": 4.02,
       "shares_short": 202220563,
       "insider_net_value_90d": -784356.0,
@@ -3377,18 +3331,18 @@
       "operating_margins": 19.4,
       "profit_margins": 15.7,
       "roe": 7.4,
-      "trailing_pe": 22.93,
-      "forward_pe": 14.05,
-      "peg_ratio": 4.68,
-      "ps_ratio": 3.49
+      "trailing_pe": 23.87,
+      "forward_pe": 14.63,
+      "peg_ratio": 4.93,
+      "ps_ratio": 3.64
     },
     "SOUN": {
       "short_pct_of_float": 34.46,
       "short_ratio_days": 7.78,
       "shares_short": 155825524,
-      "insider_net_value_90d": 0.0,
+      "insider_net_value_90d": -804536.0,
       "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 0,
+      "insider_sell_count_90d": 5,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
@@ -3401,9 +3355,9 @@
       "profit_margins": -32.9,
       "roe": -12.2,
       "trailing_pe": null,
-      "forward_pe": -41.21,
+      "forward_pe": -42.95,
       "peg_ratio": null,
-      "ps_ratio": 5.7
+      "ps_ratio": 5.94
     },
     "SOXX": {
       "short_pct_of_float": null,
@@ -3423,7 +3377,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 25.71,
+      "trailing_pe": 25.7,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -3469,10 +3423,10 @@
       "operating_margins": 1.8,
       "profit_margins": -8.6,
       "roe": null,
-      "trailing_pe": 635.04,
-      "forward_pe": 55.58,
+      "trailing_pe": 641.67,
+      "forward_pe": 52.84,
       "peg_ratio": null,
-      "ps_ratio": 64.6
+      "ps_ratio": 65.27
     },
     "SPY": {
       "short_pct_of_float": null,
@@ -3492,7 +3446,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 21.82,
+      "trailing_pe": 22.07,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -3515,10 +3469,10 @@
       "operating_margins": -0.4,
       "profit_margins": -5.9,
       "roe": -8.0,
-      "trailing_pe": 702.5,
-      "forward_pe": 9.71,
+      "trailing_pe": 689.75,
+      "forward_pe": 9.18,
       "peg_ratio": null,
-      "ps_ratio": 0.77
+      "ps_ratio": 0.76
     },
     "STM": {
       "short_pct_of_float": 1.65,
@@ -3538,10 +3492,10 @@
       "operating_margins": 7.9,
       "profit_margins": 3.8,
       "roe": 3.0,
-      "trailing_pe": 81.54,
-      "forward_pe": 16.77,
+      "trailing_pe": 82.58,
+      "forward_pe": 16.98,
       "peg_ratio": null,
-      "ps_ratio": 3.03
+      "ps_ratio": 3.07
     },
     "STRL": {
       "short_pct_of_float": 6.83,
@@ -3561,10 +3515,10 @@
       "operating_margins": 18.6,
       "profit_margins": 12.9,
       "roe": 45.0,
-      "trailing_pe": 17.85,
-      "forward_pe": 11.41,
-      "peg_ratio": 0.31,
-      "ps_ratio": 2.25
+      "trailing_pe": 17.77,
+      "forward_pe": 11.36,
+      "peg_ratio": 0.33,
+      "ps_ratio": 2.24
     },
     "STX": {
       "short_pct_of_float": 3.42,
@@ -3584,10 +3538,10 @@
       "operating_margins": 40.5,
       "profit_margins": 31.9,
       "roe": 259.4,
-      "trailing_pe": 33.08,
-      "forward_pe": 9.65,
-      "peg_ratio": 1.3,
-      "ps_ratio": 10.49
+      "trailing_pe": 32.17,
+      "forward_pe": 9.56,
+      "peg_ratio": 1.45,
+      "ps_ratio": 10.21
     },
     "TDC": {
       "short_pct_of_float": 16.17,
@@ -3607,10 +3561,10 @@
       "operating_margins": 14.5,
       "profit_margins": 27.2,
       "roe": 109.6,
-      "trailing_pe": 6.4,
-      "forward_pe": 10.27,
+      "trailing_pe": 6.96,
+      "forward_pe": 10.91,
       "peg_ratio": 0.19,
-      "ps_ratio": 1.7
+      "ps_ratio": 1.81
     },
     "TEM": {
       "short_pct_of_float": 25.46,
@@ -3631,9 +3585,9 @@
       "profit_margins": -12.5,
       "roe": -37.5,
       "trailing_pe": null,
-      "forward_pe": 7074.19,
+      "forward_pe": 7280.65,
       "peg_ratio": null,
-      "ps_ratio": 8.72
+      "ps_ratio": 8.97
     },
     "TLT": {
       "short_pct_of_float": null,
@@ -3654,7 +3608,7 @@
       "profit_margins": null,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": -4029.0,
+      "forward_pe": -4017.0,
       "peg_ratio": null,
       "ps_ratio": null
     },
@@ -3676,10 +3630,10 @@
       "operating_margins": 3.4,
       "profit_margins": 3.1,
       "roe": 3.8,
-      "trailing_pe": 417.81,
-      "forward_pe": 173.69,
-      "peg_ratio": 35.84,
-      "ps_ratio": 14.35
+      "trailing_pe": 437.03,
+      "forward_pe": 181.68,
+      "peg_ratio": 37.07,
+      "ps_ratio": 15.01
     },
     "TSM": {
       "short_pct_of_float": 0.67,
@@ -3699,9 +3653,9 @@
       "operating_margins": 58.0,
       "profit_margins": 51.1,
       "roe": 41.9,
-      "trailing_pe": 23.14,
-      "forward_pe": 15.24,
-      "peg_ratio": 0.62,
+      "trailing_pe": 23.01,
+      "forward_pe": 15.16,
+      "peg_ratio": 0.66,
       "ps_ratio": 0.37
     },
     "TTD": {
@@ -3722,10 +3676,10 @@
       "operating_margins": 18.8,
       "profit_margins": 11.0,
       "roe": 12.4,
-      "trailing_pe": 21.57,
-      "forward_pe": 12.33,
-      "peg_ratio": 5.31,
-      "ps_ratio": 2.32
+      "trailing_pe": 22.79,
+      "forward_pe": 13.03,
+      "peg_ratio": 5.45,
+      "ps_ratio": 2.45
     },
     "TTMI": {
       "short_pct_of_float": 6.98,
@@ -3745,10 +3699,10 @@
       "operating_margins": 11.1,
       "profit_margins": 7.0,
       "roe": 14.3,
-      "trailing_pe": 29.64,
-      "forward_pe": 8.89,
-      "peg_ratio": 0.98,
-      "ps_ratio": 2.04
+      "trailing_pe": 30.19,
+      "forward_pe": 9.05,
+      "peg_ratio": 1.1,
+      "ps_ratio": 2.08
     },
     "U": {
       "short_pct_of_float": 6.63,
@@ -3769,9 +3723,9 @@
       "profit_margins": -15.6,
       "roe": -9.7,
       "trailing_pe": null,
-      "forward_pe": 18.06,
+      "forward_pe": 18.88,
       "peg_ratio": null,
-      "ps_ratio": 9.64
+      "ps_ratio": 10.17
     },
     "UBER": {
       "short_pct_of_float": 2.25,
@@ -3791,10 +3745,10 @@
       "operating_margins": 12.4,
       "profit_margins": 6.1,
       "roe": 12.3,
-      "trailing_pe": 35.5,
-      "forward_pe": 13.38,
-      "peg_ratio": 0.71,
-      "ps_ratio": 2.13
+      "trailing_pe": 35.19,
+      "forward_pe": 13.59,
+      "peg_ratio": 0.72,
+      "ps_ratio": 2.16
     },
     "UMAC": {
       "short_pct_of_float": 23.16,
@@ -3815,32 +3769,9 @@
       "profit_margins": -75.9,
       "roe": -14.0,
       "trailing_pe": null,
-      "forward_pe": -144.86,
+      "forward_pe": -156.35,
       "peg_ratio": null,
-      "ps_ratio": 12.76
-    },
-    "UMC": {
-      "short_pct_of_float": 1.91,
-      "short_ratio_days": 2.66,
-      "shares_short": 44613673,
-      "insider_net_value_90d": null,
-      "insider_buy_count_90d": 0,
-      "insider_sell_count_90d": 0,
-      "upgrades_30d": 0,
-      "downgrades_30d": 0,
-      "pt_raises_30d": 0,
-      "pt_lowers_30d": 0,
-      "revenue_growth_yoy": 25.6,
-      "earnings_growth_yoy": 9.8,
-      "earnings_growth_q": 9.7,
-      "gross_margins": 31.7,
-      "operating_margins": 21.5,
-      "profit_margins": 31.9,
-      "roe": 20.4,
-      "trailing_pe": 12.79,
-      "forward_pe": 15.21,
-      "peg_ratio": 0.93,
-      "ps_ratio": 0.13
+      "ps_ratio": 13.77
     },
     "UPST": {
       "short_pct_of_float": 30.92,
@@ -3860,17 +3791,17 @@
       "operating_margins": 7.7,
       "profit_margins": 4.7,
       "roe": 8.0,
-      "trailing_pe": 28.56,
-      "forward_pe": 5.93,
-      "peg_ratio": 0.2,
-      "ps_ratio": 1.25
+      "trailing_pe": 29.46,
+      "forward_pe": 6.18,
+      "peg_ratio": 0.21,
+      "ps_ratio": 1.28
     },
     "USAR": {
       "short_pct_of_float": 18.64,
       "short_ratio_days": 3.77,
       "shares_short": 69745510,
-      "insider_net_value_90d": 1781269.0,
-      "insider_buy_count_90d": 1,
+      "insider_net_value_90d": 4599269.0,
+      "insider_buy_count_90d": 3,
       "insider_sell_count_90d": 1,
       "upgrades_30d": 0,
       "downgrades_30d": 0,
@@ -3884,9 +3815,9 @@
       "profit_margins": 0.0,
       "roe": -5.0,
       "trailing_pe": null,
-      "forward_pe": -23.57,
+      "forward_pe": -8.18,
       "peg_ratio": null,
-      "ps_ratio": 114.94
+      "ps_ratio": 118.19
     },
     "VELO": {
       "short_pct_of_float": 37.7,
@@ -3907,7 +3838,7 @@
       "profit_margins": -86.2,
       "roe": -66.3,
       "trailing_pe": null,
-      "forward_pe": -3.15,
+      "forward_pe": -3.16,
       "peg_ratio": null,
       "ps_ratio": 1.36
     },
@@ -3929,10 +3860,10 @@
       "operating_margins": 12.2,
       "profit_margins": 8.8,
       "roe": 46.9,
-      "trailing_pe": 7.9,
-      "forward_pe": 6.78,
-      "peg_ratio": 0.52,
-      "ps_ratio": 0.66
+      "trailing_pe": 8.13,
+      "forward_pe": 6.98,
+      "peg_ratio": 0.55,
+      "ps_ratio": 0.68
     },
     "VOYG": {
       "short_pct_of_float": 26.41,
@@ -3953,9 +3884,9 @@
       "profit_margins": -79.0,
       "roe": -37.7,
       "trailing_pe": null,
-      "forward_pe": -12.02,
+      "forward_pe": -14.32,
       "peg_ratio": null,
-      "ps_ratio": 5.35
+      "ps_ratio": 6.37
     },
     "VRT": {
       "short_pct_of_float": 3.75,
@@ -3975,10 +3906,10 @@
       "operating_margins": 21.1,
       "profit_margins": 16.0,
       "roe": 46.6,
-      "trailing_pe": 36.05,
-      "forward_pe": 19.2,
-      "peg_ratio": 0.52,
-      "ps_ratio": 5.59
+      "trailing_pe": 35.85,
+      "forward_pe": 19.43,
+      "peg_ratio": 0.54,
+      "ps_ratio": 5.63
     },
     "VST": {
       "short_pct_of_float": 3.13,
@@ -3998,10 +3929,10 @@
       "operating_margins": 23.0,
       "profit_margins": 13.1,
       "roe": 46.3,
-      "trailing_pe": 18.31,
-      "forward_pe": 14.19,
-      "peg_ratio": 1.62,
-      "ps_ratio": 2.23
+      "trailing_pe": 18.9,
+      "forward_pe": 14.22,
+      "peg_ratio": 1.68,
+      "ps_ratio": 2.31
     },
     "WDC": {
       "short_pct_of_float": 3.24,
@@ -4021,10 +3952,10 @@
       "operating_margins": 40.9,
       "profit_margins": 69.2,
       "roe": 129.6,
-      "trailing_pe": 13.37,
-      "forward_pe": 9.57,
-      "peg_ratio": 0.29,
-      "ps_ratio": 9.82
+      "trailing_pe": 12.84,
+      "forward_pe": 9.2,
+      "peg_ratio": 0.31,
+      "ps_ratio": 9.44
     },
     "WULF": {
       "short_pct_of_float": 32.91,
@@ -4045,9 +3976,9 @@
       "profit_margins": 0.0,
       "roe": -140.5,
       "trailing_pe": null,
-      "forward_pe": -50.05,
+      "forward_pe": -39.44,
       "peg_ratio": null,
-      "ps_ratio": 27.09
+      "ps_ratio": 29.54
     },
     "WYFI": {
       "short_pct_of_float": 45.27,
@@ -4068,9 +3999,9 @@
       "profit_margins": -134.1,
       "roe": -29.7,
       "trailing_pe": null,
-      "forward_pe": 72.6,
+      "forward_pe": 75.67,
       "peg_ratio": null,
-      "ps_ratio": 4.86
+      "ps_ratio": 5.06
     },
     "XBI": {
       "short_pct_of_float": null,
@@ -4113,7 +4044,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 12.94,
+      "trailing_pe": 13.24,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -4136,7 +4067,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 15.41,
+      "trailing_pe": 15.6,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -4159,7 +4090,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 25.46,
+      "trailing_pe": 25.89,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -4183,9 +4114,9 @@
       "profit_margins": 0.0,
       "roe": -70.7,
       "trailing_pe": null,
-      "forward_pe": -8.25,
+      "forward_pe": -9.21,
       "peg_ratio": null,
-      "ps_ratio": 140.86
+      "ps_ratio": 155.95
     },
     "XOP": {
       "short_pct_of_float": null,
@@ -4205,8 +4136,8 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 7.49,
-      "forward_pe": -15674.0,
+      "trailing_pe": 7.65,
+      "forward_pe": -16000.0,
       "peg_ratio": null,
       "ps_ratio": null
     },
@@ -4228,7 +4159,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 14.52,
+      "trailing_pe": 14.71,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null

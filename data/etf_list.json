@@ -1,40 +1,36 @@
 {
-  "updated_at": "2026-12-18T07:09:23+09:00",
-  "total": 217,
-  "stale_issuers": [
-    "Defiance"
-  ],
+  "updated_at": "2026-12-19T07:08:30+09:00",
+  "total": 214,
+  "stale_issuers": [],
   "per_issuer": {
     "Direxion": {
       "count": 25,
-      "ms": 169,
+      "ms": 236,
       "ok": true
     },
     "GraniteShares": {
       "count": 38,
-      "ms": 505,
+      "ms": 252,
       "ok": true
     },
     "Defiance": {
       "count": 36,
-      "scraped": 0,
-      "ok": false,
-      "fellback": true,
-      "reason": "empty"
+      "ms": 10926,
+      "ok": true
     },
     "REX": {
       "count": 28,
-      "ms": 250,
+      "ms": 240,
       "ok": true
     },
     "Tradr": {
-      "count": 74,
-      "ms": 272,
+      "count": 71,
+      "ms": 301,
       "ok": true
     },
     "LeverageShares": {
       "count": 11,
-      "ms": 528,
+      "ms": 680,
       "ok": true
     },
     "3X": {
@@ -618,9 +614,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/ama/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "ANEL",
@@ -629,9 +623,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/anel/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "AVGX",
@@ -640,9 +632,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/avgx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "HIMZ",
@@ -651,9 +641,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/himz/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "IONX",
@@ -662,9 +650,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/ionx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "LLYX",
@@ -673,9 +659,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/llyx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "LNOK",
@@ -684,9 +668,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/lnok/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "LUNL",
@@ -695,9 +677,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/lunl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "MRNX",
@@ -706,9 +686,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/mrnx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "MSTX",
@@ -717,9 +695,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/mstx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "OKLL",
@@ -728,9 +704,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/okll/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "ORCX",
@@ -739,9 +713,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/orcx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "NVOX",
@@ -750,9 +722,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/nvox/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "OSCX",
@@ -761,9 +731,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/oscx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "PLU",
@@ -772,9 +740,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/plu/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "POEL",
@@ -783,9 +749,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/poel/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "RGTX",
@@ -794,9 +758,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/rgtx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "RIOX",
@@ -805,9 +767,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/riox/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "RKLX",
@@ -816,9 +776,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/rklx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "SMCX",
@@ -827,9 +785,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/smcx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "SOFX",
@@ -838,9 +794,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/sofx/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "SOUX",
@@ -849,9 +803,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/soux/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "VSTL",
@@ -860,9 +812,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/vstl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "AMKL",
@@ -871,9 +821,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/amkl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "HOOX",
@@ -882,9 +830,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/hoox/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "AMPU",
@@ -893,9 +839,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/ampu/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "ASTY",
@@ -904,9 +848,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/asty/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "DRAL",
@@ -915,9 +857,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/dral/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "INFH",
@@ -926,9 +866,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/infh/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "OSSL",
@@ -937,9 +875,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/ossl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "OUSL",
@@ -948,9 +884,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/ousl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "PUR",
@@ -959,9 +893,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/pur/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "STXL",
@@ -970,9 +902,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/stxl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "UMAL",
@@ -981,20 +911,7 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/umal/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
-    },
-    {
-      "ticker_2x": "VELL",
-      "name": "VELL | Defiance Daily Target 2X Long VELO ETF",
-      "underlying": "VELO",
-      "issuer": "Defiance",
-      "url": "https://www.defianceetfs.com/vell/",
-      "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
     },
     {
       "ticker_2x": "WYFL",
@@ -1003,9 +920,16 @@
       "issuer": "Defiance",
       "url": "https://www.defianceetfs.com/wyfl/",
       "expense_ratio": null,
-      "leverage": 2,
-      "stale": true,
-      "last_ok": "2026-12-17T07:09:36+09:00"
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "VELL",
+      "name": "VELL | Defiance Daily Target 2X Long VELO ETF",
+      "underlying": "VELO",
+      "issuer": "Defiance",
+      "url": "https://www.defianceetfs.com/vell/",
+      "expense_ratio": null,
+      "leverage": 2
     },
     {
       "ticker_2x": "MSTU",
@@ -1629,24 +1553,6 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "MCHU",
-      "name": "MCHU Tradr 2X Long MCHP Daily ETF",
-      "underlying": "MCHP",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/mchu?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "MRAX",
-      "name": "MRAX Tradr 2X Long MRAM Daily ETF",
-      "underlying": "MRAM",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/mrax?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
       "ticker_2x": "NVTX",
       "name": "NVTX Tradr 2X Long NVTS Daily ETF",
       "underlying": "NVTS",
@@ -1679,15 +1585,6 @@
       "underlying": "SITM",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/sitx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "UMCU",
-      "name": "UMCU Tradr 2X Long UMC Daily ETF",
-      "underlying": "UMC",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/umcu?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
