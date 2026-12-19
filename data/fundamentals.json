@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:16:51+09:00",
+  "updated_at": "2026-12-20T07:16:35+09:00",
   "tickers": {
     "AAOI": {
       "short_pct_of_float": 23.0,
@@ -42,7 +42,7 @@
       "operating_margins": 33.0,
       "profit_margins": 27.6,
       "roe": 142.3,
-      "trailing_pe": 37.61,
+      "trailing_pe": 36.59,
       "forward_pe": 31.95,
       "peg_ratio": 3.71,
       "ps_ratio": 10.25
@@ -89,7 +89,7 @@
       "profit_margins": 29.6,
       "roe": 28.2,
       "trailing_pe": 95.11,
-      "forward_pe": 33.18,
+      "forward_pe": 33.26,
       "peg_ratio": 0.88,
       "ps_ratio": 27.02
     },
@@ -111,7 +111,7 @@
       "operating_margins": 32.9,
       "profit_margins": 29.3,
       "roe": 43.4,
-      "trailing_pe": 26.01,
+      "trailing_pe": 25.87,
       "forward_pe": 13.24,
       "peg_ratio": 1.78,
       "ps_ratio": 7.5
@@ -135,7 +135,7 @@
       "profit_margins": 16.8,
       "roe": 12.0,
       "trailing_pe": 109.58,
-      "forward_pe": 29.13,
+      "forward_pe": 29.07,
       "peg_ratio": 14.32,
       "ps_ratio": 18.68
     },
@@ -157,7 +157,7 @@
       "operating_margins": 9.5,
       "profit_margins": 8.3,
       "roe": 13.6,
-      "trailing_pe": 13.37,
+      "trailing_pe": 13.53,
       "forward_pe": 11.99,
       "peg_ratio": 7.58,
       "ps_ratio": 1.1
@@ -203,7 +203,7 @@
       "operating_margins": 13.1,
       "profit_margins": 16.9,
       "roe": 27.4,
-      "trailing_pe": 21.03,
+      "trailing_pe": 21.37,
       "forward_pe": 24.19,
       "peg_ratio": 0.57,
       "ps_ratio": 3.58
@@ -226,7 +226,7 @@
       "operating_margins": 43.8,
       "profit_margins": 40.0,
       "roe": 33.5,
-      "trailing_pe": 60.64,
+      "trailing_pe": 58.91,
       "forward_pe": 37.29,
       "peg_ratio": 1.36,
       "ps_ratio": 24.04
@@ -272,7 +272,7 @@
       "operating_margins": 28.7,
       "profit_margins": 18.0,
       "roe": 40.1,
-      "trailing_pe": 34.18,
+      "trailing_pe": 33.6,
       "forward_pe": 21.42,
       "peg_ratio": 1.07,
       "ps_ratio": 5.87
@@ -296,7 +296,7 @@
       "profit_margins": -53.0,
       "roe": -13.6,
       "trailing_pe": null,
-      "forward_pe": -17.17,
+      "forward_pe": -15.47,
       "peg_ratio": null,
       "ps_ratio": 4.25
     },
@@ -318,7 +318,7 @@
       "operating_margins": 77.8,
       "profit_margins": 65.9,
       "roe": 210.1,
-      "trailing_pe": 33.11,
+      "trailing_pe": 30.32,
       "forward_pe": 23.43,
       "peg_ratio": 0.11,
       "ps_ratio": 21.41
@@ -410,7 +410,7 @@
       "operating_margins": 19.6,
       "profit_margins": 18.5,
       "roe": 6.1,
-      "trailing_pe": 84.12,
+      "trailing_pe": 79.27,
       "forward_pe": 16.18,
       "peg_ratio": 8.21,
       "ps_ratio": 15.85
@@ -439,7 +439,7 @@
       "ps_ratio": 0.19
     },
     "BB": {
-      "short_pct_of_float": 5.31,
+      "short_pct_of_float": 5.34,
       "short_ratio_days": 2.53,
       "shares_short": 31095571,
       "insider_net_value_90d": -3022781.0,
@@ -453,13 +453,13 @@
       "earnings_growth_yoy": 50.0,
       "earnings_growth_q": 38.7,
       "gross_margins": 78.7,
-      "operating_margins": 20.2,
+      "operating_margins": 18.6,
       "profit_margins": 13.5,
       "roe": 11.3,
       "trailing_pe": 97.85,
       "forward_pe": 53.96,
-      "peg_ratio": 0.4,
-      "ps_ratio": 11.74
+      "peg_ratio": 1.25,
+      "ps_ratio": 11.68
     },
     "BE": {
       "short_pct_of_float": 9.54,
@@ -480,7 +480,7 @@
       "profit_margins": 13.5,
       "roe": 39.6,
       "trailing_pe": 129.01,
-      "forward_pe": 39.76,
+      "forward_pe": 39.53,
       "peg_ratio": 0.07,
       "ps_ratio": 16.43
     },
@@ -503,7 +503,7 @@
       "profit_margins": -273.8,
       "roe": -24.6,
       "trailing_pe": null,
-      "forward_pe": 31.79,
+      "forward_pe": 36.03,
       "peg_ratio": null,
       "ps_ratio": 11.93
     },
@@ -618,7 +618,7 @@
       "profit_margins": 12.8,
       "roe": 18.3,
       "trailing_pe": 22.0,
-      "forward_pe": 20.45,
+      "forward_pe": 20.42,
       "peg_ratio": 0.66,
       "ps_ratio": 2.81
     },
@@ -709,7 +709,7 @@
       "operating_margins": 8.3,
       "profit_margins": 6.8,
       "roe": 30.2,
-      "trailing_pe": 23.0,
+      "trailing_pe": 20.33,
       "forward_pe": 10.93,
       "peg_ratio": 0.32,
       "ps_ratio": 1.69
@@ -755,7 +755,7 @@
       "operating_margins": 14.1,
       "profit_margins": 12.2,
       "roe": 9.3,
-      "trailing_pe": 60.73,
+      "trailing_pe": 59.5,
       "forward_pe": 18.58,
       "peg_ratio": 4.17,
       "ps_ratio": 7.31
@@ -802,7 +802,7 @@
       "profit_margins": -18.3,
       "roe": null,
       "trailing_pe": null,
-      "forward_pe": 61.75,
+      "forward_pe": 66.25,
       "peg_ratio": null,
       "ps_ratio": 6.51
     },
@@ -825,7 +825,7 @@
       "profit_margins": 15.3,
       "roe": 13.4,
       "trailing_pe": 27.46,
-      "forward_pe": 36.95,
+      "forward_pe": 32.16,
       "peg_ratio": null,
       "ps_ratio": 3.86
     },
@@ -847,7 +847,7 @@
       "operating_margins": 30.6,
       "profit_margins": 32.9,
       "roe": 28.7,
-      "trailing_pe": 32.2,
+      "trailing_pe": 33.69,
       "forward_pe": 10.37,
       "peg_ratio": 0.19,
       "ps_ratio": 10.39
@@ -893,7 +893,7 @@
       "operating_margins": -1.3,
       "profit_margins": 1.7,
       "roe": 2.3,
-      "trailing_pe": 2126.17,
+      "trailing_pe": 1962.62,
       "forward_pe": 153.73,
       "peg_ratio": null,
       "ps_ratio": 45.77
@@ -939,7 +939,7 @@
       "operating_margins": 6.2,
       "profit_margins": 6.2,
       "roe": 10.5,
-      "trailing_pe": 71.23,
+      "trailing_pe": 70.65,
       "forward_pe": 22.51,
       "peg_ratio": 3.25,
       "ps_ratio": 4.39
@@ -963,7 +963,7 @@
       "profit_margins": 6.1,
       "roe": 6.4,
       "trailing_pe": 282.11,
-      "forward_pe": 63.82,
+      "forward_pe": 63.59,
       "peg_ratio": 6.35,
       "ps_ratio": 17.14
     },
@@ -985,8 +985,8 @@
       "operating_margins": 11.3,
       "profit_margins": 8.7,
       "roe": null,
-      "trailing_pe": 14.93,
-      "forward_pe": 10.19,
+      "trailing_pe": 13.78,
+      "forward_pe": 10.14,
       "peg_ratio": 0.55,
       "ps_ratio": 1.23
     },
@@ -1077,7 +1077,7 @@
       "operating_margins": 0.6,
       "profit_margins": 7.5,
       "roe": 8.1,
-      "trailing_pe": 32.76,
+      "trailing_pe": 32.28,
       "forward_pe": 17.35,
       "peg_ratio": 3.32,
       "ps_ratio": 2.4
@@ -1129,7 +1129,7 @@
       "ps_ratio": null
     },
     "FCEL": {
-      "short_pct_of_float": 29.64,
+      "short_pct_of_float": 29.66,
       "short_ratio_days": 4.63,
       "shares_short": 23663368,
       "insider_net_value_90d": -46250.0,
@@ -1147,9 +1147,9 @@
       "profit_margins": -127.6,
       "roe": -22.8,
       "trailing_pe": null,
-      "forward_pe": -11.56,
+      "forward_pe": -9.08,
       "peg_ratio": null,
-      "ps_ratio": 3.69
+      "ps_ratio": 3.7
     },
     "FIGR": {
       "short_pct_of_float": 10.77,
@@ -1169,8 +1169,8 @@
       "operating_margins": 30.8,
       "profit_margins": 32.1,
       "roe": 17.6,
-      "trailing_pe": 27.09,
-      "forward_pe": 14.61,
+      "trailing_pe": 27.95,
+      "forward_pe": 14.75,
       "peg_ratio": 0.26,
       "ps_ratio": 8.13
     },
@@ -1192,8 +1192,8 @@
       "operating_margins": 16.8,
       "profit_margins": 13.0,
       "roe": 58.6,
-      "trailing_pe": 26.29,
-      "forward_pe": 18.09,
+      "trailing_pe": 26.31,
+      "forward_pe": 18.12,
       "peg_ratio": 0.42,
       "ps_ratio": 3.4
     },
@@ -1238,7 +1238,7 @@
       "operating_margins": -94.7,
       "profit_margins": -88.4,
       "roe": -31.0,
-      "trailing_pe": 30.83,
+      "trailing_pe": 27.62,
       "forward_pe": -15.6,
       "peg_ratio": null,
       "ps_ratio": 9.96
@@ -1261,7 +1261,7 @@
       "operating_margins": null,
       "profit_margins": null,
       "roe": null,
-      "trailing_pe": 25.87,
+      "trailing_pe": 22.75,
       "forward_pe": null,
       "peg_ratio": null,
       "ps_ratio": null
@@ -1446,7 +1446,7 @@
       "profit_margins": 31.2,
       "roe": 17.7,
       "trailing_pe": 11.83,
-      "forward_pe": 11.07,
+      "forward_pe": 11.09,
       "peg_ratio": 4.23,
       "ps_ratio": 3.34
     },
@@ -1491,8 +1491,8 @@
       "operating_margins": 45.7,
       "profit_margins": 39.0,
       "roe": 21.5,
-      "trailing_pe": 33.71,
-      "forward_pe": 22.39,
+      "trailing_pe": 33.4,
+      "forward_pe": 22.58,
       "peg_ratio": 0.39,
       "ps_ratio": 12.96
     },
@@ -1606,7 +1606,7 @@
       "operating_margins": -306.3,
       "profit_margins": 67.1,
       "roe": 6.9,
-      "trailing_pe": 21.23,
+      "trailing_pe": 19.13,
       "forward_pe": -25.49,
       "peg_ratio": null,
       "ps_ratio": 44.68
@@ -1652,7 +1652,7 @@
       "operating_margins": 31.7,
       "profit_margins": 25.5,
       "roe": 17.9,
-      "trailing_pe": 51.54,
+      "trailing_pe": 50.48,
       "forward_pe": 33.48,
       "peg_ratio": 4.05,
       "ps_ratio": 12.5
@@ -1744,7 +1744,7 @@
       "operating_margins": 44.8,
       "profit_margins": 34.6,
       "roe": 18.0,
-      "trailing_pe": 12.76,
+      "trailing_pe": 12.62,
       "forward_pe": 11.87,
       "peg_ratio": 1.47,
       "ps_ratio": 4.24
@@ -1859,7 +1859,7 @@
       "operating_margins": 51.3,
       "profit_margins": 31.9,
       "roe": 86.0,
-      "trailing_pe": 42.68,
+      "trailing_pe": 43.0,
       "forward_pe": 25.73,
       "peg_ratio": 1.18,
       "ps_ratio": 13.55
@@ -1883,7 +1883,7 @@
       "profit_margins": 32.3,
       "roe": 70.1,
       "trailing_pe": 29.39,
-      "forward_pe": 16.09,
+      "forward_pe": 16.07,
       "peg_ratio": 1.67,
       "ps_ratio": 9.43
     },
@@ -1951,8 +1951,8 @@
       "operating_margins": -2.1,
       "profit_margins": 40.7,
       "roe": 158.1,
-      "trailing_pe": 2.16,
-      "forward_pe": 7.63,
+      "trailing_pe": 2.38,
+      "forward_pe": 7.26,
       "peg_ratio": 0.0,
       "ps_ratio": 0.82
     },
@@ -2089,7 +2089,7 @@
       "operating_margins": 29.5,
       "profit_margins": 23.9,
       "roe": 24.5,
-      "trailing_pe": 84.81,
+      "trailing_pe": 84.3,
       "forward_pe": 32.96,
       "peg_ratio": 2.59,
       "ps_ratio": 20.06
@@ -2113,7 +2113,7 @@
       "profit_margins": -110.5,
       "roe": -34.5,
       "trailing_pe": null,
-      "forward_pe": -57.48,
+      "forward_pe": -59.42,
       "peg_ratio": null,
       "ps_ratio": 38.58
     },
@@ -2135,10 +2135,10 @@
       "operating_margins": 18.0,
       "profit_margins": 13.6,
       "roe": 8.6,
-      "trailing_pe": 109.5,
-      "forward_pe": 20.25,
+      "trailing_pe": 54.41,
+      "forward_pe": 20.02,
       "peg_ratio": 20.33,
-      "ps_ratio": 14.97
+      "ps_ratio": 14.96
     },
     "MSFT": {
       "short_pct_of_float": 1.08,
@@ -2159,7 +2159,7 @@
       "profit_margins": 41.2,
       "roe": 34.2,
       "trailing_pe": 23.6,
-      "forward_pe": 18.66,
+      "forward_pe": 18.68,
       "peg_ratio": 1.39,
       "ps_ratio": 9.69
     },
@@ -2197,17 +2197,17 @@
       "downgrades_30d": 0,
       "pt_raises_30d": 0,
       "pt_lowers_30d": 0,
-      "revenue_growth_yoy": 379.3,
-      "earnings_growth_yoy": 1059.5,
-      "earnings_growth_q": 1077.8,
-      "gross_margins": 80.7,
-      "operating_margins": 74.6,
-      "profit_margins": 63.8,
-      "roe": 88.3,
-      "trailing_pe": 7.27,
+      "revenue_growth_yoy": 366.3,
+      "earnings_growth_yoy": 795.4,
+      "earnings_growth_q": 801.0,
+      "gross_margins": 84.6,
+      "operating_margins": 79.7,
+      "profit_margins": 69.3,
+      "roe": 104.5,
+      "trailing_pe": 7.76,
       "forward_pe": 3.91,
       "peg_ratio": 0.1,
-      "ps_ratio": 6.87
+      "ps_ratio": 4.98
     },
     "MXL": {
       "short_pct_of_float": 8.14,
@@ -2274,7 +2274,7 @@
       "profit_margins": 34.7,
       "roe": 27.3,
       "trailing_pe": 12.31,
-      "forward_pe": 10.68,
+      "forward_pe": 10.67,
       "peg_ratio": 0.43,
       "ps_ratio": 4.14
     },
@@ -2297,7 +2297,7 @@
       "profit_margins": -8.7,
       "roe": -17.0,
       "trailing_pe": null,
-      "forward_pe": 200.54,
+      "forward_pe": 193.09,
       "peg_ratio": null,
       "ps_ratio": 49.16
     },
@@ -2319,7 +2319,7 @@
       "operating_margins": 31.3,
       "profit_margins": 29.7,
       "roe": 53.5,
-      "trailing_pe": 17.78,
+      "trailing_pe": 17.48,
       "forward_pe": 16.38,
       "peg_ratio": 0.68,
       "ps_ratio": 5.08
@@ -2343,7 +2343,7 @@
       "profit_margins": 3.8,
       "roe": 3.9,
       "trailing_pe": 52.19,
-      "forward_pe": 17.37,
+      "forward_pe": 17.32,
       "peg_ratio": 11.82,
       "ps_ratio": 2.27
     },
@@ -2366,7 +2366,7 @@
       "profit_margins": 9.4,
       "roe": 11.8,
       "trailing_pe": 57.19,
-      "forward_pe": 16.61,
+      "forward_pe": 16.54,
       "peg_ratio": 1.26,
       "ps_ratio": 5.35
     },
@@ -2388,7 +2388,7 @@
       "operating_margins": 26.1,
       "profit_margins": 19.6,
       "roe": 118.6,
-      "trailing_pe": 25.26,
+      "trailing_pe": 24.33,
       "forward_pe": 15.69,
       "peg_ratio": 1.78,
       "ps_ratio": 4.85
@@ -2411,7 +2411,7 @@
       "operating_margins": 66.1,
       "profit_margins": 62.5,
       "roe": 117.4,
-      "trailing_pe": 15.17,
+      "trailing_pe": 14.8,
       "forward_pe": 8.5,
       "peg_ratio": 0.15,
       "ps_ratio": 9.37
@@ -2481,7 +2481,7 @@
       "profit_margins": 0.0,
       "roe": -6.8,
       "trailing_pe": null,
-      "forward_pe": -18.82,
+      "forward_pe": -19.26,
       "peg_ratio": null,
       "ps_ratio": 1392.02
     },
@@ -2503,8 +2503,8 @@
       "operating_margins": 10.0,
       "profit_margins": 11.8,
       "roe": 5.4,
-      "trailing_pe": 121.67,
-      "forward_pe": 50.26,
+      "trailing_pe": 99.95,
+      "forward_pe": 51.1,
       "peg_ratio": 1.13,
       "ps_ratio": 12.38
     },
@@ -2526,8 +2526,8 @@
       "operating_margins": 20.4,
       "profit_margins": 10.8,
       "roe": 8.9,
-      "trailing_pe": 42.49,
-      "forward_pe": 15.16,
+      "trailing_pe": 43.25,
+      "forward_pe": 15.18,
       "peg_ratio": 18.41,
       "ps_ratio": 4.39
     },
@@ -2595,7 +2595,7 @@
       "operating_margins": 35.3,
       "profit_margins": 22.8,
       "roe": 31.6,
-      "trailing_pe": 20.56,
+      "trailing_pe": 20.49,
       "forward_pe": 11.1,
       "peg_ratio": 1.85,
       "ps_ratio": 4.86
@@ -2618,7 +2618,7 @@
       "operating_margins": 5.4,
       "profit_margins": 4.9,
       "roe": 52.6,
-      "trailing_pe": 11.15,
+      "trailing_pe": 11.35,
       "forward_pe": 9.7,
       "peg_ratio": null,
       "ps_ratio": 0.45
@@ -2710,7 +2710,7 @@
       "operating_margins": 12.5,
       "profit_margins": 14.7,
       "roe": 13.1,
-      "trailing_pe": 18.61,
+      "trailing_pe": 18.24,
       "forward_pe": 10.08,
       "peg_ratio": 1.1,
       "ps_ratio": 2.7
@@ -2733,7 +2733,7 @@
       "operating_margins": 23.2,
       "profit_margins": 20.5,
       "roe": 21.3,
-      "trailing_pe": 9.65,
+      "trailing_pe": 9.51,
       "forward_pe": 6.94,
       "peg_ratio": 0.37,
       "ps_ratio": 0.28
@@ -2757,7 +2757,7 @@
       "profit_margins": -78.6,
       "roe": -69.7,
       "trailing_pe": null,
-      "forward_pe": 557.05,
+      "forward_pe": 529.2,
       "peg_ratio": null,
       "ps_ratio": 12.02
     },
@@ -2779,8 +2779,8 @@
       "operating_margins": 45.6,
       "profit_margins": 50.3,
       "roe": 40.9,
-      "trailing_pe": 137.09,
-      "forward_pe": 80.26,
+      "trailing_pe": 134.38,
+      "forward_pe": 79.6,
       "peg_ratio": 1.32,
       "ps_ratio": 67.53
     },
@@ -2848,7 +2848,7 @@
       "operating_margins": 6252.0,
       "profit_margins": 4327.7,
       "roe": null,
-      "trailing_pe": 3.46,
+      "trailing_pe": 3.4,
       "forward_pe": 39.8,
       "peg_ratio": null,
       "ps_ratio": 104.12
@@ -3239,7 +3239,7 @@
       "operating_margins": 8.3,
       "profit_margins": 6.8,
       "roe": 32.4,
-      "trailing_pe": 5.5,
+      "trailing_pe": 5.68,
       "forward_pe": 3.75,
       "peg_ratio": 0.06,
       "ps_ratio": 0.32
@@ -3424,7 +3424,7 @@
       "profit_margins": -8.6,
       "roe": null,
       "trailing_pe": 641.67,
-      "forward_pe": 52.84,
+      "forward_pe": 56.16,
       "peg_ratio": null,
       "ps_ratio": 65.27
     },
@@ -3470,7 +3470,7 @@
       "profit_margins": -5.9,
       "roe": -8.0,
       "trailing_pe": 689.75,
-      "forward_pe": 9.18,
+      "forward_pe": 9.53,
       "peg_ratio": null,
       "ps_ratio": 0.76
     },
@@ -3492,7 +3492,7 @@
       "operating_margins": 7.9,
       "profit_margins": 3.8,
       "roe": 3.0,
-      "trailing_pe": 82.58,
+      "trailing_pe": 81.16,
       "forward_pe": 16.98,
       "peg_ratio": null,
       "ps_ratio": 3.07
@@ -3539,7 +3539,7 @@
       "profit_margins": 31.9,
       "roe": 259.4,
       "trailing_pe": 32.17,
-      "forward_pe": 9.56,
+      "forward_pe": 9.39,
       "peg_ratio": 1.45,
       "ps_ratio": 10.21
     },
@@ -3653,7 +3653,7 @@
       "operating_margins": 58.0,
       "profit_margins": 51.1,
       "roe": 41.9,
-      "trailing_pe": 23.01,
+      "trailing_pe": 23.15,
       "forward_pe": 15.16,
       "peg_ratio": 0.66,
       "ps_ratio": 0.37
@@ -3676,7 +3676,7 @@
       "operating_margins": 18.8,
       "profit_margins": 11.0,
       "roe": 12.4,
-      "trailing_pe": 22.79,
+      "trailing_pe": 21.53,
       "forward_pe": 13.03,
       "peg_ratio": 5.45,
       "ps_ratio": 2.45
@@ -3723,7 +3723,7 @@
       "profit_margins": -15.6,
       "roe": -9.7,
       "trailing_pe": null,
-      "forward_pe": 18.88,
+      "forward_pe": 19.04,
       "peg_ratio": null,
       "ps_ratio": 10.17
     },
@@ -3745,7 +3745,7 @@
       "operating_margins": 12.4,
       "profit_margins": 6.1,
       "roe": 12.3,
-      "trailing_pe": 35.19,
+      "trailing_pe": 36.04,
       "forward_pe": 13.59,
       "peg_ratio": 0.72,
       "ps_ratio": 2.16
@@ -3792,7 +3792,7 @@
       "profit_margins": 4.7,
       "roe": 8.0,
       "trailing_pe": 29.46,
-      "forward_pe": 6.18,
+      "forward_pe": 6.11,
       "peg_ratio": 0.21,
       "ps_ratio": 1.28
     },
@@ -3815,7 +3815,7 @@
       "profit_margins": 0.0,
       "roe": -5.0,
       "trailing_pe": null,
-      "forward_pe": -8.18,
+      "forward_pe": -24.24,
       "peg_ratio": null,
       "ps_ratio": 118.19
     },
@@ -3906,8 +3906,8 @@
       "operating_margins": 21.1,
       "profit_margins": 16.0,
       "roe": 46.6,
-      "trailing_pe": 35.85,
-      "forward_pe": 19.43,
+      "trailing_pe": 36.33,
+      "forward_pe": 19.35,
       "peg_ratio": 0.54,
       "ps_ratio": 5.63
     },
@@ -3929,7 +3929,7 @@
       "operating_margins": 23.0,
       "profit_margins": 13.1,
       "roe": 46.3,
-      "trailing_pe": 18.9,
+      "trailing_pe": 18.31,
       "forward_pe": 14.22,
       "peg_ratio": 1.68,
       "ps_ratio": 2.31
@@ -3952,7 +3952,7 @@
       "operating_margins": 40.9,
       "profit_margins": 69.2,
       "roe": 129.6,
-      "trailing_pe": 12.84,
+      "trailing_pe": 13.37,
       "forward_pe": 9.2,
       "peg_ratio": 0.31,
       "ps_ratio": 9.44
@@ -3976,7 +3976,7 @@
       "profit_margins": 0.0,
       "roe": -140.5,
       "trailing_pe": null,
-      "forward_pe": -39.44,
+      "forward_pe": -54.56,
       "peg_ratio": null,
       "ps_ratio": 29.54
     },
@@ -4114,7 +4114,7 @@
       "profit_margins": 0.0,
       "roe": -70.7,
       "trailing_pe": null,
-      "forward_pe": -9.21,
+      "forward_pe": -9.13,
       "peg_ratio": null,
       "ps_ratio": 155.95
     },
