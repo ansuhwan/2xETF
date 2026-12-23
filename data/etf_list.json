@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-23T07:10:20+09:00",
+  "updated_at": "2026-12-24T07:10:20+09:00",
   "total": 214,
   "stale_issuers": [],
   "per_issuer": {
     "Direxion": {
       "count": 25,
-      "ms": 306,
+      "ms": 290,
       "ok": true
     },
     "GraniteShares": {
       "count": 38,
-      "ms": 261,
+      "ms": 272,
       "ok": true
     },
     "Defiance": {
       "count": 36,
-      "ms": 12400,
+      "ms": 6971,
       "ok": true
     },
     "REX": {
       "count": 28,
-      "ms": 250,
+      "ms": 228,
       "ok": true
     },
     "Tradr": {
       "count": 71,
-      "ms": 279,
+      "ms": 484,
       "ok": true
     },
     "LeverageShares": {
       "count": 11,
-      "ms": 542,
+      "ms": 500,
       "ok": true
     },
     "3X": {
@@ -1202,11 +1202,29 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "APPX",
-      "name": "APPX Tradr 2X Long APP Daily ETF",
-      "underlying": "APP",
+      "ticker_2x": "USAX",
+      "name": "USAX Tradr 2X Long USAR Daily ETF",
+      "underlying": "USAR",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/appx?hsLang=en",
+      "url": "https://www.tradretfs.com/usax?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "ASTX",
+      "name": "ASTX Tradr 2X Long ASTS Daily ETF",
+      "underlying": "ASTS",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/astx?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "QNTU",
+      "name": "QNTU Tradr 2X Long QNT Daily ETF",
+      "underlying": "QNT",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/qntu?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1220,11 +1238,20 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "NEBX",
-      "name": "NEBX Tradr 2X Long NBIS Daily ETF",
-      "underlying": "NBIS",
+      "ticker_2x": "AXTX",
+      "name": "AXTX Tradr 2X Long AXTI Daily ETF",
+      "underlying": "AXTI",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/nebx?hsLang=en",
+      "url": "https://www.tradretfs.com/axtx?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "APPX",
+      "name": "APPX Tradr 2X Long APP Daily ETF",
+      "underlying": "APP",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/appx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1238,20 +1265,11 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "CBRX",
-      "name": "CBRX Tradr 2X Long CBRS Daily ETF",
-      "underlying": "CBRS",
+      "ticker_2x": "LRCU",
+      "name": "LRCX Tradr 2X Long LRCU Daily ETF",
+      "underlying": "LRCU",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/cbrx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "QNTU",
-      "name": "QNTU Tradr 2X Long QNT Daily ETF",
-      "underlying": "QNT",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/qntu?hsLang=en",
+      "url": "https://www.tradretfs.com/lrcu?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1418,15 +1436,6 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "USAX",
-      "name": "USAX Tradr 2X Long USAR Daily ETF",
-      "underlying": "USAR",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/usax?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
       "ticker_2x": "APLX",
       "name": "APLX Tradr 2X Long APLD Daily ETF",
       "underlying": "APLD",
@@ -1459,6 +1468,15 @@
       "underlying": "IREN",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/irex?hsLang=en",
+      "expense_ratio": null,
+      "leverage": 2
+    },
+    {
+      "ticker_2x": "NEBX",
+      "name": "NEBX Tradr 2X Long NBIS Daily ETF",
+      "underlying": "NBIS",
+      "issuer": "Tradr",
+      "url": "https://www.tradretfs.com/nebx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1526,11 +1544,11 @@
       "leverage": 2
     },
     {
-      "ticker_2x": "AXTX",
-      "name": "AXTX Tradr 2X Long AXTI Daily ETF",
-      "underlying": "AXTI",
+      "ticker_2x": "CBRX",
+      "name": "CBRX Tradr 2X Long CBRS Daily ETF",
+      "underlying": "CBRS",
       "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/axtx?hsLang=en",
+      "url": "https://www.tradretfs.com/cbrx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1540,15 +1558,6 @@
       "underlying": "ALAB",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/labx?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "LRCU",
-      "name": "LRCU Tradr 2X Long LRCX Daily ETF",
-      "underlying": "LRCX",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/lrcu?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
@@ -1621,15 +1630,6 @@
       "underlying": "TEM",
       "issuer": "Tradr",
       "url": "https://www.tradretfs.com/temt?hsLang=en",
-      "expense_ratio": null,
-      "leverage": 2
-    },
-    {
-      "ticker_2x": "ASTX",
-      "name": "ASTX Tradr 2X Long ASTS Daily ETF",
-      "underlying": "ASTS",
-      "issuer": "Tradr",
-      "url": "https://www.tradretfs.com/astx?hsLang=en",
       "expense_ratio": null,
       "leverage": 2
     },
