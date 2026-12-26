@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:14:52+09:00",
+  "updated_at": "2026-12-27T07:14:34+09:00",
   "tickers": {
     "AAOI": {
       "expiration": "2026-12-31",
@@ -9,11 +9,11 @@
       "put_oi": 2507,
       "pc_ratio_vol": 0.53,
       "pc_ratio_oi": 0.47,
-      "atm_iv": 76.8,
-      "atm_call_iv": 76.4,
-      "atm_put_iv": 77.1,
-      "call_oi_prev": 9180,
-      "put_oi_prev": 4060
+      "atm_iv": 82.9,
+      "atm_call_iv": 82.4,
+      "atm_put_iv": 83.4,
+      "call_oi_prev": 5387,
+      "put_oi_prev": 2507
     },
     "AAPL": {
       "expiration": "2026-12-28",
@@ -23,11 +23,11 @@
       "put_oi": 2628,
       "pc_ratio_vol": 0.56,
       "pc_ratio_oi": 0.42,
-      "atm_iv": 10.6,
-      "atm_call_iv": 10.6,
-      "atm_put_iv": 10.6,
-      "call_oi_prev": 30764,
-      "put_oi_prev": 13836
+      "atm_iv": 12.3,
+      "atm_call_iv": 12.3,
+      "atm_put_iv": 12.3,
+      "call_oi_prev": 6325,
+      "put_oi_prev": 2628
     },
     "ACHR": {
       "expiration": "2026-12-31",
@@ -37,11 +37,11 @@
       "put_oi": 1975,
       "pc_ratio_vol": 5.3,
       "pc_ratio_oi": 0.17,
-      "atm_iv": 66.5,
-      "atm_call_iv": 51.6,
-      "atm_put_iv": 81.3,
-      "call_oi_prev": 13496,
-      "put_oi_prev": 1696
+      "atm_iv": 71.5,
+      "atm_call_iv": 55.5,
+      "atm_put_iv": 87.5,
+      "call_oi_prev": 11422,
+      "put_oi_prev": 1975
     },
     "ALAB": {
       "expiration": "2026-12-31",
@@ -51,11 +51,11 @@
       "put_oi": 4390,
       "pc_ratio_vol": 1.61,
       "pc_ratio_oi": 1.89,
-      "atm_iv": 63.3,
-      "atm_call_iv": 61.6,
-      "atm_put_iv": 65.1,
-      "call_oi_prev": 8169,
-      "put_oi_prev": 5580
+      "atm_iv": 68.4,
+      "atm_call_iv": 66.5,
+      "atm_put_iv": 70.3,
+      "call_oi_prev": 2318,
+      "put_oi_prev": 4390
     },
     "AMAT": {
       "expiration": "2026-12-31",
@@ -65,11 +65,11 @@
       "put_oi": 3170,
       "pc_ratio_vol": 0.72,
       "pc_ratio_oi": 0.58,
-      "atm_iv": 46.4,
-      "atm_call_iv": 48.6,
-      "atm_put_iv": 44.2,
-      "call_oi_prev": 10499,
-      "put_oi_prev": 5134
+      "atm_iv": 50.1,
+      "atm_call_iv": 52.5,
+      "atm_put_iv": 47.7,
+      "call_oi_prev": 5451,
+      "put_oi_prev": 3170
     },
     "AMD": {
       "expiration": "2026-12-28",
@@ -79,11 +79,11 @@
       "put_oi": 3816,
       "pc_ratio_vol": 0.61,
       "pc_ratio_oi": 0.83,
-      "atm_iv": 31.9,
-      "atm_call_iv": 33.3,
-      "atm_put_iv": 30.6,
-      "call_oi_prev": 25792,
-      "put_oi_prev": 25545
+      "atm_iv": 36.9,
+      "atm_call_iv": 38.5,
+      "atm_put_iv": 35.3,
+      "call_oi_prev": 4602,
+      "put_oi_prev": 3816
     },
     "AMKR": {
       "expiration": "2026-12-31",
@@ -93,11 +93,11 @@
       "put_oi": 1137,
       "pc_ratio_vol": 2.8,
       "pc_ratio_oi": 0.86,
-      "atm_iv": 54.1,
-      "atm_call_iv": 56.8,
-      "atm_put_iv": 51.4,
-      "call_oi_prev": 1416,
-      "put_oi_prev": 887
+      "atm_iv": 52.9,
+      "atm_call_iv": 50.2,
+      "atm_put_iv": 55.5,
+      "call_oi_prev": 1326,
+      "put_oi_prev": 1137
     },
     "AMPX": {
       "expiration": "2026-12-31",
@@ -107,11 +107,11 @@
       "put_oi": 488,
       "pc_ratio_vol": 0.96,
       "pc_ratio_oi": 0.06,
-      "atm_iv": 72.5,
-      "atm_call_iv": 77.7,
-      "atm_put_iv": 67.2,
-      "call_oi_prev": 3246,
-      "put_oi_prev": 1270
+      "atm_iv": 78.3,
+      "atm_call_iv": 84.0,
+      "atm_put_iv": 72.7,
+      "call_oi_prev": 8236,
+      "put_oi_prev": 488
     },
     "AMZN": {
       "expiration": "2026-12-28",
@@ -121,11 +121,11 @@
       "put_oi": 1521,
       "pc_ratio_vol": 0.6,
       "pc_ratio_oi": 0.28,
-      "atm_iv": 13.4,
-      "atm_call_iv": 13.8,
-      "atm_put_iv": 13.0,
-      "call_oi_prev": 13069,
-      "put_oi_prev": 9509
+      "atm_iv": 15.4,
+      "atm_call_iv": 15.9,
+      "atm_put_iv": 15.0,
+      "call_oi_prev": 5381,
+      "put_oi_prev": 1521
     },
     "ANET": {
       "expiration": "2026-12-31",
@@ -135,11 +135,11 @@
       "put_oi": 3867,
       "pc_ratio_vol": 0.36,
       "pc_ratio_oi": 0.92,
-      "atm_iv": 37.6,
-      "atm_call_iv": 38.4,
-      "atm_put_iv": 36.9,
-      "call_oi_prev": 5373,
-      "put_oi_prev": 4111
+      "atm_iv": 40.6,
+      "atm_call_iv": 41.4,
+      "atm_put_iv": 39.9,
+      "call_oi_prev": 4221,
+      "put_oi_prev": 3867
     },
     "APH": {
       "expiration": "2026-12-31",
@@ -149,11 +149,11 @@
       "put_oi": 285,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.08,
-      "atm_iv": 39.6,
-      "atm_call_iv": 39.6,
-      "atm_put_iv": 39.6,
-      "call_oi_prev": 1073,
-      "put_oi_prev": 890
+      "atm_iv": 42.8,
+      "atm_call_iv": 42.7,
+      "atm_put_iv": 42.8,
+      "call_oi_prev": 3618,
+      "put_oi_prev": 285
     },
     "APLD": {
       "expiration": "2026-12-31",
@@ -163,11 +163,11 @@
       "put_oi": 3926,
       "pc_ratio_vol": 0.3,
       "pc_ratio_oi": 0.23,
-      "atm_iv": 77.6,
-      "atm_call_iv": 76.4,
-      "atm_put_iv": 78.7,
-      "call_oi_prev": 38280,
-      "put_oi_prev": 11370
+      "atm_iv": 83.7,
+      "atm_call_iv": 82.4,
+      "atm_put_iv": 85.0,
+      "call_oi_prev": 16816,
+      "put_oi_prev": 3926
     },
     "APP": {
       "expiration": "2026-12-31",
@@ -177,11 +177,11 @@
       "put_oi": 2290,
       "pc_ratio_vol": 0.59,
       "pc_ratio_oi": 0.74,
-      "atm_iv": 42.2,
-      "atm_call_iv": 45.0,
-      "atm_put_iv": 39.5,
-      "call_oi_prev": 5854,
-      "put_oi_prev": 8714
+      "atm_iv": 45.7,
+      "atm_call_iv": 48.6,
+      "atm_put_iv": 42.7,
+      "call_oi_prev": 3088,
+      "put_oi_prev": 2290
     },
     "ASTS": {
       "expiration": "2026-12-31",
@@ -191,11 +191,11 @@
       "put_oi": 6355,
       "pc_ratio_vol": 0.75,
       "pc_ratio_oi": 0.51,
-      "atm_iv": 75.6,
-      "atm_call_iv": 76.4,
-      "atm_put_iv": 74.8,
-      "call_oi_prev": 18307,
-      "put_oi_prev": 10568
+      "atm_iv": 81.7,
+      "atm_call_iv": 82.5,
+      "atm_put_iv": 80.9,
+      "call_oi_prev": 12498,
+      "put_oi_prev": 6355
     },
     "AUR": {
       "expiration": "2026-12-31",
@@ -205,11 +205,11 @@
       "put_oi": 1102,
       "pc_ratio_vol": 2.36,
       "pc_ratio_oi": 0.33,
-      "atm_iv": 51.6,
-      "atm_call_iv": 51.6,
-      "atm_put_iv": 51.6,
-      "call_oi_prev": 2982,
-      "put_oi_prev": 246
+      "atm_iv": 56.3,
+      "atm_call_iv": 56.3,
+      "atm_put_iv": 56.3,
+      "call_oi_prev": 3296,
+      "put_oi_prev": 1102
     },
     "AVGO": {
       "expiration": "2026-12-28",
@@ -219,11 +219,11 @@
       "put_oi": 2424,
       "pc_ratio_vol": 0.35,
       "pc_ratio_oi": 0.59,
-      "atm_iv": 22.1,
-      "atm_call_iv": 23.1,
-      "atm_put_iv": 21.2,
-      "call_oi_prev": 9555,
-      "put_oi_prev": 15005
+      "atm_iv": 25.6,
+      "atm_call_iv": 26.7,
+      "atm_put_iv": 24.5,
+      "call_oi_prev": 4131,
+      "put_oi_prev": 2424
     },
     "AXTI": {
       "expiration": "2026-12-31",
@@ -233,11 +233,11 @@
       "put_oi": 1194,
       "pc_ratio_vol": 0.27,
       "pc_ratio_oi": 0.57,
-      "atm_iv": 74.7,
-      "atm_call_iv": 80.9,
-      "atm_put_iv": 68.5,
-      "call_oi_prev": 4896,
-      "put_oi_prev": 1998
+      "atm_iv": 80.6,
+      "atm_call_iv": 87.3,
+      "atm_put_iv": 73.9,
+      "call_oi_prev": 2106,
+      "put_oi_prev": 1194
     },
     "BABA": {
       "expiration": "2026-12-31",
@@ -247,11 +247,11 @@
       "put_oi": 6415,
       "pc_ratio_vol": 0.91,
       "pc_ratio_oi": 0.45,
-      "atm_iv": 31.9,
-      "atm_call_iv": 32.3,
-      "atm_put_iv": 31.5,
-      "call_oi_prev": 22099,
-      "put_oi_prev": 12855
+      "atm_iv": 34.5,
+      "atm_call_iv": 34.9,
+      "atm_put_iv": 34.0,
+      "call_oi_prev": 14339,
+      "put_oi_prev": 6415
     },
     "BB": {
       "expiration": "2026-12-31",
@@ -261,11 +261,11 @@
       "put_oi": 6034,
       "pc_ratio_vol": 0.19,
       "pc_ratio_oi": 0.37,
-      "atm_iv": 57.8,
-      "atm_call_iv": 60.9,
-      "atm_put_iv": 54.7,
-      "call_oi_prev": 22323,
-      "put_oi_prev": 12376
+      "atm_iv": 62.6,
+      "atm_call_iv": 66.0,
+      "atm_put_iv": 59.2,
+      "call_oi_prev": 16354,
+      "put_oi_prev": 6034
     },
     "BE": {
       "expiration": "2026-12-31",
@@ -275,11 +275,11 @@
       "put_oi": 8454,
       "pc_ratio_vol": 0.73,
       "pc_ratio_oi": 0.47,
-      "atm_iv": 61.6,
-      "atm_call_iv": 61.3,
-      "atm_put_iv": 61.9,
-      "call_oi_prev": 20235,
-      "put_oi_prev": 18834
+      "atm_iv": 66.5,
+      "atm_call_iv": 66.2,
+      "atm_put_iv": 66.8,
+      "call_oi_prev": 17854,
+      "put_oi_prev": 8454
     },
     "BLSH": {
       "expiration": "2026-12-31",
@@ -289,11 +289,11 @@
       "put_oi": 1533,
       "pc_ratio_vol": 2.65,
       "pc_ratio_oi": 1.01,
-      "atm_iv": 54.8,
-      "atm_call_iv": 56.3,
-      "atm_put_iv": 53.3,
-      "call_oi_prev": 758,
-      "put_oi_prev": 403
+      "atm_iv": 59.0,
+      "atm_call_iv": 60.7,
+      "atm_put_iv": 57.4,
+      "call_oi_prev": 1521,
+      "put_oi_prev": 1533
     },
     "BMNR": {
       "expiration": "2026-12-31",
@@ -303,11 +303,11 @@
       "put_oi": 9849,
       "pc_ratio_vol": 0.23,
       "pc_ratio_oi": 0.54,
-      "atm_iv": 73.8,
-      "atm_call_iv": 73.8,
-      "atm_put_iv": 73.8,
-      "call_oi_prev": 34505,
-      "put_oi_prev": 22042
+      "atm_iv": 79.7,
+      "atm_call_iv": 79.7,
+      "atm_put_iv": 79.7,
+      "call_oi_prev": 18097,
+      "put_oi_prev": 9849
     },
     "BTDR": {
       "expiration": "2026-12-31",
@@ -317,11 +317,11 @@
       "put_oi": 697,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.39,
-      "atm_iv": 110.6,
-      "atm_call_iv": 103.9,
-      "atm_put_iv": 117.2,
-      "call_oi_prev": 4778,
-      "put_oi_prev": 34685
+      "atm_iv": 119.5,
+      "atm_call_iv": 112.5,
+      "atm_put_iv": 126.6,
+      "call_oi_prev": 1771,
+      "put_oi_prev": 697
     },
     "CBRS": {
       "expiration": "2026-12-31",
@@ -331,11 +331,11 @@
       "put_oi": 5186,
       "pc_ratio_vol": 0.79,
       "pc_ratio_oi": 0.48,
-      "atm_iv": 65.0,
-      "atm_call_iv": 64.1,
-      "atm_put_iv": 66.0,
-      "call_oi_prev": 16354,
-      "put_oi_prev": 10970
+      "atm_iv": 70.2,
+      "atm_call_iv": 69.2,
+      "atm_put_iv": 71.3,
+      "call_oi_prev": 10733,
+      "put_oi_prev": 5186
     },
     "CEG": {
       "expiration": "2026-12-31",
@@ -345,11 +345,11 @@
       "put_oi": 993,
       "pc_ratio_vol": 0.63,
       "pc_ratio_oi": 0.59,
-      "atm_iv": 34.2,
-      "atm_call_iv": 35.3,
-      "atm_put_iv": 33.1,
-      "call_oi_prev": 2480,
-      "put_oi_prev": 1480
+      "atm_iv": 36.9,
+      "atm_call_iv": 38.1,
+      "atm_put_iv": 35.7,
+      "call_oi_prev": 1682,
+      "put_oi_prev": 993
     },
     "CELH": {
       "expiration": "2026-12-31",
@@ -359,11 +359,11 @@
       "put_oi": 2568,
       "pc_ratio_vol": 1.23,
       "pc_ratio_oi": 1.04,
-      "atm_iv": 47.0,
-      "atm_call_iv": 49.3,
-      "atm_put_iv": 44.6,
-      "call_oi_prev": 4746,
-      "put_oi_prev": 1232
+      "atm_iv": 50.7,
+      "atm_call_iv": 53.3,
+      "atm_put_iv": 48.1,
+      "call_oi_prev": 2458,
+      "put_oi_prev": 2568
     },
     "CIEN": {
       "expiration": "2026-12-31",
@@ -373,11 +373,11 @@
       "put_oi": 5575,
       "pc_ratio_vol": 1.12,
       "pc_ratio_oi": 1.45,
-      "atm_iv": 53.7,
-      "atm_call_iv": 53.5,
-      "atm_put_iv": 53.9,
-      "call_oi_prev": 3767,
-      "put_oi_prev": 6219
+      "atm_iv": 58.0,
+      "atm_call_iv": 57.8,
+      "atm_put_iv": 58.2,
+      "call_oi_prev": 3838,
+      "put_oi_prev": 5575
     },
     "CIFR": {
       "expiration": "2026-12-31",
@@ -387,11 +387,11 @@
       "put_oi": 4927,
       "pc_ratio_vol": 0.4,
       "pc_ratio_oi": 0.14,
-      "atm_iv": 87.9,
-      "atm_call_iv": 87.9,
-      "atm_put_iv": 87.9,
-      "call_oi_prev": 29091,
-      "put_oi_prev": 12897
+      "atm_iv": 94.9,
+      "atm_call_iv": 94.9,
+      "atm_put_iv": 94.9,
+      "call_oi_prev": 34614,
+      "put_oi_prev": 4927
     },
     "CLS": {
       "expiration": "2026-12-31",
@@ -401,11 +401,11 @@
       "put_oi": 1320,
       "pc_ratio_vol": 0.3,
       "pc_ratio_oi": 0.32,
-      "atm_iv": 56.3,
-      "atm_call_iv": 53.6,
-      "atm_put_iv": 59.0,
-      "call_oi_prev": 3616,
-      "put_oi_prev": 2264
+      "atm_iv": 54.0,
+      "atm_call_iv": 57.9,
+      "atm_put_iv": 50.1,
+      "call_oi_prev": 4129,
+      "put_oi_prev": 1320
     },
     "CLSK": {
       "expiration": "2026-12-31",
@@ -415,11 +415,11 @@
       "put_oi": 4645,
       "pc_ratio_vol": 0.2,
       "pc_ratio_oi": 0.76,
-      "atm_iv": 91.4,
-      "atm_call_iv": 85.9,
-      "atm_put_iv": 96.9,
-      "call_oi_prev": 38842,
-      "put_oi_prev": 4466
+      "atm_iv": 98.8,
+      "atm_call_iv": 93.0,
+      "atm_put_iv": 104.7,
+      "call_oi_prev": 6103,
+      "put_oi_prev": 4645
     },
     "COHR": {
       "expiration": "2026-12-31",
@@ -429,11 +429,11 @@
       "put_oi": 4583,
       "pc_ratio_vol": 0.31,
       "pc_ratio_oi": 0.72,
-      "atm_iv": 59.6,
-      "atm_call_iv": 58.7,
-      "atm_put_iv": 60.5,
-      "call_oi_prev": 7769,
-      "put_oi_prev": 4847
+      "atm_iv": 64.3,
+      "atm_call_iv": 63.4,
+      "atm_put_iv": 65.3,
+      "call_oi_prev": 6405,
+      "put_oi_prev": 4583
     },
     "COIN": {
       "expiration": "2026-12-31",
@@ -443,11 +443,11 @@
       "put_oi": 11137,
       "pc_ratio_vol": 0.32,
       "pc_ratio_oi": 0.74,
-      "atm_iv": 61.3,
-      "atm_call_iv": 61.6,
-      "atm_put_iv": 61.0,
-      "call_oi_prev": 47980,
-      "put_oi_prev": 24238
+      "atm_iv": 66.2,
+      "atm_call_iv": 66.5,
+      "atm_put_iv": 65.9,
+      "call_oi_prev": 15131,
+      "put_oi_prev": 11137
     },
     "CORZ": {
       "expiration": "2026-12-31",
@@ -457,11 +457,11 @@
       "put_oi": 1603,
       "pc_ratio_vol": 0.2,
       "pc_ratio_oi": 0.47,
-      "atm_iv": 61.8,
-      "atm_call_iv": 68.4,
-      "atm_put_iv": 55.1,
-      "call_oi_prev": 12116,
-      "put_oi_prev": 7776
+      "atm_iv": 66.6,
+      "atm_call_iv": 73.8,
+      "atm_put_iv": 59.4,
+      "call_oi_prev": 3404,
+      "put_oi_prev": 1603
     },
     "CRCL": {
       "expiration": "2026-12-31",
@@ -471,11 +471,11 @@
       "put_oi": 6221,
       "pc_ratio_vol": 0.16,
       "pc_ratio_oi": 0.71,
-      "atm_iv": 63.5,
-      "atm_call_iv": 64.9,
-      "atm_put_iv": 62.1,
-      "call_oi_prev": 21771,
-      "put_oi_prev": 9298
+      "atm_iv": 68.6,
+      "atm_call_iv": 70.1,
+      "atm_put_iv": 67.1,
+      "call_oi_prev": 8713,
+      "put_oi_prev": 6221
     },
     "CRDO": {
       "expiration": "2026-12-31",
@@ -485,11 +485,11 @@
       "put_oi": 4894,
       "pc_ratio_vol": 0.88,
       "pc_ratio_oi": 0.51,
-      "atm_iv": 61.3,
-      "atm_call_iv": 59.6,
-      "atm_put_iv": 63.0,
-      "call_oi_prev": 9822,
-      "put_oi_prev": 4858
+      "atm_iv": 66.2,
+      "atm_call_iv": 64.4,
+      "atm_put_iv": 68.1,
+      "call_oi_prev": 9638,
+      "put_oi_prev": 4894
     },
     "CRML": {
       "expiration": "2026-12-31",
@@ -499,11 +499,11 @@
       "put_oi": 738,
       "pc_ratio_vol": 0.27,
       "pc_ratio_oi": 0.73,
-      "atm_iv": 143.8,
-      "atm_call_iv": 139.1,
-      "atm_put_iv": 148.4,
-      "call_oi_prev": 3030,
-      "put_oi_prev": 571
+      "atm_iv": 155.9,
+      "atm_call_iv": 150.8,
+      "atm_put_iv": 160.9,
+      "call_oi_prev": 1006,
+      "put_oi_prev": 738
     },
     "CRWD": {
       "expiration": "2026-12-31",
@@ -513,11 +513,11 @@
       "put_oi": 9029,
       "pc_ratio_vol": 0.52,
       "pc_ratio_oi": 0.69,
-      "atm_iv": 44.4,
-      "atm_call_iv": 44.8,
-      "atm_put_iv": 44.0,
-      "call_oi_prev": 22829,
-      "put_oi_prev": 9506
+      "atm_iv": 48.0,
+      "atm_call_iv": 48.4,
+      "atm_put_iv": 47.6,
+      "call_oi_prev": 13143,
+      "put_oi_prev": 9029
     },
     "CRWV": {
       "expiration": "2026-12-31",
@@ -527,11 +527,11 @@
       "put_oi": 27014,
       "pc_ratio_vol": 0.97,
       "pc_ratio_oi": 0.7,
-      "atm_iv": 68.4,
-      "atm_call_iv": 69.2,
-      "atm_put_iv": 67.6,
-      "call_oi_prev": 50764,
-      "put_oi_prev": 36729
+      "atm_iv": 73.9,
+      "atm_call_iv": 74.8,
+      "atm_put_iv": 73.0,
+      "call_oi_prev": 38378,
+      "put_oi_prev": 27014
     },
     "DASH": {
       "expiration": "2026-12-31",
@@ -541,11 +541,11 @@
       "put_oi": 1051,
       "pc_ratio_vol": 0.43,
       "pc_ratio_oi": 1.02,
-      "atm_iv": 40.0,
-      "atm_call_iv": 36.5,
-      "atm_put_iv": 43.6,
-      "call_oi_prev": 3704,
-      "put_oi_prev": 536
+      "atm_iv": 43.2,
+      "atm_call_iv": 39.5,
+      "atm_put_iv": 47.0,
+      "call_oi_prev": 1035,
+      "put_oi_prev": 1051
     },
     "DDOG": {
       "expiration": "2026-12-31",
@@ -555,11 +555,11 @@
       "put_oi": 3955,
       "pc_ratio_vol": 1.61,
       "pc_ratio_oi": 2.39,
-      "atm_iv": 44.5,
-      "atm_call_iv": 45.2,
-      "atm_put_iv": 43.7,
-      "call_oi_prev": 3045,
-      "put_oi_prev": 5284
+      "atm_iv": 48.0,
+      "atm_call_iv": 48.9,
+      "atm_put_iv": 47.2,
+      "call_oi_prev": 1652,
+      "put_oi_prev": 3955
     },
     "DELL": {
       "expiration": "2026-12-31",
@@ -569,11 +569,11 @@
       "put_oi": 11260,
       "pc_ratio_vol": 0.56,
       "pc_ratio_oi": 0.88,
-      "atm_iv": 50.5,
-      "atm_call_iv": 49.9,
-      "atm_put_iv": 51.2,
-      "call_oi_prev": 15501,
-      "put_oi_prev": 16545
+      "atm_iv": 51.3,
+      "atm_call_iv": 50.1,
+      "atm_put_iv": 52.5,
+      "call_oi_prev": 12807,
+      "put_oi_prev": 11260
     },
     "DIA": {
       "expiration": "2026-12-31",
@@ -583,11 +583,11 @@
       "put_oi": 39565,
       "pc_ratio_vol": 1.42,
       "pc_ratio_oi": 2.08,
-      "atm_iv": 9.3,
-      "atm_call_iv": 8.7,
-      "atm_put_iv": 9.9,
-      "call_oi_prev": 30283,
-      "put_oi_prev": 22681
+      "atm_iv": 10.0,
+      "atm_call_iv": 9.4,
+      "atm_put_iv": 10.6,
+      "call_oi_prev": 18988,
+      "put_oi_prev": 39565
     },
     "DJT": {
       "expiration": "2026-12-31",
@@ -597,11 +597,11 @@
       "put_oi": 9148,
       "pc_ratio_vol": 0.31,
       "pc_ratio_oi": 1.31,
-      "atm_iv": 112.5,
-      "atm_call_iv": 112.5,
-      "atm_put_iv": 112.5,
-      "call_oi_prev": 17208,
-      "put_oi_prev": 5631
+      "atm_iv": 121.9,
+      "atm_call_iv": 121.9,
+      "atm_put_iv": 121.9,
+      "call_oi_prev": 6983,
+      "put_oi_prev": 9148
     },
     "DRAM": {
       "expiration": "2026-12-28",
@@ -611,11 +611,11 @@
       "put_oi": 954,
       "pc_ratio_vol": 0.76,
       "pc_ratio_oi": 1.63,
-      "atm_iv": 35.4,
-      "atm_call_iv": 39.3,
-      "atm_put_iv": 31.5,
-      "call_oi_prev": 4644,
-      "put_oi_prev": 3446
+      "atm_iv": 40.8,
+      "atm_call_iv": 45.3,
+      "atm_put_iv": 36.4,
+      "call_oi_prev": 586,
+      "put_oi_prev": 954
     },
     "ENPH": {
       "expiration": "2026-12-31",
@@ -625,11 +625,11 @@
       "put_oi": 1054,
       "pc_ratio_vol": 0.35,
       "pc_ratio_oi": 0.17,
-      "atm_iv": 53.6,
-      "atm_call_iv": 49.8,
-      "atm_put_iv": 57.4,
-      "call_oi_prev": 4647,
-      "put_oi_prev": 4396
+      "atm_iv": 52.0,
+      "atm_call_iv": 50.6,
+      "atm_put_iv": 53.3,
+      "call_oi_prev": 6335,
+      "put_oi_prev": 1054
     },
     "EOSE": {
       "expiration": "2026-12-31",
@@ -639,11 +639,11 @@
       "put_oi": 1677,
       "pc_ratio_vol": 0.28,
       "pc_ratio_oi": 0.14,
-      "atm_iv": 131.2,
-      "atm_call_iv": 134.4,
-      "atm_put_iv": 128.1,
-      "call_oi_prev": 10575,
-      "put_oi_prev": 4740
+      "atm_iv": 140.7,
+      "atm_call_iv": 143.8,
+      "atm_put_iv": 137.5,
+      "call_oi_prev": 12122,
+      "put_oi_prev": 1677
     },
     "FCEL": {
       "expiration": "2026-12-31",
@@ -653,11 +653,11 @@
       "put_oi": 505,
       "pc_ratio_vol": 0.64,
       "pc_ratio_oi": 0.29,
-      "atm_iv": 85.0,
-      "atm_call_iv": 95.7,
-      "atm_put_iv": 74.2,
-      "call_oi_prev": 1723,
-      "put_oi_prev": 553
+      "atm_iv": 91.8,
+      "atm_call_iv": 103.1,
+      "atm_put_iv": 80.5,
+      "call_oi_prev": 1746,
+      "put_oi_prev": 505
     },
     "FIGR": {
       "expiration": "2026-12-31",
@@ -667,11 +667,11 @@
       "put_oi": 4171,
       "pc_ratio_vol": 0.13,
       "pc_ratio_oi": 0.31,
-      "atm_iv": 52.0,
-      "atm_call_iv": 53.7,
-      "atm_put_iv": 50.3,
-      "call_oi_prev": 2774,
-      "put_oi_prev": 1119
+      "atm_iv": 56.1,
+      "atm_call_iv": 58.0,
+      "atm_put_iv": 54.3,
+      "call_oi_prev": 13311,
+      "put_oi_prev": 4171
     },
     "FIX": {
       "expiration": "2027-01-15",
@@ -681,9 +681,9 @@
       "put_oi": 2753,
       "pc_ratio_vol": 0.93,
       "pc_ratio_oi": 0.89,
-      "atm_iv": 50.3,
-      "atm_call_iv": 54.1,
-      "atm_put_iv": 46.5,
+      "atm_iv": 51.5,
+      "atm_call_iv": 55.4,
+      "atm_put_iv": 47.6,
       "call_oi_prev": 3105,
       "put_oi_prev": 2753
     },
@@ -695,9 +695,9 @@
       "put_oi": 12852,
       "pc_ratio_vol": 0.35,
       "pc_ratio_oi": 0.42,
-      "atm_iv": 68.7,
-      "atm_call_iv": 68.3,
-      "atm_put_iv": 69.1,
+      "atm_iv": 70.3,
+      "atm_call_iv": 69.9,
+      "atm_put_iv": 70.7,
       "call_oi_prev": 30481,
       "put_oi_prev": 12852
     },
@@ -709,11 +709,11 @@
       "put_oi": 397,
       "pc_ratio_vol": 0.4,
       "pc_ratio_oi": 0.35,
-      "atm_iv": 71.3,
-      "atm_call_iv": 71.5,
-      "atm_put_iv": 71.1,
-      "call_oi_prev": 1282,
-      "put_oi_prev": 1341
+      "atm_iv": 77.0,
+      "atm_call_iv": 77.3,
+      "atm_put_iv": 76.8,
+      "call_oi_prev": 1129,
+      "put_oi_prev": 397
     },
     "FNGS": {
       "expiration": "2027-01-15",
@@ -723,9 +723,9 @@
       "put_oi": 177,
       "pc_ratio_vol": 0.69,
       "pc_ratio_oi": 0.33,
-      "atm_iv": 31.6,
-      "atm_call_iv": 28.1,
-      "atm_put_iv": 35.1,
+      "atm_iv": 32.4,
+      "atm_call_iv": 28.8,
+      "atm_put_iv": 35.9,
       "call_oi_prev": 536,
       "put_oi_prev": 177
     },
@@ -737,11 +737,11 @@
       "put_oi": 283,
       "pc_ratio_vol": 0.5,
       "pc_ratio_oi": 0.82,
-      "atm_iv": 24.7,
-      "atm_call_iv": 24.7,
-      "atm_put_iv": 24.7,
-      "call_oi_prev": 833,
-      "put_oi_prev": 2727
+      "atm_iv": 28.5,
+      "atm_call_iv": 28.5,
+      "atm_put_iv": 28.5,
+      "call_oi_prev": 347,
+      "put_oi_prev": 283
     },
     "GDXJ": {
       "expiration": "2026-12-31",
@@ -751,11 +751,11 @@
       "put_oi": 2837,
       "pc_ratio_vol": 0.59,
       "pc_ratio_oi": 3.44,
-      "atm_iv": 48.9,
-      "atm_call_iv": 52.1,
-      "atm_put_iv": 45.6,
-      "call_oi_prev": 1213,
-      "put_oi_prev": 5880
+      "atm_iv": 52.8,
+      "atm_call_iv": 56.3,
+      "atm_put_iv": 49.3,
+      "call_oi_prev": 824,
+      "put_oi_prev": 2837
     },
     "GEV": {
       "expiration": "2026-12-31",
@@ -765,11 +765,11 @@
       "put_oi": 2931,
       "pc_ratio_vol": 0.49,
       "pc_ratio_oi": 1.22,
-      "atm_iv": 35.8,
-      "atm_call_iv": 36.7,
-      "atm_put_iv": 34.8,
-      "call_oi_prev": 6629,
-      "put_oi_prev": 3135
+      "atm_iv": 38.7,
+      "atm_call_iv": 39.7,
+      "atm_put_iv": 37.6,
+      "call_oi_prev": 2393,
+      "put_oi_prev": 2931
     },
     "GLXY": {
       "expiration": "2026-12-31",
@@ -779,11 +779,11 @@
       "put_oi": 834,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.51,
-      "atm_iv": 82.6,
-      "atm_call_iv": 81.6,
-      "atm_put_iv": 83.6,
-      "call_oi_prev": 9648,
-      "put_oi_prev": 5384
+      "atm_iv": 89.2,
+      "atm_call_iv": 88.3,
+      "atm_put_iv": 90.2,
+      "call_oi_prev": 1632,
+      "put_oi_prev": 834
     },
     "GME": {
       "expiration": "2026-12-31",
@@ -793,11 +793,11 @@
       "put_oi": 11650,
       "pc_ratio_vol": 0.12,
       "pc_ratio_oi": 0.31,
-      "atm_iv": 41.2,
-      "atm_call_iv": 41.2,
-      "atm_put_iv": 41.2,
-      "call_oi_prev": 55290,
-      "put_oi_prev": 12520
+      "atm_iv": 44.3,
+      "atm_call_iv": 44.3,
+      "atm_put_iv": 44.4,
+      "call_oi_prev": 37737,
+      "put_oi_prev": 11650
     },
     "GOOG": {
       "expiration": "2026-12-31",
@@ -807,11 +807,11 @@
       "put_oi": 12405,
       "pc_ratio_vol": 0.3,
       "pc_ratio_oi": 0.52,
-      "atm_iv": 26.4,
-      "atm_call_iv": 25.9,
-      "atm_put_iv": 26.8,
-      "call_oi_prev": 50388,
-      "put_oi_prev": 22755
+      "atm_iv": 28.4,
+      "atm_call_iv": 27.9,
+      "atm_put_iv": 29.0,
+      "call_oi_prev": 23836,
+      "put_oi_prev": 12405
     },
     "GOOGL": {
       "expiration": "2026-12-28",
@@ -821,11 +821,11 @@
       "put_oi": 2366,
       "pc_ratio_vol": 0.25,
       "pc_ratio_oi": 0.65,
-      "atm_iv": 16.9,
-      "atm_call_iv": 17.1,
-      "atm_put_iv": 16.6,
-      "call_oi_prev": 19465,
-      "put_oi_prev": 11310
+      "atm_iv": 19.4,
+      "atm_call_iv": 19.7,
+      "atm_put_iv": 19.2,
+      "call_oi_prev": 3633,
+      "put_oi_prev": 2366
     },
     "GS": {
       "expiration": "2026-12-31",
@@ -835,11 +835,11 @@
       "put_oi": 3657,
       "pc_ratio_vol": 0.49,
       "pc_ratio_oi": 0.19,
-      "atm_iv": 22.3,
-      "atm_call_iv": 23.5,
-      "atm_put_iv": 21.1,
-      "call_oi_prev": 12234,
-      "put_oi_prev": 6882
+      "atm_iv": 24.1,
+      "atm_call_iv": 25.4,
+      "atm_put_iv": 22.8,
+      "call_oi_prev": 18802,
+      "put_oi_prev": 3657
     },
     "HIMS": {
       "expiration": "2026-12-31",
@@ -849,11 +849,11 @@
       "put_oi": 4209,
       "pc_ratio_vol": 0.15,
       "pc_ratio_oi": 0.33,
-      "atm_iv": 55.4,
-      "atm_call_iv": 56.1,
-      "atm_put_iv": 54.7,
-      "call_oi_prev": 27203,
-      "put_oi_prev": 7992
+      "atm_iv": 59.8,
+      "atm_call_iv": 60.5,
+      "atm_put_iv": 59.0,
+      "call_oi_prev": 12644,
+      "put_oi_prev": 4209
     },
     "HOOD": {
       "expiration": "2026-12-31",
@@ -863,11 +863,11 @@
       "put_oi": 21483,
       "pc_ratio_vol": 0.24,
       "pc_ratio_oi": 0.64,
-      "atm_iv": 51.2,
-      "atm_call_iv": 51.6,
-      "atm_put_iv": 50.8,
-      "call_oi_prev": 44481,
-      "put_oi_prev": 21491
+      "atm_iv": 55.3,
+      "atm_call_iv": 55.8,
+      "atm_put_iv": 54.9,
+      "call_oi_prev": 33500,
+      "put_oi_prev": 21483
     },
     "IBM": {
       "expiration": "2026-12-31",
@@ -877,11 +877,11 @@
       "put_oi": 3005,
       "pc_ratio_vol": 0.25,
       "pc_ratio_oi": 0.51,
-      "atm_iv": 24.6,
-      "atm_call_iv": 25.3,
-      "atm_put_iv": 23.9,
-      "call_oi_prev": 7354,
-      "put_oi_prev": 6247
+      "atm_iv": 26.6,
+      "atm_call_iv": 27.3,
+      "atm_put_iv": 25.8,
+      "call_oi_prev": 5903,
+      "put_oi_prev": 3005
     },
     "IEF": {
       "expiration": "2026-12-28",
@@ -891,11 +891,11 @@
       "put_oi": 5,
       "pc_ratio_vol": null,
       "pc_ratio_oi": null,
-      "atm_iv": 4.9,
+      "atm_iv": 5.6,
       "atm_call_iv": null,
-      "atm_put_iv": 4.9,
-      "call_oi_prev": 257,
-      "put_oi_prev": 10041
+      "atm_put_iv": 5.6,
+      "call_oi_prev": 0,
+      "put_oi_prev": 5
     },
     "INFQ": {
       "expiration": "2026-12-31",
@@ -905,11 +905,11 @@
       "put_oi": 1854,
       "pc_ratio_vol": 0.38,
       "pc_ratio_oi": 0.59,
-      "atm_iv": 66.4,
-      "atm_call_iv": 70.3,
-      "atm_put_iv": 62.5,
-      "call_oi_prev": 3699,
-      "put_oi_prev": 447
+      "atm_iv": 71.7,
+      "atm_call_iv": 75.8,
+      "atm_put_iv": 67.6,
+      "call_oi_prev": 3124,
+      "put_oi_prev": 1854
     },
     "INTC": {
       "expiration": "2026-12-31",
@@ -919,11 +919,11 @@
       "put_oi": 19755,
       "pc_ratio_vol": 0.23,
       "pc_ratio_oi": 0.33,
-      "atm_iv": 51.0,
-      "atm_call_iv": 51.3,
-      "atm_put_iv": 50.6,
-      "call_oi_prev": 67000,
-      "put_oi_prev": 41380
+      "atm_iv": 54.2,
+      "atm_call_iv": 55.4,
+      "atm_put_iv": 53.1,
+      "call_oi_prev": 60035,
+      "put_oi_prev": 19755
     },
     "IONQ": {
       "expiration": "2026-12-31",
@@ -933,11 +933,11 @@
       "put_oi": 4183,
       "pc_ratio_vol": 0.48,
       "pc_ratio_oi": 0.26,
-      "atm_iv": 63.5,
-      "atm_call_iv": 64.0,
-      "atm_put_iv": 63.1,
-      "call_oi_prev": 20600,
-      "put_oi_prev": 12769
+      "atm_iv": 68.6,
+      "atm_call_iv": 69.0,
+      "atm_put_iv": 68.2,
+      "call_oi_prev": 16189,
+      "put_oi_prev": 4183
     },
     "IREN": {
       "expiration": "2026-12-31",
@@ -947,11 +947,11 @@
       "put_oi": 25069,
       "pc_ratio_vol": 0.46,
       "pc_ratio_oi": 0.45,
-      "atm_iv": 83.8,
-      "atm_call_iv": 84.8,
-      "atm_put_iv": 82.8,
-      "call_oi_prev": 63874,
-      "put_oi_prev": 41400
+      "atm_iv": 90.5,
+      "atm_call_iv": 91.6,
+      "atm_put_iv": 89.5,
+      "call_oi_prev": 55175,
+      "put_oi_prev": 25069
     },
     "ISRG": {
       "expiration": "2026-12-31",
@@ -961,11 +961,11 @@
       "put_oi": 996,
       "pc_ratio_vol": 1.11,
       "pc_ratio_oi": 1.14,
-      "atm_iv": 26.9,
-      "atm_call_iv": 26.5,
-      "atm_put_iv": 27.2,
-      "call_oi_prev": 1316,
-      "put_oi_prev": 828
+      "atm_iv": 29.0,
+      "atm_call_iv": 28.6,
+      "atm_put_iv": 29.4,
+      "call_oi_prev": 872,
+      "put_oi_prev": 996
     },
     "ITB": {
       "expiration": "2027-01-15",
@@ -975,9 +975,9 @@
       "put_oi": 28441,
       "pc_ratio_vol": 0.75,
       "pc_ratio_oi": 1.17,
-      "atm_iv": 159.2,
-      "atm_call_iv": 206.1,
-      "atm_put_iv": 112.3,
+      "atm_iv": 162.9,
+      "atm_call_iv": 211.0,
+      "atm_put_iv": 114.9,
       "call_oi_prev": 24300,
       "put_oi_prev": 28441
     },
@@ -989,11 +989,11 @@
       "put_oi": 12335,
       "pc_ratio_vol": 0.59,
       "pc_ratio_oi": 1.85,
-      "atm_iv": 7.2,
-      "atm_call_iv": 6.7,
-      "atm_put_iv": 7.8,
-      "call_oi_prev": 15778,
-      "put_oi_prev": 20881
+      "atm_iv": 8.4,
+      "atm_call_iv": 7.8,
+      "atm_put_iv": 9.0,
+      "call_oi_prev": 6668,
+      "put_oi_prev": 12335
     },
     "JOBY": {
       "expiration": "2026-12-31",
@@ -1003,11 +1003,11 @@
       "put_oi": 1304,
       "pc_ratio_vol": 1.22,
       "pc_ratio_oi": 0.23,
-      "atm_iv": 68.8,
-      "atm_call_iv": 68.8,
-      "atm_put_iv": 68.8,
-      "call_oi_prev": 6337,
-      "put_oi_prev": 3397
+      "atm_iv": 73.4,
+      "atm_call_iv": 73.4,
+      "atm_put_iv": 73.4,
+      "call_oi_prev": 5759,
+      "put_oi_prev": 1304
     },
     "JPM": {
       "expiration": "2026-12-31",
@@ -1017,11 +1017,11 @@
       "put_oi": 5104,
       "pc_ratio_vol": 1.0,
       "pc_ratio_oi": 0.63,
-      "atm_iv": 16.9,
-      "atm_call_iv": 17.2,
-      "atm_put_iv": 16.7,
-      "call_oi_prev": 10433,
-      "put_oi_prev": 6800
+      "atm_iv": 18.3,
+      "atm_call_iv": 18.6,
+      "atm_put_iv": 18.0,
+      "call_oi_prev": 8147,
+      "put_oi_prev": 5104
     },
     "KRE": {
       "expiration": "2026-12-31",
@@ -1031,11 +1031,11 @@
       "put_oi": 36644,
       "pc_ratio_vol": 3.52,
       "pc_ratio_oi": 2.08,
-      "atm_iv": 23.4,
-      "atm_call_iv": 27.9,
-      "atm_put_iv": 18.8,
-      "call_oi_prev": 16173,
-      "put_oi_prev": 23039
+      "atm_iv": 25.2,
+      "atm_call_iv": 30.1,
+      "atm_put_iv": 20.4,
+      "call_oi_prev": 17599,
+      "put_oi_prev": 36644
     },
     "KTOS": {
       "expiration": "2026-12-31",
@@ -1045,11 +1045,11 @@
       "put_oi": 437,
       "pc_ratio_vol": 0.24,
       "pc_ratio_oi": 0.25,
-      "atm_iv": 48.0,
-      "atm_call_iv": 48.3,
-      "atm_put_iv": 47.6,
-      "call_oi_prev": 1972,
-      "put_oi_prev": 1067
+      "atm_iv": 51.8,
+      "atm_call_iv": 52.2,
+      "atm_put_iv": 51.4,
+      "call_oi_prev": 1735,
+      "put_oi_prev": 437
     },
     "LEU": {
       "expiration": "2027-01-15",
@@ -1059,9 +1059,9 @@
       "put_oi": 4229,
       "pc_ratio_vol": 0.22,
       "pc_ratio_oi": 0.35,
-      "atm_iv": 72.6,
-      "atm_call_iv": 74.4,
-      "atm_put_iv": 70.8,
+      "atm_iv": 74.3,
+      "atm_call_iv": 76.2,
+      "atm_put_iv": 72.5,
       "call_oi_prev": 12203,
       "put_oi_prev": 4229
     },
@@ -1073,11 +1073,11 @@
       "put_oi": 4597,
       "pc_ratio_vol": 0.58,
       "pc_ratio_oi": 1.23,
-      "atm_iv": 52.8,
-      "atm_call_iv": 51.7,
-      "atm_put_iv": 53.9,
-      "call_oi_prev": 8780,
-      "put_oi_prev": 8732
+      "atm_iv": 57.0,
+      "atm_call_iv": 55.8,
+      "atm_put_iv": 58.2,
+      "call_oi_prev": 3751,
+      "put_oi_prev": 4597
     },
     "LLY": {
       "expiration": "2026-12-31",
@@ -1087,11 +1087,11 @@
       "put_oi": 6123,
       "pc_ratio_vol": 1.21,
       "pc_ratio_oi": 1.84,
-      "atm_iv": 24.8,
-      "atm_call_iv": 22.9,
-      "atm_put_iv": 26.6,
-      "call_oi_prev": 4961,
-      "put_oi_prev": 11092
+      "atm_iv": 26.8,
+      "atm_call_iv": 24.8,
+      "atm_put_iv": 28.8,
+      "call_oi_prev": 3323,
+      "put_oi_prev": 6123
     },
     "LRCU": {
       "expiration": "2027-01-15",
@@ -1115,11 +1115,11 @@
       "put_oi": 1624,
       "pc_ratio_vol": 0.39,
       "pc_ratio_oi": 0.32,
-      "atm_iv": 71.9,
-      "atm_call_iv": 71.1,
-      "atm_put_iv": 72.7,
-      "call_oi_prev": 5199,
-      "put_oi_prev": 2579
+      "atm_iv": 77.5,
+      "atm_call_iv": 76.6,
+      "atm_put_iv": 78.5,
+      "call_oi_prev": 5081,
+      "put_oi_prev": 1624
     },
     "LWLG": {
       "expiration": "2027-01-15",
@@ -1129,9 +1129,9 @@
       "put_oi": 3786,
       "pc_ratio_vol": 0.54,
       "pc_ratio_oi": 0.07,
-      "atm_iv": 88.7,
-      "atm_call_iv": 94.5,
-      "atm_put_iv": 82.8,
+      "atm_iv": 90.8,
+      "atm_call_iv": 96.9,
+      "atm_put_iv": 84.8,
       "call_oi_prev": 55063,
       "put_oi_prev": 3786
     },
@@ -1143,11 +1143,11 @@
       "put_oi": 1168,
       "pc_ratio_vol": 0.8,
       "pc_ratio_oi": 0.53,
-      "atm_iv": 47.2,
-      "atm_call_iv": 49.6,
-      "atm_put_iv": 44.9,
-      "call_oi_prev": 10071,
-      "put_oi_prev": 2207
+      "atm_iv": 51.0,
+      "atm_call_iv": 53.5,
+      "atm_put_iv": 48.6,
+      "call_oi_prev": 2208,
+      "put_oi_prev": 1168
     },
     "MARA": {
       "expiration": "2026-12-31",
@@ -1157,11 +1157,11 @@
       "put_oi": 23406,
       "pc_ratio_vol": 0.15,
       "pc_ratio_oi": 0.73,
-      "atm_iv": 83.6,
-      "atm_call_iv": 84.4,
-      "atm_put_iv": 82.8,
-      "call_oi_prev": 103543,
-      "put_oi_prev": 46840
+      "atm_iv": 90.6,
+      "atm_call_iv": 91.4,
+      "atm_put_iv": 89.8,
+      "call_oi_prev": 32168,
+      "put_oi_prev": 23406
     },
     "MDB": {
       "expiration": "2026-12-31",
@@ -1171,11 +1171,11 @@
       "put_oi": 1998,
       "pc_ratio_vol": 0.43,
       "pc_ratio_oi": 0.64,
-      "atm_iv": 40.0,
-      "atm_call_iv": 40.4,
-      "atm_put_iv": 39.6,
-      "call_oi_prev": 7889,
-      "put_oi_prev": 2270
+      "atm_iv": 43.2,
+      "atm_call_iv": 43.6,
+      "atm_put_iv": 42.8,
+      "call_oi_prev": 3130,
+      "put_oi_prev": 1998
     },
     "MDY": {
       "expiration": "2027-01-15",
@@ -1185,9 +1185,9 @@
       "put_oi": 10909,
       "pc_ratio_vol": 2.67,
       "pc_ratio_oi": 6.01,
-      "atm_iv": 16.2,
-      "atm_call_iv": 17.8,
-      "atm_put_iv": 14.7,
+      "atm_iv": 16.7,
+      "atm_call_iv": 18.3,
+      "atm_put_iv": 15.1,
       "call_oi_prev": 1816,
       "put_oi_prev": 10909
     },
@@ -1199,11 +1199,11 @@
       "put_oi": 2943,
       "pc_ratio_vol": 0.32,
       "pc_ratio_oi": 0.46,
-      "atm_iv": 17.2,
-      "atm_call_iv": 18.5,
-      "atm_put_iv": 15.9,
-      "call_oi_prev": 19776,
-      "put_oi_prev": 13067
+      "atm_iv": 19.9,
+      "atm_call_iv": 21.4,
+      "atm_put_iv": 18.4,
+      "call_oi_prev": 6382,
+      "put_oi_prev": 2943
     },
     "MPWR": {
       "expiration": "2026-12-31",
@@ -1213,11 +1213,11 @@
       "put_oi": 37,
       "pc_ratio_vol": 0.2,
       "pc_ratio_oi": 2.47,
-      "atm_iv": 54.1,
-      "atm_call_iv": 51.2,
-      "atm_put_iv": 57.0,
-      "call_oi_prev": 315,
-      "put_oi_prev": 179
+      "atm_iv": 58.5,
+      "atm_call_iv": 55.3,
+      "atm_put_iv": 61.6,
+      "call_oi_prev": 15,
+      "put_oi_prev": 37
     },
     "MRNA": {
       "expiration": "2026-12-31",
@@ -1227,11 +1227,11 @@
       "put_oi": 4758,
       "pc_ratio_vol": 0.3,
       "pc_ratio_oi": 0.77,
-      "atm_iv": 62.2,
-      "atm_call_iv": 63.2,
-      "atm_put_iv": 61.1,
-      "call_oi_prev": 29589,
-      "put_oi_prev": 11484
+      "atm_iv": 67.1,
+      "atm_call_iv": 68.2,
+      "atm_put_iv": 66.0,
+      "call_oi_prev": 6175,
+      "put_oi_prev": 4758
     },
     "MRVL": {
       "expiration": "2026-12-31",
@@ -1241,11 +1241,11 @@
       "put_oi": 8543,
       "pc_ratio_vol": 0.64,
       "pc_ratio_oi": 0.49,
-      "atm_iv": 51.3,
-      "atm_call_iv": 51.8,
-      "atm_put_iv": 50.8,
-      "call_oi_prev": 27614,
-      "put_oi_prev": 12753
+      "atm_iv": 52.7,
+      "atm_call_iv": 52.3,
+      "atm_put_iv": 53.1,
+      "call_oi_prev": 17567,
+      "put_oi_prev": 8543
     },
     "MSFT": {
       "expiration": "2026-12-28",
@@ -1255,11 +1255,11 @@
       "put_oi": 1966,
       "pc_ratio_vol": 0.28,
       "pc_ratio_oi": 0.63,
-      "atm_iv": 14.9,
-      "atm_call_iv": 14.5,
-      "atm_put_iv": 15.4,
-      "call_oi_prev": 14726,
-      "put_oi_prev": 8395
+      "atm_iv": 17.2,
+      "atm_call_iv": 16.8,
+      "atm_put_iv": 17.7,
+      "call_oi_prev": 3106,
+      "put_oi_prev": 1966
     },
     "MSTR": {
       "expiration": "2026-12-31",
@@ -1269,11 +1269,11 @@
       "put_oi": 92325,
       "pc_ratio_vol": 0.34,
       "pc_ratio_oi": 2.21,
-      "atm_iv": 78.4,
-      "atm_call_iv": 77.8,
-      "atm_put_iv": 79.0,
-      "call_oi_prev": 177532,
-      "put_oi_prev": 106447
+      "atm_iv": 84.7,
+      "atm_call_iv": 84.1,
+      "atm_put_iv": 85.3,
+      "call_oi_prev": 41774,
+      "put_oi_prev": 92325
     },
     "MU": {
       "expiration": "2026-12-28",
@@ -1283,11 +1283,11 @@
       "put_oi": 7208,
       "pc_ratio_vol": 0.65,
       "pc_ratio_oi": 0.38,
-      "atm_iv": 30.6,
-      "atm_call_iv": 31.2,
-      "atm_put_iv": 30.1,
-      "call_oi_prev": 56492,
-      "put_oi_prev": 40488
+      "atm_iv": 35.4,
+      "atm_call_iv": 36.0,
+      "atm_put_iv": 34.7,
+      "call_oi_prev": 19129,
+      "put_oi_prev": 7208
     },
     "MXL": {
       "expiration": "2027-01-15",
@@ -1297,9 +1297,9 @@
       "put_oi": 6539,
       "pc_ratio_vol": 0.53,
       "pc_ratio_oi": 0.61,
-      "atm_iv": 78.7,
-      "atm_call_iv": 84.1,
-      "atm_put_iv": 73.2,
+      "atm_iv": 80.5,
+      "atm_call_iv": 86.0,
+      "atm_put_iv": 74.9,
       "call_oi_prev": 10763,
       "put_oi_prev": 6539
     },
@@ -1311,11 +1311,11 @@
       "put_oi": 19023,
       "pc_ratio_vol": 1.07,
       "pc_ratio_oi": 0.6,
-      "atm_iv": 71.4,
-      "atm_call_iv": 71.7,
-      "atm_put_iv": 71.1,
-      "call_oi_prev": 40371,
-      "put_oi_prev": 28180
+      "atm_iv": 77.1,
+      "atm_call_iv": 77.4,
+      "atm_put_iv": 76.8,
+      "call_oi_prev": 31650,
+      "put_oi_prev": 19023
     },
     "NEM": {
       "expiration": "2026-12-31",
@@ -1325,11 +1325,11 @@
       "put_oi": 1197,
       "pc_ratio_vol": 0.39,
       "pc_ratio_oi": 0.4,
-      "atm_iv": 34.4,
-      "atm_call_iv": 33.8,
-      "atm_put_iv": 35.0,
-      "call_oi_prev": 3177,
-      "put_oi_prev": 1318
+      "atm_iv": 37.1,
+      "atm_call_iv": 36.5,
+      "atm_put_iv": 37.7,
+      "call_oi_prev": 2992,
+      "put_oi_prev": 1197
     },
     "NET": {
       "expiration": "2026-12-31",
@@ -1339,11 +1339,11 @@
       "put_oi": 2542,
       "pc_ratio_vol": 0.8,
       "pc_ratio_oi": 0.89,
-      "atm_iv": 45.2,
-      "atm_call_iv": 45.1,
-      "atm_put_iv": 45.4,
-      "call_oi_prev": 7064,
-      "put_oi_prev": 10412
+      "atm_iv": 48.9,
+      "atm_call_iv": 48.7,
+      "atm_put_iv": 49.0,
+      "call_oi_prev": 2862,
+      "put_oi_prev": 2542
     },
     "NFLX": {
       "expiration": "2026-12-31",
@@ -1353,11 +1353,11 @@
       "put_oi": 13261,
       "pc_ratio_vol": 0.32,
       "pc_ratio_oi": 0.45,
-      "atm_iv": 25.1,
-      "atm_call_iv": 25.6,
-      "atm_put_iv": 24.5,
-      "call_oi_prev": 40389,
-      "put_oi_prev": 29740
+      "atm_iv": 27.1,
+      "atm_call_iv": 27.6,
+      "atm_put_iv": 26.5,
+      "call_oi_prev": 29591,
+      "put_oi_prev": 13261
     },
     "NOK": {
       "expiration": "2026-12-31",
@@ -1367,11 +1367,11 @@
       "put_oi": 999,
       "pc_ratio_vol": 0.16,
       "pc_ratio_oi": 0.07,
-      "atm_iv": 42.2,
-      "atm_call_iv": 38.7,
-      "atm_put_iv": 45.7,
-      "call_oi_prev": 15846,
-      "put_oi_prev": 4771
+      "atm_iv": 45.5,
+      "atm_call_iv": 41.8,
+      "atm_put_iv": 49.2,
+      "call_oi_prev": 14591,
+      "put_oi_prev": 999
     },
     "NOW": {
       "expiration": "2026-12-31",
@@ -1381,11 +1381,11 @@
       "put_oi": 9292,
       "pc_ratio_vol": 0.49,
       "pc_ratio_oi": 0.35,
-      "atm_iv": 37.6,
-      "atm_call_iv": 37.4,
-      "atm_put_iv": 37.9,
-      "call_oi_prev": 21945,
-      "put_oi_prev": 8333
+      "atm_iv": 40.6,
+      "atm_call_iv": 40.4,
+      "atm_put_iv": 40.9,
+      "call_oi_prev": 26275,
+      "put_oi_prev": 9292
     },
     "NTAP": {
       "expiration": "2027-01-15",
@@ -1395,9 +1395,9 @@
       "put_oi": 8095,
       "pc_ratio_vol": 0.66,
       "pc_ratio_oi": 1.08,
-      "atm_iv": 47.8,
-      "atm_call_iv": 46.1,
-      "atm_put_iv": 49.5,
+      "atm_iv": 48.9,
+      "atm_call_iv": 47.2,
+      "atm_put_iv": 50.6,
       "call_oi_prev": 7494,
       "put_oi_prev": 8095
     },
@@ -1409,11 +1409,11 @@
       "put_oi": 25929,
       "pc_ratio_vol": 0.42,
       "pc_ratio_oi": 0.47,
-      "atm_iv": 25.8,
-      "atm_call_iv": 26.0,
-      "atm_put_iv": 25.5,
-      "call_oi_prev": 218678,
-      "put_oi_prev": 161854
+      "atm_iv": 29.8,
+      "atm_call_iv": 30.1,
+      "atm_put_iv": 29.5,
+      "call_oi_prev": 55386,
+      "put_oi_prev": 25929
     },
     "NVO": {
       "expiration": "2026-12-31",
@@ -1423,11 +1423,11 @@
       "put_oi": 3784,
       "pc_ratio_vol": 0.71,
       "pc_ratio_oi": 0.64,
-      "atm_iv": 22.5,
-      "atm_call_iv": 23.4,
-      "atm_put_iv": 21.7,
-      "call_oi_prev": 16329,
-      "put_oi_prev": 13762
+      "atm_iv": 24.4,
+      "atm_call_iv": 25.4,
+      "atm_put_iv": 23.3,
+      "call_oi_prev": 5925,
+      "put_oi_prev": 3784
     },
     "NVTS": {
       "expiration": "2026-12-31",
@@ -1437,11 +1437,11 @@
       "put_oi": 2061,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.39,
-      "atm_iv": 64.2,
-      "atm_call_iv": 60.9,
-      "atm_put_iv": 67.6,
-      "call_oi_prev": 11040,
-      "put_oi_prev": 1778
+      "atm_iv": 69.2,
+      "atm_call_iv": 65.6,
+      "atm_put_iv": 72.7,
+      "call_oi_prev": 5286,
+      "put_oi_prev": 2061
     },
     "OKLO": {
       "expiration": "2026-12-31",
@@ -1451,11 +1451,11 @@
       "put_oi": 4455,
       "pc_ratio_vol": 0.52,
       "pc_ratio_oi": 0.73,
-      "atm_iv": 69.5,
-      "atm_call_iv": 75.2,
-      "atm_put_iv": 63.7,
-      "call_oi_prev": 16997,
-      "put_oi_prev": 4956
+      "atm_iv": 75.0,
+      "atm_call_iv": 81.3,
+      "atm_put_iv": 68.8,
+      "call_oi_prev": 6119,
+      "put_oi_prev": 4455
     },
     "OKTA": {
       "expiration": "2026-12-31",
@@ -1465,11 +1465,11 @@
       "put_oi": 1869,
       "pc_ratio_vol": 0.91,
       "pc_ratio_oi": 0.73,
-      "atm_iv": 50.6,
-      "atm_call_iv": 50.8,
-      "atm_put_iv": 50.4,
-      "call_oi_prev": 3168,
-      "put_oi_prev": 1711
+      "atm_iv": 53.0,
+      "atm_call_iv": 51.7,
+      "atm_put_iv": 54.4,
+      "call_oi_prev": 2551,
+      "put_oi_prev": 1869
     },
     "ON": {
       "expiration": "2026-12-31",
@@ -1479,11 +1479,11 @@
       "put_oi": 2271,
       "pc_ratio_vol": 0.99,
       "pc_ratio_oi": 1.35,
-      "atm_iv": 52.0,
-      "atm_call_iv": 52.6,
-      "atm_put_iv": 51.3,
-      "call_oi_prev": 9902,
-      "put_oi_prev": 3835
+      "atm_iv": 52.8,
+      "atm_call_iv": 50.3,
+      "atm_put_iv": 55.4,
+      "call_oi_prev": 1680,
+      "put_oi_prev": 2271
     },
     "ONDS": {
       "expiration": "2026-12-31",
@@ -1493,11 +1493,11 @@
       "put_oi": 7022,
       "pc_ratio_vol": 0.1,
       "pc_ratio_oi": 0.47,
-      "atm_iv": 86.7,
-      "atm_call_iv": 85.9,
-      "atm_put_iv": 87.5,
-      "call_oi_prev": 22653,
-      "put_oi_prev": 2921
+      "atm_iv": 93.3,
+      "atm_call_iv": 92.2,
+      "atm_put_iv": 94.5,
+      "call_oi_prev": 15032,
+      "put_oi_prev": 7022
     },
     "OPEN": {
       "expiration": "2026-12-31",
@@ -1507,11 +1507,11 @@
       "put_oi": 560,
       "pc_ratio_vol": 0.03,
       "pc_ratio_oi": 0.05,
-      "atm_iv": 106.2,
-      "atm_call_iv": 125.0,
-      "atm_put_iv": 87.5,
-      "call_oi_prev": 15253,
-      "put_oi_prev": 3635
+      "atm_iv": 112.6,
+      "atm_call_iv": 131.3,
+      "atm_put_iv": 93.8,
+      "call_oi_prev": 12111,
+      "put_oi_prev": 560
     },
     "ORCL": {
       "expiration": "2026-12-31",
@@ -1521,11 +1521,11 @@
       "put_oi": 35212,
       "pc_ratio_vol": 0.71,
       "pc_ratio_oi": 0.8,
-      "atm_iv": 41.5,
-      "atm_call_iv": 40.7,
-      "atm_put_iv": 42.4,
-      "call_oi_prev": 74608,
-      "put_oi_prev": 48947
+      "atm_iv": 44.9,
+      "atm_call_iv": 44.0,
+      "atm_put_iv": 45.8,
+      "call_oi_prev": 44043,
+      "put_oi_prev": 35212
     },
     "OSCR": {
       "expiration": "2026-12-31",
@@ -1535,11 +1535,11 @@
       "put_oi": 2106,
       "pc_ratio_vol": 1.78,
       "pc_ratio_oi": 1.05,
-      "atm_iv": 48.8,
-      "atm_call_iv": 55.0,
-      "atm_put_iv": 42.5,
-      "call_oi_prev": 3207,
-      "put_oi_prev": 1375
+      "atm_iv": 48.3,
+      "atm_call_iv": 50.8,
+      "atm_put_iv": 45.9,
+      "call_oi_prev": 2004,
+      "put_oi_prev": 2106
     },
     "OSS": {
       "expiration": "2027-01-15",
@@ -1549,9 +1549,9 @@
       "put_oi": 1750,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.2,
-      "atm_iv": 82.8,
-      "atm_call_iv": 82.4,
-      "atm_put_iv": 83.2,
+      "atm_iv": 84.8,
+      "atm_call_iv": 84.4,
+      "atm_put_iv": 85.2,
       "call_oi_prev": 8724,
       "put_oi_prev": 1750
     },
@@ -1563,11 +1563,11 @@
       "put_oi": 491,
       "pc_ratio_vol": 0.33,
       "pc_ratio_oi": 0.34,
-      "atm_iv": 62.5,
-      "atm_call_iv": 68.5,
-      "atm_put_iv": 56.5,
-      "call_oi_prev": 1205,
-      "put_oi_prev": 743
+      "atm_iv": 67.5,
+      "atm_call_iv": 73.9,
+      "atm_put_iv": 61.1,
+      "call_oi_prev": 1450,
+      "put_oi_prev": 491
     },
     "P": {
       "expiration": "2027-01-15",
@@ -1577,9 +1577,9 @@
       "put_oi": 24185,
       "pc_ratio_vol": 0.11,
       "pc_ratio_oi": 0.68,
-      "atm_iv": 57.6,
-      "atm_call_iv": 61.5,
-      "atm_put_iv": 53.8,
+      "atm_iv": 59.0,
+      "atm_call_iv": 63.0,
+      "atm_put_iv": 55.1,
       "call_oi_prev": 35741,
       "put_oi_prev": 24185
     },
@@ -1591,11 +1591,11 @@
       "put_oi": 6397,
       "pc_ratio_vol": 0.12,
       "pc_ratio_oi": 2.12,
-      "atm_iv": 48.0,
-      "atm_call_iv": 44.9,
-      "atm_put_iv": 51.2,
-      "call_oi_prev": 4869,
-      "put_oi_prev": 4458
+      "atm_iv": 52.1,
+      "atm_call_iv": 48.8,
+      "atm_put_iv": 55.5,
+      "call_oi_prev": 3024,
+      "put_oi_prev": 6397
     },
     "PDD": {
       "expiration": "2026-12-31",
@@ -1605,11 +1605,11 @@
       "put_oi": 5435,
       "pc_ratio_vol": 0.81,
       "pc_ratio_oi": 0.67,
-      "atm_iv": 24.6,
-      "atm_call_iv": 26.8,
-      "atm_put_iv": 22.4,
-      "call_oi_prev": 6305,
-      "put_oi_prev": 3618
+      "atm_iv": 26.6,
+      "atm_call_iv": 29.0,
+      "atm_put_iv": 24.2,
+      "call_oi_prev": 8105,
+      "put_oi_prev": 5435
     },
     "PL": {
       "expiration": "2026-12-31",
@@ -1619,11 +1619,11 @@
       "put_oi": 1732,
       "pc_ratio_vol": 4.18,
       "pc_ratio_oi": 0.86,
-      "atm_iv": 57.6,
-      "atm_call_iv": 59.8,
-      "atm_put_iv": 55.5,
-      "call_oi_prev": 3200,
-      "put_oi_prev": 3551
+      "atm_iv": 58.2,
+      "atm_call_iv": 64.5,
+      "atm_put_iv": 52.0,
+      "call_oi_prev": 2018,
+      "put_oi_prev": 1732
     },
     "PLTR": {
       "expiration": "2026-12-31",
@@ -1633,11 +1633,11 @@
       "put_oi": 17020,
       "pc_ratio_vol": 0.37,
       "pc_ratio_oi": 0.76,
-      "atm_iv": 33.0,
-      "atm_call_iv": 33.6,
-      "atm_put_iv": 32.4,
-      "call_oi_prev": 82613,
-      "put_oi_prev": 29845
+      "atm_iv": 35.6,
+      "atm_call_iv": 36.3,
+      "atm_put_iv": 35.0,
+      "call_oi_prev": 22257,
+      "put_oi_prev": 17020
     },
     "POET": {
       "expiration": "2026-12-31",
@@ -1647,11 +1647,11 @@
       "put_oi": 1101,
       "pc_ratio_vol": 0.66,
       "pc_ratio_oi": 0.12,
-      "atm_iv": 65.2,
-      "atm_call_iv": 68.8,
-      "atm_put_iv": 61.7,
-      "call_oi_prev": 10577,
-      "put_oi_prev": 609
+      "atm_iv": 70.7,
+      "atm_call_iv": 75.0,
+      "atm_put_iv": 66.4,
+      "call_oi_prev": 9109,
+      "put_oi_prev": 1101
     },
     "PONY": {
       "expiration": "2026-12-31",
@@ -1661,11 +1661,11 @@
       "put_oi": 416,
       "pc_ratio_vol": 0.48,
       "pc_ratio_oi": 0.36,
-      "atm_iv": 65.7,
-      "atm_call_iv": 59.4,
-      "atm_put_iv": 71.9,
-      "call_oi_prev": 1289,
-      "put_oi_prev": 691
+      "atm_iv": 70.3,
+      "atm_call_iv": 64.1,
+      "atm_put_iv": 76.6,
+      "call_oi_prev": 1157,
+      "put_oi_prev": 416
     },
     "PURR": {
       "expiration": "2026-12-31",
@@ -1675,11 +1675,11 @@
       "put_oi": 999,
       "pc_ratio_vol": 0.33,
       "pc_ratio_oi": 0.17,
-      "atm_iv": 69.1,
-      "atm_call_iv": 73.4,
-      "atm_put_iv": 64.8,
-      "call_oi_prev": 5228,
-      "put_oi_prev": 1527
+      "atm_iv": 75.0,
+      "atm_call_iv": 79.7,
+      "atm_put_iv": 70.3,
+      "call_oi_prev": 5925,
+      "put_oi_prev": 999
     },
     "QBTS": {
       "expiration": "2026-12-31",
@@ -1689,11 +1689,11 @@
       "put_oi": 3079,
       "pc_ratio_vol": 0.35,
       "pc_ratio_oi": 0.38,
-      "atm_iv": 68.8,
-      "atm_call_iv": 69.1,
-      "atm_put_iv": 68.4,
-      "call_oi_prev": 8993,
-      "put_oi_prev": 4147
+      "atm_iv": 74.4,
+      "atm_call_iv": 75.0,
+      "atm_put_iv": 73.8,
+      "call_oi_prev": 8024,
+      "put_oi_prev": 3079
     },
     "QCOM": {
       "expiration": "2026-12-31",
@@ -1703,11 +1703,11 @@
       "put_oi": 7485,
       "pc_ratio_vol": 0.16,
       "pc_ratio_oi": 0.7,
-      "atm_iv": 39.5,
-      "atm_call_iv": 43.6,
-      "atm_put_iv": 35.4,
-      "call_oi_prev": 28493,
-      "put_oi_prev": 12062
+      "atm_iv": 42.7,
+      "atm_call_iv": 47.1,
+      "atm_put_iv": 38.3,
+      "call_oi_prev": 10637,
+      "put_oi_prev": 7485
     },
     "QNT": {
       "expiration": "2027-01-15",
@@ -1717,9 +1717,9 @@
       "put_oi": 11065,
       "pc_ratio_vol": 0.41,
       "pc_ratio_oi": 1.18,
-      "atm_iv": 91.0,
-      "atm_call_iv": 93.2,
-      "atm_put_iv": 88.8,
+      "atm_iv": 93.1,
+      "atm_call_iv": 95.4,
+      "atm_put_iv": 90.8,
       "call_oi_prev": 9375,
       "put_oi_prev": 11065
     },
@@ -1731,11 +1731,11 @@
       "put_oi": 67737,
       "pc_ratio_vol": 0.72,
       "pc_ratio_oi": 1.6,
-      "atm_iv": 8.3,
-      "atm_call_iv": 7.0,
-      "atm_put_iv": 9.7,
-      "call_oi_prev": 96109,
-      "put_oi_prev": 164398
+      "atm_iv": 9.6,
+      "atm_call_iv": 8.0,
+      "atm_put_iv": 11.2,
+      "call_oi_prev": 42361,
+      "put_oi_prev": 67737
     },
     "QS": {
       "expiration": "2026-12-31",
@@ -1745,11 +1745,11 @@
       "put_oi": 1017,
       "pc_ratio_vol": 0.15,
       "pc_ratio_oi": 0.23,
-      "atm_iv": 69.5,
-      "atm_call_iv": 75.0,
-      "atm_put_iv": 64.1,
-      "call_oi_prev": 6903,
-      "put_oi_prev": 1038
+      "atm_iv": 75.0,
+      "atm_call_iv": 81.3,
+      "atm_put_iv": 68.8,
+      "call_oi_prev": 4455,
+      "put_oi_prev": 1017
     },
     "QUBT": {
       "expiration": "2026-12-31",
@@ -1759,11 +1759,11 @@
       "put_oi": 22781,
       "pc_ratio_vol": 0.52,
       "pc_ratio_oi": 5.72,
-      "atm_iv": 55.5,
-      "atm_call_iv": 53.9,
-      "atm_put_iv": 57.0,
-      "call_oi_prev": 13862,
-      "put_oi_prev": 13673
+      "atm_iv": 60.0,
+      "atm_call_iv": 58.2,
+      "atm_put_iv": 61.7,
+      "call_oi_prev": 3981,
+      "put_oi_prev": 22781
     },
     "RBLX": {
       "expiration": "2026-12-31",
@@ -1773,11 +1773,11 @@
       "put_oi": 2905,
       "pc_ratio_vol": 0.06,
       "pc_ratio_oi": 0.39,
-      "atm_iv": 50.3,
-      "atm_call_iv": 52.8,
-      "atm_put_iv": 47.9,
-      "call_oi_prev": 8711,
-      "put_oi_prev": 3795
+      "atm_iv": 51.4,
+      "atm_call_iv": 51.0,
+      "atm_put_iv": 51.8,
+      "call_oi_prev": 7429,
+      "put_oi_prev": 2905
     },
     "RDDT": {
       "expiration": "2026-12-31",
@@ -1787,11 +1787,11 @@
       "put_oi": 3142,
       "pc_ratio_vol": 0.47,
       "pc_ratio_oi": 0.65,
-      "atm_iv": 47.6,
-      "atm_call_iv": 54.4,
-      "atm_put_iv": 40.8,
-      "call_oi_prev": 8586,
-      "put_oi_prev": 5373
+      "atm_iv": 48.3,
+      "atm_call_iv": 52.6,
+      "atm_put_iv": 44.0,
+      "call_oi_prev": 4857,
+      "put_oi_prev": 3142
     },
     "RDW": {
       "expiration": "2026-12-31",
@@ -1801,11 +1801,11 @@
       "put_oi": 8140,
       "pc_ratio_vol": 0.24,
       "pc_ratio_oi": 2.5,
-      "atm_iv": 64.0,
-      "atm_call_iv": 64.8,
-      "atm_put_iv": 63.3,
-      "call_oi_prev": 7137,
-      "put_oi_prev": 10694
+      "atm_iv": 68.8,
+      "atm_call_iv": 69.5,
+      "atm_put_iv": 68.0,
+      "call_oi_prev": 3251,
+      "put_oi_prev": 8140
     },
     "RGTI": {
       "expiration": "2026-12-31",
@@ -1815,11 +1815,11 @@
       "put_oi": 2412,
       "pc_ratio_vol": 0.42,
       "pc_ratio_oi": 0.28,
-      "atm_iv": 66.1,
-      "atm_call_iv": 69.9,
-      "atm_put_iv": 62.3,
-      "call_oi_prev": 12858,
-      "put_oi_prev": 9645
+      "atm_iv": 71.4,
+      "atm_call_iv": 75.6,
+      "atm_put_iv": 67.2,
+      "call_oi_prev": 8671,
+      "put_oi_prev": 2412
     },
     "RIOT": {
       "expiration": "2026-12-31",
@@ -1829,11 +1829,11 @@
       "put_oi": 12252,
       "pc_ratio_vol": 0.09,
       "pc_ratio_oi": 1.03,
-      "atm_iv": 63.8,
-      "atm_call_iv": 65.8,
-      "atm_put_iv": 61.7,
-      "call_oi_prev": 62544,
-      "put_oi_prev": 24464
+      "atm_iv": 68.8,
+      "atm_call_iv": 71.1,
+      "atm_put_iv": 66.6,
+      "call_oi_prev": 11950,
+      "put_oi_prev": 12252
     },
     "RIVN": {
       "expiration": "2026-12-31",
@@ -1843,11 +1843,11 @@
       "put_oi": 8994,
       "pc_ratio_vol": 0.41,
       "pc_ratio_oi": 0.31,
-      "atm_iv": 44.9,
-      "atm_call_iv": 44.1,
-      "atm_put_iv": 45.7,
-      "call_oi_prev": 39060,
-      "put_oi_prev": 12364
+      "atm_iv": 48.5,
+      "atm_call_iv": 47.7,
+      "atm_put_iv": 49.2,
+      "call_oi_prev": 28895,
+      "put_oi_prev": 8994
     },
     "RKLB": {
       "expiration": "2026-12-31",
@@ -1857,11 +1857,11 @@
       "put_oi": 11767,
       "pc_ratio_vol": 0.7,
       "pc_ratio_oi": 0.63,
-      "atm_iv": 55.6,
-      "atm_call_iv": 54.8,
-      "atm_put_iv": 56.5,
-      "call_oi_prev": 22659,
-      "put_oi_prev": 18906
+      "atm_iv": 60.2,
+      "atm_call_iv": 59.2,
+      "atm_put_iv": 61.1,
+      "call_oi_prev": 18558,
+      "put_oi_prev": 11767
     },
     "RMBS": {
       "expiration": "2027-01-15",
@@ -1871,9 +1871,9 @@
       "put_oi": 4244,
       "pc_ratio_vol": 1.53,
       "pc_ratio_oi": 0.42,
-      "atm_iv": 58.5,
-      "atm_call_iv": 61.2,
-      "atm_put_iv": 55.8,
+      "atm_iv": 59.9,
+      "atm_call_iv": 62.6,
+      "atm_put_iv": 57.1,
       "call_oi_prev": 10188,
       "put_oi_prev": 4244
     },
@@ -1885,9 +1885,9 @@
       "put_oi": 1321,
       "pc_ratio_vol": 0.56,
       "pc_ratio_oi": 0.92,
-      "atm_iv": 80.3,
-      "atm_call_iv": 96.7,
-      "atm_put_iv": 64.0,
+      "atm_iv": 82.3,
+      "atm_call_iv": 99.0,
+      "atm_put_iv": 65.6,
       "call_oi_prev": 1437,
       "put_oi_prev": 1321
     },
@@ -1899,11 +1899,11 @@
       "put_oi": 16388,
       "pc_ratio_vol": 0.14,
       "pc_ratio_oi": 0.64,
-      "atm_iv": 54.3,
-      "atm_call_iv": 53.3,
-      "atm_put_iv": 55.3,
-      "call_oi_prev": 41408,
-      "put_oi_prev": 19057
+      "atm_iv": 58.6,
+      "atm_call_iv": 57.5,
+      "atm_put_iv": 59.7,
+      "call_oi_prev": 25739,
+      "put_oi_prev": 16388
     },
     "SMR": {
       "expiration": "2026-12-31",
@@ -1913,11 +1913,11 @@
       "put_oi": 2778,
       "pc_ratio_vol": 0.08,
       "pc_ratio_oi": 0.53,
-      "atm_iv": 87.2,
-      "atm_call_iv": 81.3,
-      "atm_put_iv": 93.0,
-      "call_oi_prev": 8646,
-      "put_oi_prev": 3905
+      "atm_iv": 93.8,
+      "atm_call_iv": 87.5,
+      "atm_put_iv": 100.0,
+      "call_oi_prev": 5267,
+      "put_oi_prev": 2778
     },
     "SNDK": {
       "expiration": "2026-12-31",
@@ -1927,11 +1927,11 @@
       "put_oi": 46997,
       "pc_ratio_vol": 0.5,
       "pc_ratio_oi": 0.5,
-      "atm_iv": 65.2,
-      "atm_call_iv": 65.6,
-      "atm_put_iv": 64.8,
-      "call_oi_prev": 122553,
-      "put_oi_prev": 67454
+      "atm_iv": 70.4,
+      "atm_call_iv": 70.8,
+      "atm_put_iv": 70.0,
+      "call_oi_prev": 94216,
+      "put_oi_prev": 46997
     },
     "SNOW": {
       "expiration": "2026-12-31",
@@ -1941,11 +1941,11 @@
       "put_oi": 4046,
       "pc_ratio_vol": 0.34,
       "pc_ratio_oi": 0.9,
-      "atm_iv": 38.5,
-      "atm_call_iv": 39.3,
-      "atm_put_iv": 37.7,
-      "call_oi_prev": 7263,
-      "put_oi_prev": 8688
+      "atm_iv": 41.6,
+      "atm_call_iv": 42.4,
+      "atm_put_iv": 40.8,
+      "call_oi_prev": 4472,
+      "put_oi_prev": 4046
     },
     "SOFI": {
       "expiration": "2026-12-31",
@@ -1955,11 +1955,11 @@
       "put_oi": 29381,
       "pc_ratio_vol": 0.33,
       "pc_ratio_oi": 0.55,
-      "atm_iv": 37.7,
-      "atm_call_iv": 37.1,
-      "atm_put_iv": 38.3,
-      "call_oi_prev": 78230,
-      "put_oi_prev": 32159
+      "atm_iv": 40.6,
+      "atm_call_iv": 39.8,
+      "atm_put_iv": 41.4,
+      "call_oi_prev": 53254,
+      "put_oi_prev": 29381
     },
     "SOUN": {
       "expiration": "2026-12-31",
@@ -1969,11 +1969,11 @@
       "put_oi": 619,
       "pc_ratio_vol": 0.02,
       "pc_ratio_oi": 0.13,
-      "atm_iv": 61.8,
-      "atm_call_iv": 59.4,
-      "atm_put_iv": 64.1,
-      "call_oi_prev": 6939,
-      "put_oi_prev": 1314
+      "atm_iv": 66.4,
+      "atm_call_iv": 64.1,
+      "atm_put_iv": 68.8,
+      "call_oi_prev": 4921,
+      "put_oi_prev": 619
     },
     "SOXX": {
       "expiration": "2026-12-31",
@@ -1983,11 +1983,11 @@
       "put_oi": 16586,
       "pc_ratio_vol": 1.48,
       "pc_ratio_oi": 0.82,
-      "atm_iv": 41.2,
-      "atm_call_iv": 39.2,
-      "atm_put_iv": 43.1,
-      "call_oi_prev": 37363,
-      "put_oi_prev": 38472
+      "atm_iv": 44.5,
+      "atm_call_iv": 42.3,
+      "atm_put_iv": 46.6,
+      "call_oi_prev": 20199,
+      "put_oi_prev": 16586
     },
     "SPCX": {
       "expiration": "2026-12-28",
@@ -1997,11 +1997,11 @@
       "put_oi": 15073,
       "pc_ratio_vol": 0.52,
       "pc_ratio_oi": 1.13,
-      "atm_iv": 20.9,
-      "atm_call_iv": 20.8,
-      "atm_put_iv": 21.0,
-      "call_oi_prev": 59439,
-      "put_oi_prev": 38488
+      "atm_iv": 24.1,
+      "atm_call_iv": 24.0,
+      "atm_put_iv": 24.3,
+      "call_oi_prev": 13315,
+      "put_oi_prev": 15073
     },
     "SPY": {
       "expiration": "2026-12-28",
@@ -2011,11 +2011,11 @@
       "put_oi": 74056,
       "pc_ratio_vol": 0.55,
       "pc_ratio_oi": 0.82,
-      "atm_iv": 5.7,
-      "atm_call_iv": 4.6,
-      "atm_put_iv": 6.7,
-      "call_oi_prev": 248484,
-      "put_oi_prev": 214057
+      "atm_iv": 6.5,
+      "atm_call_iv": 5.3,
+      "atm_put_iv": 7.7,
+      "call_oi_prev": 89852,
+      "put_oi_prev": 74056
     },
     "SRPT": {
       "expiration": "2026-12-31",
@@ -2025,11 +2025,11 @@
       "put_oi": 188,
       "pc_ratio_vol": 0.02,
       "pc_ratio_oi": 0.05,
-      "atm_iv": 55.0,
-      "atm_call_iv": 52.3,
-      "atm_put_iv": 57.6,
-      "call_oi_prev": 477,
-      "put_oi_prev": 776
+      "atm_iv": 54.1,
+      "atm_call_iv": 56.6,
+      "atm_put_iv": 51.6,
+      "call_oi_prev": 3473,
+      "put_oi_prev": 188
     },
     "STM": {
       "expiration": "2026-12-31",
@@ -2039,11 +2039,11 @@
       "put_oi": 490,
       "pc_ratio_vol": 0.28,
       "pc_ratio_oi": 0.57,
-      "atm_iv": 48.3,
-      "atm_call_iv": 47.7,
-      "atm_put_iv": 48.9,
-      "call_oi_prev": 21562,
-      "put_oi_prev": 997
+      "atm_iv": 52.1,
+      "atm_call_iv": 51.5,
+      "atm_put_iv": 52.8,
+      "call_oi_prev": 860,
+      "put_oi_prev": 490
     },
     "STRL": {
       "expiration": "2027-01-15",
@@ -2053,9 +2053,9 @@
       "put_oi": 2041,
       "pc_ratio_vol": 1.16,
       "pc_ratio_oi": 0.7,
-      "atm_iv": 64.8,
-      "atm_call_iv": 67.2,
-      "atm_put_iv": 62.5,
+      "atm_iv": 66.4,
+      "atm_call_iv": 68.8,
+      "atm_put_iv": 64.0,
       "call_oi_prev": 2901,
       "put_oi_prev": 2041
     },
@@ -2067,11 +2067,11 @@
       "put_oi": 3128,
       "pc_ratio_vol": 0.88,
       "pc_ratio_oi": 0.94,
-      "atm_iv": 52.6,
-      "atm_call_iv": 52.4,
-      "atm_put_iv": 52.8,
-      "call_oi_prev": 5586,
-      "put_oi_prev": 4882
+      "atm_iv": 54.0,
+      "atm_call_iv": 54.0,
+      "atm_put_iv": 53.9,
+      "call_oi_prev": 3311,
+      "put_oi_prev": 3128
     },
     "TDC": {
       "expiration": "2027-01-15",
@@ -2081,9 +2081,9 @@
       "put_oi": 2736,
       "pc_ratio_vol": 0.44,
       "pc_ratio_oi": 1.83,
-      "atm_iv": 46.1,
-      "atm_call_iv": 44.8,
-      "atm_put_iv": 47.4,
+      "atm_iv": 47.2,
+      "atm_call_iv": 45.9,
+      "atm_put_iv": 48.5,
       "call_oi_prev": 1499,
       "put_oi_prev": 2736
     },
@@ -2095,11 +2095,11 @@
       "put_oi": 1447,
       "pc_ratio_vol": 1.17,
       "pc_ratio_oi": 0.42,
-      "atm_iv": 52.2,
-      "atm_call_iv": 53.1,
-      "atm_put_iv": 51.4,
-      "call_oi_prev": 4264,
-      "put_oi_prev": 2081
+      "atm_iv": 56.5,
+      "atm_call_iv": 57.3,
+      "atm_put_iv": 55.6,
+      "call_oi_prev": 3485,
+      "put_oi_prev": 1447
     },
     "TLT": {
       "expiration": "2026-12-28",
@@ -2109,11 +2109,11 @@
       "put_oi": 4692,
       "pc_ratio_vol": 0.2,
       "pc_ratio_oi": 1.02,
-      "atm_iv": 5.8,
-      "atm_call_iv": 6.7,
-      "atm_put_iv": 4.8,
-      "call_oi_prev": 17864,
-      "put_oi_prev": 20915
+      "atm_iv": 6.7,
+      "atm_call_iv": 7.8,
+      "atm_put_iv": 5.6,
+      "call_oi_prev": 4619,
+      "put_oi_prev": 4692
     },
     "TSLA": {
       "expiration": "2026-12-28",
@@ -2123,11 +2123,11 @@
       "put_oi": 9166,
       "pc_ratio_vol": 0.39,
       "pc_ratio_oi": 0.66,
-      "atm_iv": 19.3,
-      "atm_call_iv": 19.0,
-      "atm_put_iv": 19.6,
-      "call_oi_prev": 45996,
-      "put_oi_prev": 63322
+      "atm_iv": 22.3,
+      "atm_call_iv": 21.9,
+      "atm_put_iv": 22.7,
+      "call_oi_prev": 13945,
+      "put_oi_prev": 9166
     },
     "TSM": {
       "expiration": "2026-12-31",
@@ -2137,11 +2137,11 @@
       "put_oi": 11937,
       "pc_ratio_vol": 1.01,
       "pc_ratio_oi": 0.68,
-      "atm_iv": 32.0,
-      "atm_call_iv": 33.0,
-      "atm_put_iv": 31.0,
-      "call_oi_prev": 23847,
-      "put_oi_prev": 20745
+      "atm_iv": 34.5,
+      "atm_call_iv": 35.6,
+      "atm_put_iv": 33.4,
+      "call_oi_prev": 17651,
+      "put_oi_prev": 11937
     },
     "TTD": {
       "expiration": "2026-12-31",
@@ -2151,11 +2151,11 @@
       "put_oi": 1409,
       "pc_ratio_vol": 0.33,
       "pc_ratio_oi": 0.28,
-      "atm_iv": 49.8,
-      "atm_call_iv": 46.9,
-      "atm_put_iv": 52.7,
-      "call_oi_prev": 7511,
-      "put_oi_prev": 3339
+      "atm_iv": 53.8,
+      "atm_call_iv": 50.6,
+      "atm_put_iv": 57.0,
+      "call_oi_prev": 5068,
+      "put_oi_prev": 1409
     },
     "TTMI": {
       "expiration": "2027-01-15",
@@ -2165,9 +2165,9 @@
       "put_oi": 7498,
       "pc_ratio_vol": 0.45,
       "pc_ratio_oi": 0.56,
-      "atm_iv": 67.4,
-      "atm_call_iv": 72.3,
-      "atm_put_iv": 62.5,
+      "atm_iv": 69.0,
+      "atm_call_iv": 74.0,
+      "atm_put_iv": 63.9,
       "call_oi_prev": 13483,
       "put_oi_prev": 7498
     },
@@ -2179,11 +2179,11 @@
       "put_oi": 3140,
       "pc_ratio_vol": 0.42,
       "pc_ratio_oi": 1.55,
-      "atm_iv": 44.8,
-      "atm_call_iv": 43.2,
-      "atm_put_iv": 46.3,
-      "call_oi_prev": 5940,
-      "put_oi_prev": 6188
+      "atm_iv": 48.3,
+      "atm_call_iv": 46.6,
+      "atm_put_iv": 50.0,
+      "call_oi_prev": 2023,
+      "put_oi_prev": 3140
     },
     "UBER": {
       "expiration": "2026-12-31",
@@ -2193,11 +2193,11 @@
       "put_oi": 10134,
       "pc_ratio_vol": 0.58,
       "pc_ratio_oi": 0.8,
-      "atm_iv": 27.1,
-      "atm_call_iv": 26.8,
-      "atm_put_iv": 27.4,
-      "call_oi_prev": 19471,
-      "put_oi_prev": 7995
+      "atm_iv": 29.3,
+      "atm_call_iv": 29.0,
+      "atm_put_iv": 29.6,
+      "call_oi_prev": 12695,
+      "put_oi_prev": 10134
     },
     "UMAC": {
       "expiration": "2026-12-31",
@@ -2207,11 +2207,11 @@
       "put_oi": 791,
       "pc_ratio_vol": 0.15,
       "pc_ratio_oi": 0.52,
-      "atm_iv": 81.4,
-      "atm_call_iv": 88.3,
-      "atm_put_iv": 74.6,
-      "call_oi_prev": 2223,
-      "put_oi_prev": 797
+      "atm_iv": 87.9,
+      "atm_call_iv": 95.3,
+      "atm_put_iv": 80.5,
+      "call_oi_prev": 1509,
+      "put_oi_prev": 791
     },
     "UPST": {
       "expiration": "2026-12-31",
@@ -2221,11 +2221,11 @@
       "put_oi": 757,
       "pc_ratio_vol": 0.06,
       "pc_ratio_oi": 0.31,
-      "atm_iv": 49.1,
-      "atm_call_iv": 46.9,
-      "atm_put_iv": 51.4,
-      "call_oi_prev": 8530,
-      "put_oi_prev": 1563
+      "atm_iv": 53.0,
+      "atm_call_iv": 50.6,
+      "atm_put_iv": 55.5,
+      "call_oi_prev": 2455,
+      "put_oi_prev": 757
     },
     "USAR": {
       "expiration": "2026-12-31",
@@ -2235,11 +2235,11 @@
       "put_oi": 2444,
       "pc_ratio_vol": 0.13,
       "pc_ratio_oi": 0.21,
-      "atm_iv": 113.2,
-      "atm_call_iv": 103.5,
-      "atm_put_iv": 123.0,
-      "call_oi_prev": 18372,
-      "put_oi_prev": 3112
+      "atm_iv": 122.2,
+      "atm_call_iv": 111.7,
+      "atm_put_iv": 132.8,
+      "call_oi_prev": 11659,
+      "put_oi_prev": 2444
     },
     "VELO": {
       "expiration": "2027-01-15",
@@ -2249,9 +2249,9 @@
       "put_oi": 88,
       "pc_ratio_vol": 0.07,
       "pc_ratio_oi": 0.14,
-      "atm_iv": 148.9,
-      "atm_call_iv": 153.9,
-      "atm_put_iv": 143.8,
+      "atm_iv": 152.4,
+      "atm_call_iv": 157.8,
+      "atm_put_iv": 146.9,
       "call_oi_prev": 646,
       "put_oi_prev": 88
     },
@@ -2263,11 +2263,11 @@
       "put_oi": 582,
       "pc_ratio_vol": 0.31,
       "pc_ratio_oi": 1.06,
-      "atm_iv": 33.7,
-      "atm_call_iv": 33.9,
-      "atm_put_iv": 33.5,
-      "call_oi_prev": 1950,
-      "put_oi_prev": 1446
+      "atm_iv": 36.4,
+      "atm_call_iv": 36.6,
+      "atm_put_iv": 36.2,
+      "call_oi_prev": 550,
+      "put_oi_prev": 582
     },
     "VOYG": {
       "expiration": "2027-01-15",
@@ -2277,9 +2277,9 @@
       "put_oi": 4971,
       "pc_ratio_vol": 0.82,
       "pc_ratio_oi": 0.35,
-      "atm_iv": 80.8,
-      "atm_call_iv": 88.2,
-      "atm_put_iv": 73.4,
+      "atm_iv": 82.7,
+      "atm_call_iv": 90.2,
+      "atm_put_iv": 75.1,
       "call_oi_prev": 14008,
       "put_oi_prev": 4971
     },
@@ -2291,11 +2291,11 @@
       "put_oi": 3330,
       "pc_ratio_vol": 1.2,
       "pc_ratio_oi": 0.52,
-      "atm_iv": 47.5,
-      "atm_call_iv": 50.0,
-      "atm_put_iv": 45.1,
-      "call_oi_prev": 8248,
-      "put_oi_prev": 5647
+      "atm_iv": 51.4,
+      "atm_call_iv": 54.0,
+      "atm_put_iv": 48.8,
+      "call_oi_prev": 6374,
+      "put_oi_prev": 3330
     },
     "VST": {
       "expiration": "2026-12-31",
@@ -2305,11 +2305,11 @@
       "put_oi": 2572,
       "pc_ratio_vol": 0.9,
       "pc_ratio_oi": 0.89,
-      "atm_iv": 34.2,
-      "atm_call_iv": 36.2,
-      "atm_put_iv": 32.3,
-      "call_oi_prev": 5922,
-      "put_oi_prev": 14972
+      "atm_iv": 37.0,
+      "atm_call_iv": 39.1,
+      "atm_put_iv": 34.9,
+      "call_oi_prev": 2881,
+      "put_oi_prev": 2572
     },
     "WDC": {
       "expiration": "2026-12-31",
@@ -2319,11 +2319,11 @@
       "put_oi": 4715,
       "pc_ratio_vol": 0.53,
       "pc_ratio_oi": 0.99,
-      "atm_iv": 52.2,
-      "atm_call_iv": 51.1,
-      "atm_put_iv": 53.2,
-      "call_oi_prev": 6325,
-      "put_oi_prev": 5311
+      "atm_iv": 54.0,
+      "atm_call_iv": 55.2,
+      "atm_put_iv": 52.9,
+      "call_oi_prev": 4757,
+      "put_oi_prev": 4715
     },
     "WULF": {
       "expiration": "2026-12-31",
@@ -2333,11 +2333,11 @@
       "put_oi": 25203,
       "pc_ratio_vol": 0.44,
       "pc_ratio_oi": 1.41,
-      "atm_iv": 70.9,
-      "atm_call_iv": 69.1,
-      "atm_put_iv": 72.7,
-      "call_oi_prev": 76644,
-      "put_oi_prev": 22283
+      "atm_iv": 76.3,
+      "atm_call_iv": 74.6,
+      "atm_put_iv": 78.1,
+      "call_oi_prev": 17871,
+      "put_oi_prev": 25203
     },
     "WYFI": {
       "expiration": "2027-01-15",
@@ -2347,9 +2347,9 @@
       "put_oi": 5278,
       "pc_ratio_vol": 0.74,
       "pc_ratio_oi": 0.31,
-      "atm_iv": 109.6,
-      "atm_call_iv": 96.5,
-      "atm_put_iv": 122.7,
+      "atm_iv": 112.1,
+      "atm_call_iv": 98.6,
+      "atm_put_iv": 125.6,
       "call_oi_prev": 17037,
       "put_oi_prev": 5278
     },
@@ -2361,11 +2361,11 @@
       "put_oi": 3481,
       "pc_ratio_vol": 0.33,
       "pc_ratio_oi": 1.32,
-      "atm_iv": 24.8,
-      "atm_call_iv": 26.8,
-      "atm_put_iv": 22.8,
-      "call_oi_prev": 3579,
-      "put_oi_prev": 6577
+      "atm_iv": 26.8,
+      "atm_call_iv": 29.0,
+      "atm_put_iv": 24.6,
+      "call_oi_prev": 2630,
+      "put_oi_prev": 3481
     },
     "XLE": {
       "expiration": "2026-12-28",
@@ -2375,11 +2375,11 @@
       "put_oi": 780,
       "pc_ratio_vol": 0.25,
       "pc_ratio_oi": 0.93,
-      "atm_iv": 19.1,
-      "atm_call_iv": 22.9,
-      "atm_put_iv": 15.4,
-      "call_oi_prev": 2285,
-      "put_oi_prev": 381
+      "atm_iv": 22.1,
+      "atm_call_iv": 26.5,
+      "atm_put_iv": 17.8,
+      "call_oi_prev": 841,
+      "put_oi_prev": 780
     },
     "XLF": {
       "expiration": "2026-12-28",
@@ -2389,11 +2389,11 @@
       "put_oi": 1318,
       "pc_ratio_vol": 1.23,
       "pc_ratio_oi": 2.24,
-      "atm_iv": 11.9,
-      "atm_call_iv": 9.3,
-      "atm_put_iv": 14.6,
-      "call_oi_prev": 4175,
-      "put_oi_prev": 1436
+      "atm_iv": 13.8,
+      "atm_call_iv": 10.6,
+      "atm_put_iv": 17.0,
+      "call_oi_prev": 588,
+      "put_oi_prev": 1318
     },
     "XLK": {
       "expiration": "2026-12-31",
@@ -2403,11 +2403,11 @@
       "put_oi": 3829,
       "pc_ratio_vol": 0.67,
       "pc_ratio_oi": 0.51,
-      "atm_iv": 22.0,
-      "atm_call_iv": 21.3,
-      "atm_put_iv": 22.6,
-      "call_oi_prev": 6930,
-      "put_oi_prev": 8227
+      "atm_iv": 23.7,
+      "atm_call_iv": 23.0,
+      "atm_put_iv": 24.4,
+      "call_oi_prev": 7451,
+      "put_oi_prev": 3829
     },
     "XNDU": {
       "expiration": "2026-12-31",
@@ -2417,11 +2417,11 @@
       "put_oi": 102,
       "pc_ratio_vol": 0.02,
       "pc_ratio_oi": 0.33,
-      "atm_iv": 70.7,
-      "atm_call_iv": 69.5,
-      "atm_put_iv": 71.9,
-      "call_oi_prev": 1739,
-      "put_oi_prev": 83
+      "atm_iv": 76.5,
+      "atm_call_iv": 75.0,
+      "atm_put_iv": 78.1,
+      "call_oi_prev": 313,
+      "put_oi_prev": 102
     },
     "XOP": {
       "expiration": "2026-12-31",
@@ -2431,11 +2431,11 @@
       "put_oi": 536,
       "pc_ratio_vol": 1.72,
       "pc_ratio_oi": 0.25,
-      "atm_iv": 26.3,
-      "atm_call_iv": 25.7,
-      "atm_put_iv": 26.9,
-      "call_oi_prev": 7672,
-      "put_oi_prev": 2796
+      "atm_iv": 28.4,
+      "atm_call_iv": 27.7,
+      "atm_put_iv": 29.0,
+      "call_oi_prev": 2186,
+      "put_oi_prev": 536
     },
     "XRT": {
       "expiration": "2026-12-31",
@@ -2445,11 +2445,11 @@
       "put_oi": 427,
       "pc_ratio_vol": 2.22,
       "pc_ratio_oi": 0.59,
-      "atm_iv": 23.0,
-      "atm_call_iv": 23.2,
-      "atm_put_iv": 22.8,
-      "call_oi_prev": 698,
-      "put_oi_prev": 2085
+      "atm_iv": 24.8,
+      "atm_call_iv": 25.0,
+      "atm_put_iv": 24.6,
+      "call_oi_prev": 729,
+      "put_oi_prev": 427
     }
   }
 }
